@@ -1,35 +1,6 @@
 {
   "schema_version": 1,
   "outbox": {
-    "refinery:news:refinery_article_9462c7bd6fa1ac7f65ba8e3e": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_9462c7bd6fa1ac7f65ba8e3e",
-      "status": "source_blocked",
-      "items": [
-        {
-          "id": "9462c7bd6fa1ac7f65ba8e3e",
-          "title": "Putin threat puts Trump’s refinery truce on thin ice - Rolling Out",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hOFU1eTJLVzREUUJiZjZGT2JsZEc5TzIybUdzVGZmeGhQajd5aTFzRW5mX2duS3Z5QmRYRUxMWTNYUlQzZ2FKYjhBc0llWDMzNUxUMktOTWdUS0hia3VqZXhYc3F2cVB6dERFUUhLNUZSdlNNQUhNSGFlWkFJN0k?oc=5",
-          "source": "Rolling Out",
-          "source_url": "https://rollingout.com",
-          "pub_kst": "2026-11-26T02:29+09:00",
-          "_source_blocked": true,
-          "_source_failure": {
-            "stage": "translation_google",
-            "reason": "http_rate_limit",
-            "blocked_before_request": false,
-            "provider": "www.google.com",
-            "request_url_sha256": "c6759ebbb72702e148f8f81679bd142b30c3d6964238e5069baa652073a8b2bd",
-            "http_status": 429
-          }
-        }
-      ],
-      "queued_at": "2026-11-26T04:09:46+09:00",
-      "attempts": 1,
-      "invalid_items": [],
-      "held_items": []
-    },
     "refinery:news:refinery_article_f24f285a638edebb724c8d09": {
       "topic": "refinery",
       "kind": "news",
@@ -58,6 +29,24 @@
       "attempts": 1,
       "invalid_items": [],
       "held_items": []
+    },
+    "refinery:news:refinery_article_824b292339f9c39f8c5f207b": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_824b292339f9c39f8c5f207b",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "824b292339f9c39f8c5f207b",
+          "title": "COMMENTARY: Trump's Ukraine energy truce won't fix global diesel crunch - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc3pVNVA4YjNPaFJzN0VlYkVCSHJ3cEVJeXd5eEtoOUJSRmctM2tYU3EyMWg2YU1yLU9WRE16djhJZ0pjWl9FYVIyNVd2bEpaNVlOYTJ6NXk4RDVvMGlvOVpzRGxiZ01Md0JWNzYtQm1zeExJb2NwMkxtSDF2UW1yby0xSS1oMnNVZ0s1dEsyYVFEajFtOXBTd0x3OENzZllaazJBVXdpUDZDUGFrUWVuTXJ1VUlDU08xY2lKUm5NWFFFblBk?oc=5",
+          "source": "Reuters",
+          "source_url": "https://www.reuters.com",
+          "pub_kst": "2026-09-15T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-11-29T03:28:46+09:00",
+      "attempts": 0
     }
   },
   "receipts": [
@@ -3471,6 +3460,16 @@
       ],
       "delivered": false,
       "archived": true
+    },
+    {
+      "key": "refinery:news:refinery_article_9462c7bd6fa1ac7f65ba8e3e",
+      "reason": "expired_unverified_no_telegram_delivery",
+      "at": "2026-11-29T03:28:44+09:00",
+      "ids": [
+        "9462c7bd6fa1ac7f65ba8e3e"
+      ],
+      "delivered": false,
+      "archived": true
     }
   ],
   "observed_data": {
@@ -6238,6 +6237,39 @@
         ],
         "queued_at": "2026-11-26T04:09:46+09:00",
         "attempts": 4,
+        "invalid_items": [],
+        "held_items": []
+      }
+    },
+    "refinery:news:refinery_article_9462c7bd6fa1ac7f65ba8e3e": {
+      "archived_at": "2026-11-29T03:28:44+09:00",
+      "reason": "expired_unverified_no_telegram_delivery",
+      "entry": {
+        "topic": "refinery",
+        "kind": "news",
+        "event_key": "refinery_article_9462c7bd6fa1ac7f65ba8e3e",
+        "status": "source_blocked",
+        "items": [
+          {
+            "id": "9462c7bd6fa1ac7f65ba8e3e",
+            "title": "Putin threat puts Trump’s refinery truce on thin ice - Rolling Out",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hOFU1eTJLVzREUUJiZjZGT2JsZEc5TzIybUdzVGZmeGhQajd5aTFzRW5mX2duS3Z5QmRYRUxMWTNYUlQzZ2FKYjhBc0llWDMzNUxUMktOTWdUS0hia3VqZXhYc3F2cVB6dERFUUhLNUZSdlNNQUhNSGFlWkFJN0k?oc=5",
+            "source": "Rolling Out",
+            "source_url": "https://rollingout.com",
+            "pub_kst": "2026-11-26T02:29+09:00",
+            "_source_blocked": true,
+            "_source_failure": {
+              "stage": "translation_google",
+              "reason": "http_rate_limit",
+              "blocked_before_request": false,
+              "provider": "www.google.com",
+              "request_url_sha256": "c6759ebbb72702e148f8f81679bd142b30c3d6964238e5069baa652073a8b2bd",
+              "http_status": 429
+            }
+          }
+        ],
+        "queued_at": "2026-11-26T04:09:46+09:00",
+        "attempts": 1,
         "invalid_items": [],
         "held_items": []
       }
