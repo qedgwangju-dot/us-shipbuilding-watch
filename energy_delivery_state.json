@@ -29,24 +29,6 @@
       "attempts": 1,
       "invalid_items": [],
       "held_items": []
-    },
-    "refinery:news:refinery_article_824b292339f9c39f8c5f207b": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_824b292339f9c39f8c5f207b",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "824b292339f9c39f8c5f207b",
-          "title": "COMMENTARY: Trump's Ukraine energy truce won't fix global diesel crunch - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc3pVNVA4YjNPaFJzN0VlYkVCSHJ3cEVJeXd5eEtoOUJSRmctM2tYU3EyMWg2YU1yLU9WRE16djhJZ0pjWl9FYVIyNVd2bEpaNVlOYTJ6NXk4RDVvMGlvOVpzRGxiZ01Md0JWNzYtQm1zeExJb2NwMkxtSDF2UW1yby0xSS1oMnNVZ0s1dEsyYVFEajFtOXBTd0x3OENzZllaazJBVXdpUDZDUGFrUWVuTXJ1VUlDU08xY2lKUm5NWFFFblBk?oc=5",
-          "source": "Reuters",
-          "source_url": "https://www.reuters.com",
-          "pub_kst": "2026-09-15T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-11-29T03:28:46+09:00",
-      "attempts": 0
     }
   },
   "receipts": [
@@ -3470,6 +3452,14 @@
       ],
       "delivered": false,
       "archived": true
+    },
+    {
+      "key": "refinery:news:refinery_article_824b292339f9c39f8c5f207b",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-11-29T03:28:48+09:00",
+      "ids": [
+        "824b292339f9c39f8c5f207b"
+      ]
     }
   ],
   "observed_data": {
