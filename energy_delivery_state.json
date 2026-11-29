@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:refinery_article_8e4be643e57ab107c8b6ea02": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_8e4be643e57ab107c8b6ea02",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "8e4be643e57ab107c8b6ea02",
+          "title": "Draft Regulatory Impact Analysis: RFS Annual Rules (EPA-420-D-21-002, December 2021) - U.S. Environmental Protection Agency (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xX1EyT3RmRWloTkt2dU1idllOZlB4OThFbnZ4ZVVxd2RTSjdGajY0ZEhuaDNMX1hSeGtwM2hXUmFUVXJWYTI2MXE4OWtyMlFyemxEQzVDODlsZ0pNTndOUzlVQ3ZDbTY0eVVqN1h4MmQxVU1VOEpPYXc5TQ?oc=5",
+          "source": "U.S. Environmental Protection Agency (.gov)",
+          "source_url": "https://www.epa.gov",
+          "pub_kst": "2021-12-22T17:00+09:00"
+        }
+      ],
+      "queued_at": "2026-11-29T21:55:45+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
