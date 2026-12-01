@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:refinery_article_b3097d08588a404ed087f49d": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_b3097d08588a404ed087f49d",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "b3097d08588a404ed087f49d",
+          "title": "Putin whines to Trump: tell Ukraine stop blowing up our refineries! - NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb19HN1pTWThtXzk3UlJLOG9FWmdORUhKQXQtdDNyakloS3pCeHRsNHEtemlPQWxzTW9Tb1REXzU1SV9lQTh5S0VoRkdzWUxVek5pdjNXVE5hbUZtVWx3UVdNamVtakZCbE1GU2gydEM4dEo0bzIwbXg3UGthcEpiWFVpdlYxak8wX2phQ2E3WkpoOWlicDM4ZkpUZnV1MklrVkdNMXNRTDFkTkt2MlJTLXJvZmJneWNQQUlpZUpHc084UTk5WXF1emlyWQ?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "source_url": "https://www.newsbreak.com",
+          "pub_kst": "2026-11-25T18:25+09:00"
+        }
+      ],
+      "queued_at": "2026-12-02T04:32:06+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
