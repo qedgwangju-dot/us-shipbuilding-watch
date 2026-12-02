@@ -11,7 +11,7 @@ import subprocess
 import sys
 from datetime import datetime, timedelta
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlsplit, urlunsplit, parse_qsl, urlencode
 
 import requests
 from bs4 import BeautifulSoup
@@ -35,6 +35,7 @@ CASE_URL = ("https://businessupturn.com/usa/money/us-markets/"
 TARGET_FILES = ("space_control_golden_dome_watch_v5.py", ".github/workflows/space-control-golden-dome.yml")
 MAX_SEND = 8
 AGE = v4.MAX_RSS_AGE_DAYS
+MOCK_MODE = False
 
 
 def now():
@@ -175,7 +176,12 @@ def event_key(item):
     # Publication source and mutable background budget are not event identifiers.
     # Official release and reporting about it have separate evidence stages.
     stage="official" if item.get("stage")=="공식" else "reported"
-    title=normalized_title(headline(item))
+    title=headline(item)
+    # Remove only a background program-cost modifier, not a new award amount
+    # or actual amount revision. Known reports also use the explicit alias.
+    if not re.search(r"\b(?:raised|increased|reduced|revised|cut budget|budget change)\b",title,re.I):
+        title=re.sub(r"\$\s*\d[\d,.]*\s*(?:billion|million|bn|mn)\s+(?=golden dome\b|missile defense program\b|missile shield\b)","",title,flags=re.I)
+    title=normalized_title(title)
     return stage+":"+hashlib.sha256(title.encode()).hexdigest()[:24]
 
 
@@ -198,6 +204,16 @@ def verify_article(item):
     if row.get("stage")=="공식" and not (urlparse(direct).hostname or "").endswith(".mil"):
         raise ValueError("Official article host unverified")
     soup=BeautifulSoup(response.text,"html.parser")
+    # Preserve the exact publication metadata before removing navigation.
+    published_node=soup.find("meta",attrs={"property":"article:published_time"})
+    published_time=(published_node.get("content","") if published_node else "")
+    if not published_time:
+        published_meta=re.search(r'"datePublished"\s*:\s*"([^"]+)"',response.text)
+        if published_meta:
+            published_time=published_meta.group(1)
+    if not published_time:
+        node=soup.find("time",attrs={"itemprop":"datePublished"})
+        published_time=node.get("datetime","") if node else ""
     title_node=soup.find("meta",attrs={"property":"og:title"})
     h1=soup.find("h1")
     original=base.clean((title_node.get("content","") if title_node else "") or (h1.get_text(" ",strip=True) if h1 else ""))
@@ -215,17 +231,24 @@ def verify_article(item):
     row["direct_url"]=direct
     row["verified_title"]=original
     row["article_text"]=body[:15000]
-    if not row.get("published_date"):
-        # Only a source publication timestamp (not an arbitrary body date).
-        node=soup.find("meta",attrs={"property":"article:published_time"}) or soup.find("time",datetime=True)
-        stamp=str((node.get("content") or node.get("datetime") or "") if node else "")
+    host=(urlparse(direct).hostname or "").lower()
+    if host.endswith(".mil") or host in ("defense.gov","www.defense.gov","war.gov","www.war.gov"):
+        row["stage"]="공식"
+    row["rss_published_date"]=row.get("published_date","")
+    row["publication_basis"]="RSS 공개시각 · 원문 게시일 미확인"
+    if published_time:
         try:
-            dt=datetime.fromisoformat(stamp.replace("Z","+00:00"))
-            if dt.tzinfo is None:
-                raise ValueError("Unknown publication timezone")
-            row["published_date"]=dt.astimezone(KST).strftime("%Y-%m-%d %H:%M KST")
+            dt=datetime.fromisoformat(str(published_time).replace("Z","+00:00"))
+            if dt.tzinfo is not None:
+                row["published_date"]=dt.astimezone(KST).strftime("%Y-%m-%d %H:%M KST")
+                row["publication_basis"]="원문 게시일(한국시간)"
+            else:
+                row["published_date"]=dt.date().isoformat()
+                row["publication_basis"]="원문 게시일(현지 날짜·시각 미확인)"
         except ValueError:
-            raise ValueError("Official publication date unverified") from None
+            pass
+    if row.get("stage")=="공식" and row["publication_basis"].startswith("RSS"):
+        raise ValueError("Official publication date unverified")
     if publication(row) is None:
         raise ValueError("Publication date unverified")
     return row
@@ -252,6 +275,54 @@ def material(row):
     return base.relevant(h+" "+body)
 
 
+def amount_context(row):
+    """Retain the previous monetary reporting feature; do not call a program
+    total or a potential ceiling a new confirmed order."""
+    text= str(row.get("verified_title") or headline(row)) + ". " + str(row.get("article_text") or "")
+    parts=re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])",text)
+    found={}
+    for sentence in parts:
+        low=sentence.lower()
+        values=base.money_mentions(sentence)
+        if not values:
+            continue
+        if ("expected to cost" in low or "estimated cost" in low or "program cost" in low or
+            "projected cost" in low or "total cost" in low or
+            re.search(r"\$\s*\d[\d,.]*\s*(?:billion|million|bn|mn)\s+(?:golden dome|missile defense program|missile shield)",low)):
+            label="전체 사업 예상 비용"
+        elif any(x in low for x in ("up to","potential combined","ceiling","maximum potential")):
+            label="잠재 상한·확정 집행액 아님"
+        elif any(x in low for x in ("contract","award","agreement","funding","budget","appropriation")):
+            label="원문 계약·예산 언급액(신규 확정 수주액 여부 별도)"
+        else:
+            label="원문 금액(성격 미확인)"
+        for raw,value in values:
+            # A context-specific amount is stronger than an unspecified one.
+            if value not in found or found[value][0].startswith("원문 금액"):
+                found[value]=(label,raw)
+    return [(label,raw,value) for value,(label,raw) in list(found.items())[:4]]
+
+
+def format_amounts(row):
+    items=amount_context(row)
+    if not items:
+        return []
+    rate=None;fx_date=""
+    try:
+        r,d=base.usd_krw()
+        if r>0 and 0<=(now().date()-datetime.strptime(d,"%Y-%m-%d").date()).days<=7:
+            rate=r;fx_date=d
+    except Exception:
+        pass
+    lines=[]
+    for label,raw,value in items:
+        money=raw+(" ("+base.krw_text(value,rate)+")" if rate is not None else " (원화 환산 미확인)")
+        lines.append(label+": "+money)
+    if rate is not None:
+        lines.append(f"환산 기준: 1달러={rate:,.2f}원 · ECB {fx_date}")
+    return lines
+
+
 def build_verified_message(row):
     # The source headline is the change; do not replace it with a generic
     # category label or imply a full-program contract cancellation.
@@ -267,13 +338,20 @@ def build_verified_message(row):
     lines=["<b>미국 우주통제·골든돔 중요 변화</b>","",
            "<b>"+html.escape(title)+"</b>",
            "• 단계: "+evidence,
-           "• 공개일: "+html.escape(str(row.get("published_date") or "미확인")),
+           "• "+html.escape(row.get("publication_basis","공개일"))+": "+html.escape(str(row.get("published_date") or "미확인")),
            "• 확인시각: "+now().strftime("%Y-%m-%d %H:%M KST")]
     if case_alias(row):
         lines.extend(["• 범위: 일부 개발 경쟁 제외 보도이며 전체 사업 탈락이나 기존 계약 해지로 확정하지 않음",
                       "• 금액: 전체 사업 예상 비용과 이번 신규 계약액은 별개"])
     else:
         lines.append("• 계약·예산: 보도에 언급된 총사업비·계약 상한·확정 발주를 구분하며 미공개 금액을 추정하지 않음")
+    # Preserve financial amounts and involved-company fields; their roles
+    # remain those of the article, not automatically confirmed contract parties.
+    names=base.companies(str(row.get("verified_title") or headline(row))+" "+str(row.get("article_text") or ""))
+    if names:
+        lines.append("• 기사 언급 기업: "+html.escape("·".join(names)))
+    for value in format_amounts(row):
+        lines.append("• "+html.escape(value))
     lines.append('• <a href="'+link+'">원문 · '+source+'</a>')
     message="\n".join(lines)
     if len(message.encode("utf-16-le"))//2>4096:
@@ -342,7 +420,10 @@ def gather(st, reader=verify_article):
             if stamp is None:
                 deferred[url]={"item":item,"reason":"publication_unverified"}
                 continue
-            if stamp>now()+timedelta(hours=2) or now()-stamp>timedelta(days=AGE):
+            if stamp>now()+timedelta(hours=2):
+                deferred[url]={"item":item,"reason":"future_publication_unverified"}
+                continue
+            if now()-stamp>timedelta(days=AGE):
                 consume()
                 continue
         try:
@@ -463,7 +544,10 @@ def deliver(st, endpoint, target, username):
         nxt["delivery_queue"]=[x for x in nxt["delivery_queue"] if x["key"]!=entry["key"]]
         del nxt["delivery_inflight"]
         st=checkpoint(st,nxt)
-        print("space_telegram_confirmed message_id="+str(mid)+" chat_id_match=true state_committed=true")
+        if MOCK_MODE:
+            print("space_mock_receipt message_id="+str(mid)+" simulated_checkpoint=true")
+        else:
+            print("space_telegram_confirmed message_id="+str(mid)+" chat_id_match=true state_committed=true")
     return st
 
 
@@ -487,6 +571,8 @@ def main(probe=False):
 
 
 def selftest():
+    global MOCK_MODE
+    MOCK_MODE=True
     a={"url":"https://news.google.com/rss/articles/"+CASE_PREFIXES[0],"title":"SpaceX eliminated from key Golden Dome software race as Pentagon narrows $185 billion missile defense program","source":"Business Upturn","stage":"보도","published_date":"2026-12-01 21:44 KST"}
     b={"url":"https://news.google.com/rss/articles/"+CASE_PREFIXES[1],"title":"Even SpaceX Rated Underperforming? New Developments Emerge for U.S. Golden Dome Space-Based Interceptor Network","source":"Moomoo","stage":"보도","published_date":"2026-12-01 20:00 KST"}
     assert event_key(a)==event_key(b)==CASE_KEY
@@ -499,6 +585,10 @@ def selftest():
     st={"sources":{"old":[a["url"],b["url"]]},"semantic_keys":["prior"]}
     assert preserve_historical_aliases(st)[CASE_KEY]["status"]=="historical_seen_without_api_receipt"
     assert st["semantic_keys"]==["prior"] and "delivery_receipts" not in st
+    assert event_key({"title":"Company dropped from $185 billion Golden Dome program","stage":"보도"})==event_key({"title":"Company dropped from Golden Dome program","stage":"보도"})
+    vals=amount_context({"title":"SpaceX excluded from $185 billion Golden Dome program","article_text":"The agreements were worth up to $3.2 billion."})
+    assert any(label=="전체 사업 예상 비용" and amount==185e9 for label,raw,amount in vals), vals
+    assert any(label=="잠재 상한·확정 집행액 아님" and amount==3.2e9 for label,raw,amount in vals), vals
     assert not direct_https("https://news.google.com/rss/articles/x")
     assert not direct_https("javascript:alert(1)")
     assert chat_matches({"id":-100123},"-100123")
@@ -548,6 +638,7 @@ def selftest():
         done=deliver(initial,"https://example.com/","-100123","testbot")
     assert entry["key"] in done["semantic_keys"] and not done["delivery_queue"] and not done.get("delivery_inflight")
     assert done["delivery_receipts"][entry["key"]]["message_id"]==123
+    MOCK_MODE=False
     print("space_scoped_regressions=passed mock_only_no_telegram=true")
 
 
