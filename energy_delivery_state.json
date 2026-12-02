@@ -1,61 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "refinery:news:refinery_article_76ad013df837fd9d8f05a85b": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_76ad013df837fd9d8f05a85b",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "76ad013df837fd9d8f05a85b",
-          "title": "COMMENTARY: Oil's Iran war recovery masks a stubborn diesel shortage - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTm1ualZQSkpWSE81dmJhNTVlenN6clBtbnAyczRuVDdPZUFkZDRDX0pPc1pacExyelpWSFp1VmpUWm5WUHFabTV6UmR2V2ZzaldKcjJlMEFiOWx6S0pHTE9tUGRoT1AxVm04SVR6U0d3X2JtZTcxOFpMWWFWS0FJaTlIYTBGTDc1cnB6SXQtQWhxN2xmQ0hnRldZSjI1a2R5aEhzNF9Vai1SX1VJemdyUU4yLW40c05yMGk1eElqMA?oc=5",
-          "source": "Reuters",
-          "source_url": "https://www.reuters.com",
-          "pub_kst": "2026-11-23T17:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-03T00:44:24+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_gasoline_policy_202609": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_gasoline_policy_202609",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "d126e891813560a6c5a8ac61",
-          "title": "Trump summons oil executives as US gasoline prices stay high - irishsun.com",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMnY5Tld4cjBCd3hScU5td1NHQWZDcHRrbjh3em9QaE1kbDNCMjFxYXFBSFF1SWRKTjk4U1NaTXZpdnYtam5KQVpPckdDRkxLX3kwTEswRWpUaXBzaFRWNFJOR2RabFlhRHpkSGRXMktWNnoyQnc2c0RVcHpEZE1ybXF5b2NHcGM0eU5wdUJsMmw0aFRwN041YnF1dUdJQmw2SXc?oc=5",
-          "source": "irishsun.com",
-          "source_url": "https://www.irishsun.com",
-          "pub_kst": "2026-09-01T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-03T00:44:24+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_482022ffdbdfaecd1bef4761": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_482022ffdbdfaecd1bef4761",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "482022ffdbdfaecd1bef4761",
-          "title": "Renewable Fuel Standard Exemptions for Small Refineries - U.S. Environmental Protection Agency (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG5mM0tDZF8xTGdUV2JnLVRkR3lPUkc1Vy1kOTJ0TDNOMkljQmFBMjRQSHdXalUtYy1JTDBFX2QxMHBIVl8yYUUwUjFGanozS29Lc2dJeHhOeWs2eExZdDRGcThxVWRLNkgyWVhkU1c1aUV1UUEzbTdMcVg0TDI3Q0VSUjctRWprMDhNYkMzUXhmMTVmR1UzX2UwSGtxTy03Nk93VV9acU5NVU5Yd0w0MXNBb2k5aW9vck5jMEln?oc=5",
-          "source": "U.S. Environmental Protection Agency (.gov)",
-          "source_url": "https://19january2017snapshot.epa.gov",
-          "pub_kst": "2016-12-08T17:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-03T00:44:24+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3510,6 +3455,30 @@
       "at": "2026-12-02T04:32:09+09:00",
       "ids": [
         "b3097d08588a404ed087f49d"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_76ad013df837fd9d8f05a85b",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-03T00:44:26+09:00",
+      "ids": [
+        "76ad013df837fd9d8f05a85b"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_gasoline_policy_202609",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-03T00:44:26+09:00",
+      "ids": [
+        "d126e891813560a6c5a8ac61"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_482022ffdbdfaecd1bef4761",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-03T00:44:26+09:00",
+      "ids": [
+        "482022ffdbdfaecd1bef4761"
       ]
     }
   ],
