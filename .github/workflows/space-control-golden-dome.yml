@@ -21,7 +21,7 @@ permissions:
 
 concurrency:
   group: us-space-control-golden-dome-watch
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   monitor:
@@ -32,6 +32,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
 
       - name: Python 설정
         uses: actions/setup-python@v5
@@ -41,26 +42,21 @@ jobs:
       - name: 필요한 패키지 설치
         run: pip install -r requirements.txt
 
-      - name: 미국 우주통제·골든돔 변화 확인
+      - name: 해당 알림 단독 회귀검사
+        run: |
+          python -m py_compile space_control_golden_dome_watch_v5.py
+          python space_control_golden_dome_watch_v5.py --selftest
+
+      - name: 원문·수신 대상 실조회 무전송 검증
+        if: github.event_name == 'push'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python space_control_golden_dome_watch_v5.py --probe
+
+      - name: 미국 우주통제·골든돔 변화 확인 및 건별 전송 상태 저장
+        if: github.event_name != 'push'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python space_control_golden_dome_watch_v5.py
-
-      - name: 감시 상태 저장
-        run: |
-          if [ -z "$(git status --porcelain -- space_control_golden_dome_state.json)" ]; then
-            echo "상태 변화 없음"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add space_control_golden_dome_state.json
-          git commit -m "Update space control and Golden Dome monitor state"
-          for attempt in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
-            echo "상태 저장 충돌 재시도 ${attempt}/3"
-            sleep $((attempt * 2))
-          done
-          echo "상태 파일 저장 실패"
-          exit 1
