@@ -1,43 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "refinery:news:rfs_market_reaction_2025_20260901": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "rfs_market_reaction_2025_20260901",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "3c63cfb1bbe89147091c0534",
-          "title": "EPA’s Potential 1.8-Billion-RIN SRE Package Could Carve a Massive Hole in the RFS - Ag Bull Trading",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2drM2RNNkdqR1NTME5SWWRyMkNoZVJYcHhtYktjbnRuU3ZXV2Q2MGFrbUE4d2VhMHhpd2ZKYklMMGRzSHRFVTVTMmQyTi1OZWVzMWRVVHVpcWZocnVpTXRCZHkxaHBodGNwTk40X3p3anJKc2luZS1NdXhIdFpYMGc5a0lWeDRMenlKLXBBZ3l5OWR0YTFrYUU5VzE1YWFxck9TOUU2aw?oc=5",
-          "source": "Ag Bull Trading",
-          "source_url": "https://www.agbull.com",
-          "pub_kst": "2026-08-24T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-04T18:14:38+09:00",
-      "attempts": 0
-    },
-    "refinery:news:rfs_sre_2025_package_20260831": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "rfs_sre_2025_package_20260831",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "fad5a260a5e424fba03510c7",
-          "title": "U.S. EPA announces action on 2025 small refinery exemptions and related actions - Hydrocarbon Processing",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbEVMMnlQS2FYSmdHcXFSUjMwZ29qMEhJMV9EVzU3WTRoRE9FSldSRm82VzI2N25icEl6YnhGM2ZuV0toOEhHSmI1WDhTd2RQZHVreldpYW9tcGNmUTdBOS01QTFiTUZzVTJVeUlNWkVpSjFGMTJwZ0hxdTVjVFVNcUkwSFdCNXdUOVZrNUt0RFAtNm5QSW9TbmF4OGZ6czBXX2gwNEM3T0MxZU5Na25qdENYOG9yTTlSV3ZIbHFzSTk3WVE?oc=5",
-          "source": "Hydrocarbon Processing",
-          "source_url": "https://hydrocarbonprocessing.com",
-          "pub_kst": "2026-01-09T17:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-04T18:14:38+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3538,6 +3501,22 @@
       "at": "2026-12-03T00:44:26+09:00",
       "ids": [
         "482022ffdbdfaecd1bef4761"
+      ]
+    },
+    {
+      "key": "refinery:news:rfs_market_reaction_2025_20260901",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-04T18:14:40+09:00",
+      "ids": [
+        "3c63cfb1bbe89147091c0534"
+      ]
+    },
+    {
+      "key": "refinery:news:rfs_sre_2025_package_20260831",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-04T18:14:40+09:00",
+      "ids": [
+        "fad5a260a5e424fba03510c7"
       ]
     }
   ],
