@@ -11,7 +11,7 @@
     }
   },
   "initialized": true,
-  "last_checked_kst": "2026-12-04T03:19:21+09:00",
+  "last_checked_kst": "2026-12-04T18:46:08+09:00",
   "semantic_keys": [
     "2024-06-28|space_control||is there a path to counter russia s space weapons aerospace security",
     "2025-07-25|sbi||pentagon eyes industry collaboration to accelerate golden dome s space based interceptor development executivegov",
@@ -41,7 +41,7 @@
       "status": "zero_extraction_unverified"
     },
     "Golden Dome·SBI 감시::31625a0c": {
-      "candidates": 36,
+      "candidates": 35,
       "status": "retrieved"
     },
     "Space-Based AMTI 감시::30b03428": {
@@ -65,7 +65,7 @@
       "status": "zero_extraction_unverified"
     },
     "우주통제·대우주 감시::d6a8a393": {
-      "candidates": 49,
+      "candidates": 17,
       "status": "retrieved"
     }
   },
