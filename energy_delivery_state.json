@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "spr:news:spr_article_ebfbf4d8c03634179ac270c6": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_article_ebfbf4d8c03634179ac270c6",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "ebfbf4d8c03634179ac270c6",
+          "title": "Why Venezuela's New Oil Output Target Isn't As Achievable As It Looks - Crude Oil Prices Today | OilPrice.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnhHeDdxdldUNE5Ma1ViWWRJejJLYUVjRVlrem1SMW1kT2pFdnhBMnJvbW0xbDJ0blpxZEhtZmlQMTQ1bVhyYzFLb3Q0eXVma0w1OXZTY3RGTUtiaFlVZHN2bnBsM1ZPWm9YTDNzOUMwV3RZZjAtdUZKWGVvcUM0YjBWS0Y2aGllM1R6WEdBZEZrNjNpVk41T2NLSC11V3lxM0JfaWN2Q0VsTUFwal8w0gG0AUFVX3lxTE1IM3RzVFFmeU96eXVpZ3VQWHoxaS1VUE9ubVRlYnNUUU0wck5CSlROUi00blRXZkNoU1oyc1FJMWZ3WGdTNlR3LURnc2wtZ2xDRjNaTWVLS3NoWTVuYzFfX2ZTVmREcndTSjA4cU91QVlGU2luYUxyaHZ0MWlZYW5Id1F6TFh1U0RmcV8ybmoxR3VvSExkNmpKOXFteVN4NS00YmxLb1ZWUUxCeVN2bjloeEppSQ?oc=5",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "source_url": "https://oilprice.com",
+          "pub_kst": "2026-12-02T05:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-05T03:04:10+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
