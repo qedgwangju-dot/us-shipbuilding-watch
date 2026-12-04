@@ -1,25 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "refinery:news:refinery_article_aef4d058e31bdb96a0f62fbb": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_aef4d058e31bdb96a0f62fbb",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "aef4d058e31bdb96a0f62fbb",
-          "title": "The New York Times. . The Russian and Ukrainian governments targeted oil refineries and gas stations, making clear on Tuesday that neither had agreed to an energy cease-fire that President Trump presented as a done deal a day before. https://nyti.ms/3Tc3eoP - Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVHZlUU1KNTRDMVE5NFNuamp1RXVaU1UxdVpGQWdaUUpCZW5HbGhLVHRQSWFrTWY5czZaVGt3QU83RE12SXpwNnk3cW5UemVRRXFualZfZlF2THd4a01nVGw3Q2pWaHNMZ2gtbGpZM055dXR6Ym9EdkZpczdFaHRNNW9SczZydzNNckpvMFM3ZTBkeFpVdVg2bmgyNlRBNFFHQUpMTElISlRDWFBhQ1phc3JZSm1ydVBnNUxXQTdKRk9reDl4bUpXR2NlZHJ0Y3d4eW0taQ?oc=5",
-          "source": "Facebook",
-          "source_url": "https://www.facebook.com",
-          "pub_kst": "2026-09-15T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-05T03:04:01+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3536,6 +3517,14 @@
       "at": "2026-12-04T18:14:40+09:00",
       "ids": [
         "fad5a260a5e424fba03510c7"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_aef4d058e31bdb96a0f62fbb",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-05T03:04:04+09:00",
+      "ids": [
+        "aef4d058e31bdb96a0f62fbb"
       ]
     }
   ],
