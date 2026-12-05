@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "spr:news:spr_venezuela_oil_agreement_20260831": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_venezuela_oil_agreement_20260831",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "dafc9e3cb7198db16f0a7aca",
+          "title": "Trump says U.S. to take control of 65 billion barrels of Venezuelan oil reserves - Fortune",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVNjc3FDNURMeVUwdE9Cb003VXU3dVQ1TExUandGNHRicV9oaW5vNjBabnpEZ0NPVzZOVTZSVmM3RnR2dU1wVGhnejl4VENPbFd3NmplMktQbG1YaHV3ZHFFdXNYbGxtR2JXcWpOZjJWUFVpZTU3QklyVlg1ck16NGtPVXYtSEhDdWE2OV9aSlFUVmt3ckE?oc=5",
+          "source": "Fortune",
+          "source_url": "https://fortune.com",
+          "pub_kst": "2026-08-28T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-06T02:24:40+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
