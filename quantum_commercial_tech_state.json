@@ -1,6 +1,6 @@
 {
   "bootstrap_sent": true,
-  "energy_checked_kst": "2026-12-05T22:14:40+09:00",
+  "energy_checked_kst": "2026-12-06T06:21:34+09:00",
   "energy_source_health": {
     "Jij": {
       "coverage": "candidates_found",
@@ -43,7 +43,7 @@
     "IonQ|정부 기술검증·계약|darpa|qbi-stage-c-2026-10-07"
   ],
   "initialized": true,
-  "last_checked_kst": "2026-12-05T22:14:20+09:00",
+  "last_checked_kst": "2026-12-06T06:21:25+09:00",
   "retry_candidates": [],
   "sources": {
     "D-Wave 공식 뉴스": [
@@ -71,7 +71,8 @@
       "https://ionq.com/news/ionq-announces-partnership-with-quantumct-to-expand-quantum-computing-access",
       "https://www.ionq.com/news/ionq-advances-to-final-stage-of-darpas-quantum-benchmarking-initiative",
       "https://www.ionq.com/news/ionq-announces-partnership-with-quantumct-to-expand-quantum-computing-access",
-      "https://www.ionq.com/news/ionq-demonstrates-world-first-quantum-memory-enhanced-interconnect-for-distributed-quantum-applications"
+      "https://www.ionq.com/news/ionq-demonstrates-world-first-quantum-memory-enhanced-interconnect-for-distributed-quantum-applications",
+      "https://www.ionq.com/news/ionq-selected-for-uks-proqure-national-quantum-computing-programme-becomes-only-company-with-validation-from-multiple-uk-and-u-s-national-quantum-programs"
     ],
     "NVIDIA 공식 뉴스": [],
     "PsiQuantum 공식 뉴스": [],
