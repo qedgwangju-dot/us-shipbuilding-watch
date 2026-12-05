@@ -1,24 +1,23 @@
 {
   "schema_version": 1,
   "outbox": {
-    "spr:news:spr_article_ebfbf4d8c03634179ac270c6": {
+    "spr:news:spr_article_42c29dc526ed6bae5efda54d": {
       "topic": "spr",
       "kind": "news",
-      "event_key": "spr_article_ebfbf4d8c03634179ac270c6",
+      "event_key": "spr_article_42c29dc526ed6bae5efda54d",
       "status": "enrichment_pending",
       "items": [
         {
-          "id": "ebfbf4d8c03634179ac270c6",
-          "title": "Why Venezuela's New Oil Output Target Isn't As Achievable As It Looks - Crude Oil Prices Today | OilPrice.com",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnhHeDdxdldUNE5Ma1ViWWRJejJLYUVjRVlrem1SMW1kT2pFdnhBMnJvbW0xbDJ0blpxZEhtZmlQMTQ1bVhyYzFLb3Q0eXVma0w1OXZTY3RGTUtiaFlVZHN2bnBsM1ZPWm9YTDNzOUMwV3RZZjAtdUZKWGVvcUM0YjBWS0Y2aGllM1R6WEdBZEZrNjNpVk41T2NLSC11V3lxM0JfaWN2Q0VsTUFwal8w0gG0AUFVX3lxTE1IM3RzVFFmeU96eXVpZ3VQWHoxaS1VUE9ubVRlYnNUUU0wck5CSlROUi00blRXZkNoU1oyc1FJMWZ3WGdTNlR3LURnc2wtZ2xDRjNaTWVLS3NoWTVuYzFfX2ZTVmREcndTSjA4cU91QVlGU2luYUxyaHZ0MWlZYW5Id1F6TFh1U0RmcV8ybmoxR3VvSExkNmpKOXFteVN4NS00YmxLb1ZWUUxCeVN2bjloeEppSQ?oc=5",
-          "source": "Crude Oil Prices Today | OilPrice.com",
-          "source_url": "https://oilprice.com",
-          "pub_kst": "2026-12-02T05:00+09:00"
+          "id": "42c29dc526ed6bae5efda54d",
+          "title": "Brent Crude Rises Above US$60 per Barrel Amid Venezuelan Supply Developments - NewsGhana",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdm5SdzB3bnFYdkxaUTVnaC1zSFNPQW5hU1ZMY1pIZmxYZndDYUhuX1ZSMHV6RG5TYmlIZ0Y2ejIzeGtWUWdMVl96WEZlNHZvR3ZEYWZLcWhFcXFGVUU5bklNejU3MTJDTGJOUHV4RGt6MkxtNnZKaXZmNXIwX1BDMHMwa2I0dUxIeVNHRl91aHZubnJoUXNKb3ZuUnU5MUZPUHI4?oc=5",
+          "source": "NewsGhana",
+          "source_url": "https://newsghana.com.gh",
+          "pub_kst": "2026-01-08T17:00+09:00"
         }
       ],
-      "queued_at": "2026-12-05T03:04:10+09:00",
-      "attempts": 1,
-      "invalid_items": []
+      "queued_at": "2026-12-05T09:52:21+09:00",
+      "attempts": 0
     }
   },
   "receipts": [
@@ -3546,6 +3545,16 @@
       "ids": [
         "aef4d058e31bdb96a0f62fbb"
       ]
+    },
+    {
+      "key": "spr:news:spr_article_ebfbf4d8c03634179ac270c6",
+      "reason": "expired_unverified_no_telegram_delivery",
+      "at": "2026-12-05T09:52:17+09:00",
+      "ids": [
+        "ebfbf4d8c03634179ac270c6"
+      ],
+      "delivered": false,
+      "archived": true
     }
   ],
   "observed_data": {
@@ -6381,6 +6390,29 @@
         "attempts": 1,
         "invalid_items": [],
         "held_items": []
+      }
+    },
+    "spr:news:spr_article_ebfbf4d8c03634179ac270c6": {
+      "archived_at": "2026-12-05T09:52:17+09:00",
+      "reason": "expired_unverified_no_telegram_delivery",
+      "entry": {
+        "topic": "spr",
+        "kind": "news",
+        "event_key": "spr_article_ebfbf4d8c03634179ac270c6",
+        "status": "enrichment_pending",
+        "items": [
+          {
+            "id": "ebfbf4d8c03634179ac270c6",
+            "title": "Why Venezuela's New Oil Output Target Isn't As Achievable As It Looks - Crude Oil Prices Today | OilPrice.com",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnhHeDdxdldUNE5Ma1ViWWRJejJLYUVjRVlrem1SMW1kT2pFdnhBMnJvbW0xbDJ0blpxZEhtZmlQMTQ1bVhyYzFLb3Q0eXVma0w1OXZTY3RGTUtiaFlVZHN2bnBsM1ZPWm9YTDNzOUMwV3RZZjAtdUZKWGVvcUM0YjBWS0Y2aGllM1R6WEdBZEZrNjNpVk41T2NLSC11V3lxM0JfaWN2Q0VsTUFwal8w0gG0AUFVX3lxTE1IM3RzVFFmeU96eXVpZ3VQWHoxaS1VUE9ubVRlYnNUUU0wck5CSlROUi00blRXZkNoU1oyc1FJMWZ3WGdTNlR3LURnc2wtZ2xDRjNaTWVLS3NoWTVuYzFfX2ZTVmREcndTSjA4cU91QVlGU2luYUxyaHZ0MWlZYW5Id1F6TFh1U0RmcV8ybmoxR3VvSExkNmpKOXFteVN4NS00YmxLb1ZWUUxCeVN2bjloeEppSQ?oc=5",
+            "source": "Crude Oil Prices Today | OilPrice.com",
+            "source_url": "https://oilprice.com",
+            "pub_kst": "2026-12-02T05:00+09:00"
+          }
+        ],
+        "queued_at": "2026-12-05T03:04:10+09:00",
+        "attempts": 1,
+        "invalid_items": []
       }
     }
   }
