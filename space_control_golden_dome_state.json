@@ -1,29 +1,18 @@
 {
   "bootstrap_sent": true,
-  "delivery_inflight": {
-    "direct_url": "https://www.eurasiantimes.com/chinas-answer-to-golden-dome-beijing-tests-space-based-interceptor-in-potential-sputnik-moment-for-u-s/",
-    "key": "reported:b39aad12f152f7e0c4fc075f",
-    "message": "<b>미국 우주통제·골든돔 중요 변화</b>\n\n<b>골든돔에 대한 중국의 대응은? 미국에 스푸트니크 쇼크와 같은 충격을 줄 수 있는 우주 기반 요격기를 시험하는 중국</b>\n• 단계: 언론 보도 · 정부 공식 확인 별도\n• 원문 게시일(한국시간): 2026-12-06 02:47 KST\n• 확인시각: 2026-12-06 03:13 KST\n• 계약·예산: 보도에 언급된 총사업비·계약 상한·확정 발주를 구분하며 미공개 금액을 추정하지 않음\n• 원문 금액(성격 미확인): $185 billion (약 244조1,722억원)\n• 환산 기준: 1달러=1,319.85원 · ECB 2026-12-04\n• <a href=\"https://www.eurasiantimes.com/chinas-answer-to-golden-dome-beijing-tests-space-based-interceptor-in-potential-sputnik-moment-for-u-s/\">원문 · EurAsian Times</a>",
-    "prepared_kst": "2026-12-06T03:13:24+09:00",
-    "published_date": "2026-12-06 02:47 KST",
-    "run_id": "47552367647",
-    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT2hMcWRhN25ublJYWkh2SlFxRDljMG90OUc3dWU0XzBQVHFfVEVLZGNCaTJweldiTWh3b3k1cnNkem8tTkxhc0p6Xzg3dG5OMTJFVXdoelZCZUlPbGUyMmpsSldHWXpQOW41TjVSa3B5eTVMNktBZmVCUC0yWVBGazVabVBXU3AyUmRYd1NIUk1COXpOU2JIb0FjTGx1SWphaWZvSzBsTE1rWGJER3BpOUpPYkdMQkhSUXgyVnpmckVST2xJSWY4VC1uWWJRd9IBzgFBVV95cUxPT2hMcWRhN25ublJYWkh2SlFxRDljMG90OUc3dWU0XzBQVHFfVEVLZGNCaTJweldiTWh3b3k1cnNkem8tTkxhc0p6Xzg3dG5OMTJFVXdoelZCZUlPbGUyMmpsSldHWXpQOW41TjVSa3B5eTVMNktBZmVCUC0yWVBGazVabVBXU3AyUmRYd1NIUk1COXpOU2JIb0FjTGx1SWphaWZvSzBsTE1rWGJER3BpOUpPYkdMQkhSUXgyVnpmckVST2xJSWY4VC1uWWJRdw",
-    "stage": "보도",
-    "status": "outcome_unconfirmed",
-    "title": "China’s Answer to Golden Dome? Beijing Tests Space-Based Interceptor in Potential Sputnik Moment for U.S."
-  },
-  "delivery_queue": [
-    {
+  "delivery_queue": [],
+  "delivery_receipts": {
+    "reported:b39aad12f152f7e0c4fc075f": {
+      "bot_username": "khs88798879_bot",
+      "chat_id_match": true,
+      "confirmed_at_kst": "2026-12-06T03:13:27+09:00",
       "direct_url": "https://www.eurasiantimes.com/chinas-answer-to-golden-dome-beijing-tests-space-based-interceptor-in-potential-sputnik-moment-for-u-s/",
-      "key": "reported:b39aad12f152f7e0c4fc075f",
-      "message": "<b>미국 우주통제·골든돔 중요 변화</b>\n\n<b>골든돔에 대한 중국의 대응은? 미국에 스푸트니크 쇼크와 같은 충격을 줄 수 있는 우주 기반 요격기를 시험하는 중국</b>\n• 단계: 언론 보도 · 정부 공식 확인 별도\n• 원문 게시일(한국시간): 2026-12-06 02:47 KST\n• 확인시각: 2026-12-06 03:13 KST\n• 계약·예산: 보도에 언급된 총사업비·계약 상한·확정 발주를 구분하며 미공개 금액을 추정하지 않음\n• 원문 금액(성격 미확인): $185 billion (약 244조1,722억원)\n• 환산 기준: 1달러=1,319.85원 · ECB 2026-12-04\n• <a href=\"https://www.eurasiantimes.com/chinas-answer-to-golden-dome-beijing-tests-space-based-interceptor-in-potential-sputnik-moment-for-u-s/\">원문 · EurAsian Times</a>",
-      "published_date": "2026-12-06 02:47 KST",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT2hMcWRhN25ublJYWkh2SlFxRDljMG90OUc3dWU0XzBQVHFfVEVLZGNCaTJweldiTWh3b3k1cnNkem8tTkxhc0p6Xzg3dG5OMTJFVXdoelZCZUlPbGUyMmpsSldHWXpQOW41TjVSa3B5eTVMNktBZmVCUC0yWVBGazVabVBXU3AyUmRYd1NIUk1COXpOU2JIb0FjTGx1SWphaWZvSzBsTE1rWGJER3BpOUpPYkdMQkhSUXgyVnpmckVST2xJSWY4VC1uWWJRd9IBzgFBVV95cUxPT2hMcWRhN25ublJYWkh2SlFxRDljMG90OUc3dWU0XzBQVHFfVEVLZGNCaTJweldiTWh3b3k1cnNkem8tTkxhc0p6Xzg3dG5OMTJFVXdoelZCZUlPbGUyMmpsSldHWXpQOW41TjVSa3B5eTVMNktBZmVCUC0yWVBGazVabVBXU3AyUmRYd1NIUk1COXpOU2JIb0FjTGx1SWphaWZvSzBsTE1rWGJER3BpOUpPYkdMQkhSUXgyVnpmckVST2xJSWY4VC1uWWJRdw",
-      "stage": "보도",
+      "message_id": 709,
+      "run_id": "47552367647",
+      "status": "confirmed",
       "title": "China’s Answer to Golden Dome? Beijing Tests Space-Based Interceptor in Potential Sputnik Moment for U.S."
     }
-  ],
-  "delivery_receipts": {},
+  },
   "delivery_uncertain": {},
   "historical_aliases": {
     "reported:golden-dome:2026-11-30:competition-exclusion": {
@@ -50,6 +39,7 @@
     "2026-09-16|space_control||us confirms for first time it has space control weapons lbc co uk",
     "2026-09-16|space_defense||air force evolves deploys space control weapons into orbit investor s business daily",
     "2026-09-16|space_defense||china warns us as america confirms space control weapons are in orbit raising arms",
+    "reported:b39aad12f152f7e0c4fc075f",
     "sbi|budget|sector|unknown|na",
     "sbi|status|SpaceX|2026-12|185000000000",
     "sbi|status|SpaceX|2026-12|na",
