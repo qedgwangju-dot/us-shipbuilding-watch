@@ -1,6 +1,6 @@
 {
   "bootstrap_sent": true,
-  "energy_checked_kst": "2026-12-05T13:04:19+09:00",
+  "energy_checked_kst": "2026-12-05T22:14:40+09:00",
   "energy_source_health": {
     "Jij": {
       "coverage": "candidates_found",
@@ -21,12 +21,16 @@
       "unverified_articles": 1
     },
     "QuEra": {
-      "error": "HTTPError",
-      "index": "failed"
+      "coverage": "zero_candidate_coverage_unverified",
+      "index": "ok",
+      "links": 0,
+      "unverified_articles": 0
     },
     "Quantinuum": {
-      "error": "HTTPError",
-      "index": "failed"
+      "coverage": "zero_candidate_coverage_unverified",
+      "index": "ok",
+      "links": 0,
+      "unverified_articles": 0
     }
   },
   "events": [
@@ -39,7 +43,7 @@
     "IonQ|정부 기술검증·계약|darpa|qbi-stage-c-2026-10-07"
   ],
   "initialized": true,
-  "last_checked_kst": "2026-12-05T13:04:17+09:00",
+  "last_checked_kst": "2026-12-05T22:14:20+09:00",
   "retry_candidates": [],
   "sources": {
     "D-Wave 공식 뉴스": [
@@ -59,6 +63,7 @@
       "https://www.ionq.com/news/ionq-and-sdt-announce-the-first-strategic-partnership-to-bring-both-advanced-quantum-computing-and-quantum-networking-to-the-asia-pacific-region",
       "https://www.ionq.com/news/ionq-announces-partnership-with-quantumct-to-expand-quantum-computing-access",
       "https://www.ionq.com/news/ionq-demonstrates-world-first-quantum-memory-enhanced-interconnect-for-distributed-quantum-applications",
+      "https://www.ionq.com/news/ionq-selected-for-uks-proqure-national-quantum-computing-programme-becomes-only-company-with-validation-from-multiple-uk-and-u-s-national-quantum-programs",
       "https://www.ionq.com/news/ionq-to-advance-quantum-supercomputing-by-bringing-first-qpu-to-nvidia-accelerated-quantum-research-center",
       "https://www.ionq.com/news/ionqs-superion-256-platform-selected-by-florida-international-university-for-flagship-deployment"
     ],
