@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "spr:news:spr_venezuela_oil_agreement_20260831": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_venezuela_oil_agreement_20260831",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "67ad9966bedfae9b8548a94c",
+          "title": "Trump says 65 billion barrels of Venezuelan oil belong to the US - MLQ.ai",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcU1kbzhtTkE4SXVpR1RyN2hfcHNKSlQxTmstYUJMa0hVa2dUT3ctWkdtUWpzblhDYXlzU3NiU0lwQWxidW4wVk95V3lRb0NwSU5yTEJydktKTmNNU0hOQ0c0THNOOUV0RFRNbnJwTmgwYVpPdDVaMjRJRGxyX2c2blE1TWxnbDUtWWdfZjdR?oc=5",
+          "source": "MLQ.ai",
+          "source_url": "https://mlq.ai",
+          "pub_kst": "2026-12-06T02:22+09:00"
+        }
+      ],
+      "queued_at": "2026-12-06T08:22:40+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
