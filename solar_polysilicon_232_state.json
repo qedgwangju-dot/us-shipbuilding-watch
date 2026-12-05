@@ -2,7 +2,8 @@
   "bootstrap_sent": true,
   "event_keys": [
     "stockpiling|2026-09-24|measures to restrict stockpiling of polysilicon and polysilicon derivatives under proclamation 11052",
-    "stockpiling|2026-11-06|agency information collection activities submission to the office of management and budget omb for"
+    "stockpiling|2026-11-06|agency information collection activities submission to the office of management and budget omb for",
+    "tariff|2026-12-07|notice of clarifications to the harmonized tariff schedule of the united states for duties"
   ],
   "fr_docs": [
     "2010-33122",
@@ -30,6 +31,7 @@
     "2026-16400",
     "2026-19537",
     "2026-22726",
+    "2026-24712",
     "E8-24024",
     "E9-12456",
     "E9-19675"
