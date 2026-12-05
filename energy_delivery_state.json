@@ -1,6 +1,43 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:rfs_sre_2025_package_20260831": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "rfs_sre_2025_package_20260831",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "c29a5b0e0c73e7b4fb2c15aa",
+          "title": "Clean Fuels, Others Write President Trump Objecting to Small Refinery Exemptions - Oklahoma Farm Report",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NVzA3LWFCQXViX3NydVk2b2VoU1IyZWoxeTY2VUIwM1E0bnU4OEhoTkl3UndYRTBCMW9CaGE0dnBVekloa1hGR1NfMUg5cVFOa2x3andPUkJYcTRkUmtV?oc=5",
+          "source": "Oklahoma Farm Report",
+          "source_url": "https://oklahomafarmreport.com",
+          "pub_kst": "2026-11-25T17:11+09:00"
+        }
+      ],
+      "queued_at": "2026-12-06T02:24:29+09:00",
+      "attempts": 0
+    },
+    "refinery:news:refinery_article_25fa45c9e4911f397836ed42": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_25fa45c9e4911f397836ed42",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "25fa45c9e4911f397836ed42",
+          "title": "Annual Compliance Data for Obligated Parties and Renewable Fuel Exporters under the Renewable Fuel Standard (RFS) Program - U.S. Environmental Protection Agency (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWlJlVW5RVS0zWVA1bkpHYlN1bm1yVkNnbGFNejV0cEE1b0d5Ty1PM0U2UUszcjFsWTRrTFhKcndQLUdUaXhmWVVVQmY4OFFMWnJZbE9tdUh1TzczTFlSTHpOR1N4MTVnQ3hpQzhoR2UtdUYyd2xPM3o0cTk1bC1wZkR4ejNYbllSUlU5WjdmNEpYZ3JhTEZza0NkcjZQS2FSN3dKRzh5d3g1bDFIb0RsSVh5cDZsenNhRE51YldDUmFkVERGQUZEOFVONA?oc=5",
+          "source": "U.S. Environmental Protection Agency (.gov)",
+          "source_url": "https://19january2021snapshot.epa.gov",
+          "pub_kst": "2020-11-17T17:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-06T02:24:29+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
