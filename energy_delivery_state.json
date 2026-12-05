@@ -1,25 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "spr:news:spr_article_42c29dc526ed6bae5efda54d": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_42c29dc526ed6bae5efda54d",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "42c29dc526ed6bae5efda54d",
-          "title": "Brent Crude Rises Above US$60 per Barrel Amid Venezuelan Supply Developments - NewsGhana",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdm5SdzB3bnFYdkxaUTVnaC1zSFNPQW5hU1ZMY1pIZmxYZndDYUhuX1ZSMHV6RG5TYmlIZ0Y2ejIzeGtWUWdMVl96WEZlNHZvR3ZEYWZLcWhFcXFGVUU5bklNejU3MTJDTGJOUHV4RGt6MkxtNnZKaXZmNXIwX1BDMHMwa2I0dUxIeVNHRl91aHZubnJoUXNKb3ZuUnU5MUZPUHI4?oc=5",
-          "source": "NewsGhana",
-          "source_url": "https://newsghana.com.gh",
-          "pub_kst": "2026-01-08T17:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-05T09:52:21+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3555,6 +3536,14 @@
       ],
       "delivered": false,
       "archived": true
+    },
+    {
+      "key": "spr:news:spr_article_42c29dc526ed6bae5efda54d",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-05T09:52:23+09:00",
+      "ids": [
+        "42c29dc526ed6bae5efda54d"
+      ]
     }
   ],
   "observed_data": {
