@@ -1,25 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "refinery:news:rfs_sre_2025_package_20260831": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "rfs_sre_2025_package_20260831",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "5d10224204c24c2d14d1106d",
-          "title": "Biofuel groups call on EPA to quickly finalize SRE reallocation proposal - Biodiesel Magazine",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHBadmpVdG9nLWRBcXpkcW5pNmFLekYtMW44QW84NUwwdjNOT3NacTFXNjJxcnJ0V2E4aDI2dUpLZGlHX0xRZ3RtNkstenhaTXVYX1loWHFyRzNLdXZiQVU1emxhazhSU3hJVXhaOG91dkk1TjJGSi1Ud2dIaXJqRjNnVGoxYWs2RUNjRmFZYTdqUlZPVklPSGJRS0U2M2x5QmJHMUpvSExYR2pCRVQtWA?oc=5",
-          "source": "Biodiesel Magazine",
-          "source_url": "https://biodieselmagazine.com",
-          "pub_kst": "2026-11-04T17:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-06T22:05:03+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3594,6 +3575,14 @@
       "at": "2026-12-06T08:22:42+09:00",
       "ids": [
         "67ad9966bedfae9b8548a94c"
+      ]
+    },
+    {
+      "key": "refinery:news:rfs_sre_2025_package_20260831",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-06T22:05:05+09:00",
+      "ids": [
+        "5d10224204c24c2d14d1106d"
       ]
     }
   ],
