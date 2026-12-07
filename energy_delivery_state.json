@@ -5,7 +5,7 @@
       "topic": "spr",
       "kind": "news",
       "event_key": "spr_article_4a242937b9a448c5e4f9365b",
-      "status": "enrichment_pending",
+      "status": "source_blocked",
       "items": [
         {
           "id": "4a242937b9a448c5e4f9365b",
@@ -13,17 +13,27 @@
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nV0ZZMVBTVkFkeGpTZThnOVVmSm1OR1ZaLVg3MFRVQjdxMW9zUWVabVhGWC1aemtVbnhiR21EelNNa0p3Y1RHVGhOU2ZSMDV2aEN2Q3AtQ2hPVzBydnpZX3AzUUZKcmluTFFPVGx3UGVSMHJm?oc=5",
           "source": "Axios",
           "source_url": "https://www.axios.com",
-          "pub_kst": "2026-12-07T00:08+09:00"
+          "pub_kst": "2026-12-07T00:08+09:00",
+          "_source_blocked": true,
+          "_source_failure": {
+            "stage": "news_decode",
+            "reason": "http_rate_limit",
+            "blocked_before_request": false,
+            "provider": "www.google.com",
+            "request_url_sha256": "5bb960c54a17d1e41f91ad6501c365cd8ddcbe15873337f6b89bfdfecf4912da",
+            "http_status": 429
+          }
         }
       ],
       "queued_at": "2026-12-07T11:36:17+09:00",
-      "attempts": 0
+      "attempts": 1,
+      "invalid_items": []
     },
     "spr:news:spr_article_053085ceecde91fc09664eed": {
       "topic": "spr",
       "kind": "news",
       "event_key": "spr_article_053085ceecde91fc09664eed",
-      "status": "enrichment_pending",
+      "status": "source_blocked",
       "items": [
         {
           "id": "053085ceecde91fc09664eed",
@@ -31,11 +41,25 @@
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83ZVc1N0FVMlZPRFBweWk2OHQwRVVPb2N6U2JTMjBwMklzZmFwbEpjU3lYaG9Rc2JSOHhUOHplOUFkemg0OHhJTU50ajNQVlFtNjVobGpIX2wwWE4xRkVBZFlFczE3SnBBRk5XOXVmaFN6VHpOZ05WTFNpWFN4NjA?oc=5",
           "source": "CNN",
           "source_url": "https://www.cnn.com",
-          "pub_kst": "2026-12-04T23:00+09:00"
+          "pub_kst": "2026-12-04T23:00+09:00",
+          "_source_blocked": true,
+          "_source_failure": {
+            "stage": "news_decode",
+            "reason": "in_run_circuit",
+            "blocked_before_request": true,
+            "provider": "news.google.com",
+            "request_url_sha256": "317b02c32e68def68cca030c3a1a5bdfcd614b92e75705cdaacc3318f06be5ab",
+            "origin_provider": "www.google.com",
+            "origin_request_url_sha256": "5bb960c54a17d1e41f91ad6501c365cd8ddcbe15873337f6b89bfdfecf4912da",
+            "origin_http_status": 429,
+            "origin_stage": "news_decode",
+            "origin_reason": "http_rate_limit"
+          }
         }
       ],
       "queued_at": "2026-12-07T11:36:17+09:00",
-      "attempts": 0
+      "attempts": 1,
+      "invalid_items": []
     }
   },
   "receipts": [
