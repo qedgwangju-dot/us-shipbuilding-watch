@@ -397,6 +397,8 @@ class DeliveryStateTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "unavailable"):
                 w.collect_bok_notes()
 
+
+class TelegramAcknowledgementTests(unittest.TestCase):
     def test_recipient_is_never_discovered_from_untrusted_recent_updates(self):
         with mock.patch.object(w, "tg_api") as api:
             with self.assertRaisesRegex(RuntimeError, "secret is required"):
@@ -409,8 +411,6 @@ class DeliveryStateTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "not be verified"):
                 w.resolve_chat_id("fixture-token", "123")
 
-
-class TelegramAcknowledgementTests(unittest.TestCase):
     def response(self, payload, status=200):
         r = mock.Mock(status_code=status)
         if isinstance(payload, Exception): r.json.side_effect = payload
