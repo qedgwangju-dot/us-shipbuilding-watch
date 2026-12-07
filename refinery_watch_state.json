@@ -1,6 +1,7 @@
 {
   "initialized": true,
   "seen": [
+    "ad239fafe69b799987fe9720",
     "5d10224204c24c2d14d1106d",
     "25fa45c9e4911f397836ed42",
     "c29a5b0e0c73e7b4fb2c15aa",
@@ -472,7 +473,7 @@
     "c99a2657478daa3c4a8a896e",
     "a8e7de25f5234e183c67fd9e"
   ],
-  "last_run_kst": "2026-12-07T11:36:11+09:00",
+  "last_run_kst": "2026-12-07T21:02:20+09:00",
   "last_source_error_count": 0,
   "last_translation_error_count": 0,
   "events": {
