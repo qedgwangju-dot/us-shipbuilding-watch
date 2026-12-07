@@ -73,7 +73,8 @@ jobs:
         id: collect
         env:
           KHS887900_BOT_TOKEN: ${{ secrets.KHS887900_BOT_TOKEN }}
-          KHS887900_CHAT_ID: ${{ secrets.KHS887900_CHAT_ID }}
+          # Use the already configured private-chat route of this same bot when no dedicated ID exists.
+          KHS887900_CHAT_ID: ${{ secrets.KHS887900_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
         run: python semiconductor_consumption_watch_v6.py
 
       - name: 감시 상태 저장
