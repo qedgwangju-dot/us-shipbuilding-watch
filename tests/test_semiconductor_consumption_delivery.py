@@ -398,6 +398,35 @@ class DeliveryStateTests(unittest.TestCase):
                 w.collect_bok_notes()
 
 
+
+    def test_unverified_publication_never_fabricates_current_time_or_sends(self):
+        self.items = [self.item(pub_kst="")]
+        state = self.run_main(failed=True)
+        self.assertEqual(state["pending_items"]["key-1"]["stage"], "publication_date_unverified")
+        self.assertEqual(state["last_source_outcome"], "incomplete")
+        self.assertEqual(state["seen_keys"], [])
+        self.send.assert_not_called()
+
+    def test_old_gap_candidate_is_retained_for_review_not_sent_as_fresh(self):
+        old = copy.deepcopy(self.initial)
+        old["last_run_kst"] = (self.now - dt.timedelta(days=15)).isoformat()
+        w.STATE_PATH.write_text(json.dumps(old))
+        self.items = [self.item(pub_kst=(self.now - dt.timedelta(days=5)).isoformat())]
+        state = self.run_main()
+        self.assertIn("key-1", state["recovery_review"])
+        self.assertEqual(state["last_item_outcomes"]["key-1"]["status"], "historical_gap_review")
+        self.send.assert_not_called()
+
+    def test_official_bok_rss_uses_real_publication_time(self):
+        rss = b'<rss version="2.0"><channel><item><title>' + "반도체 수혜지역 소비".encode() + b'</title><link>https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=123</link><pubDate>Mon, 12 Oct 2026 03:00:00 GMT</pubDate></item></channel></rss>'
+        response = mock.Mock(content=rss)
+        with mock.patch.object(requests, "get", return_value=response) as request:
+            items = w.collect_bok_notes()
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["pub_kst"], "2026-10-12T12:00+09:00")
+        self.assertEqual(request.call_args.args[0], w.BOK_RSS_URL)
+
+
 class TelegramAcknowledgementTests(unittest.TestCase):
     def test_recipient_is_never_discovered_from_untrusted_recent_updates(self):
         with mock.patch.object(w, "tg_api") as api:

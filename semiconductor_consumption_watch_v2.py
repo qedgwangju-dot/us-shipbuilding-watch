@@ -25,6 +25,7 @@ DIAGNOSTICS_PATH = pathlib.Path("out/semiconductor_consumption_diagnostics.json"
 EXPECTED_BOT = "khs887900_bot"
 SCHEMA_VERSION = 2
 BOK_LIST_URL = "https://www.bok.or.kr/portal/bbs/P0002353/list.do?menuNo=200433"
+BOK_RSS_URL = "https://www.bok.or.kr/portal/bbs/P0002353/news.rss?menuNo=200433"
 MAX_ALERTS_PER_RUN = 6
 MAX_ITEM_AGE_HOURS = 72
 
@@ -210,6 +211,26 @@ def relevant_text(text):
     return (semicon and consumption) or (regional and consumption)
 
 
+def publication_time(value):
+    """Do not invent a publication time from the current execution clock."""
+    value = clean(value)
+    if not value:
+        return None
+    try:
+        parsed = parsedate_to_datetime(value)
+    except (ValueError, TypeError, OverflowError):
+        try:
+            parsed = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except (ValueError, TypeError):
+            return None
+    if parsed is None or parsed.tzinfo is None:
+        return None
+    parsed = parsed.astimezone(KST)
+    if parsed > now_kst() + dt.timedelta(minutes=5):
+        return None
+    return parsed
+
+
 def google_news_rss(query):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({
         "q": query, "hl": "ko", "gl": "KR", "ceid": "KR:ko",
@@ -217,6 +238,8 @@ def google_news_rss(query):
     r = requests.get(url, headers=HEADERS, timeout=25)
     r.raise_for_status()
     root = ET.fromstring(r.content)
+    if root.tag != "rss" or root.find("./channel") is None:
+        raise RuntimeError("Google News RSS structure invalid")
     out = []
     for node in root.findall("./channel/item"):
         title = clean(node.findtext("title"))
@@ -224,16 +247,10 @@ def google_news_rss(query):
         source_el = node.find("source")
         source = clean(source_el.text) if source_el is not None else ""
         pub_raw = clean(node.findtext("pubDate"))
-        try:
-            pub = parsedate_to_datetime(pub_raw)
-            if pub.tzinfo is None:
-                pub = pub.replace(tzinfo=dt.timezone.utc)
-            pub_kst = pub.astimezone(KST)
-        except Exception:
-            pub_kst = now_kst()
+        pub_kst = publication_time(pub_raw)
         item = {
             "title": title, "link": link, "source": source,
-            "pub_kst": pub_kst.isoformat(timespec="minutes"), "kind": "news",
+            "pub_kst": pub_kst.isoformat(timespec="minutes") if pub_kst else "", "kind": "news",
         }
         item["key"] = stable_key(item)
         out.append(item)
@@ -241,11 +258,36 @@ def google_news_rss(query):
 
 
 def collect_bok_notes():
+    # The BOK publishes this exact RSS URL on its official RSS directory.
+    # A valid feed, not an empty maintenance page, is required to establish coverage.
+    try:
+        r = requests.get(BOK_RSS_URL, headers=HEADERS, timeout=25)
+        r.raise_for_status()
+        root = ET.fromstring(r.content)
+        nodes = root.findall("./channel/item")
+        if root.tag != "rss" or not nodes:
+            raise RuntimeError("BOK RSS empty or invalid")
+        out = []
+        for node in nodes:
+            title = clean(node.findtext("title"))
+            link = urllib.parse.urljoin(BOK_LIST_URL, clean(node.findtext("link")))
+            if not title or urllib.parse.urlsplit(link).hostname not in {"bok.or.kr", "www.bok.or.kr"}:
+                raise RuntimeError("BOK RSS item identity invalid")
+            if not relevant_text(title):
+                continue
+            pub = publication_time(node.findtext("pubDate"))
+            item = {"title": title, "link": link, "source": "한국은행",
+                    "pub_kst": pub.isoformat(timespec="minutes") if pub else "", "kind": "bok"}
+            item["key"] = stable_key(item)
+            out.append(item)
+        return out
+    except Exception:
+        # Fallback to the existing list when the official feed is unreachable.
+        pass
     r = requests.get(BOK_LIST_URL, headers=HEADERS, timeout=25)
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
-    out = []
-    valid_links = 0
+    out, valid_links = [], 0
     for a in soup.select("a[href]"):
         title = clean(a.get_text(" ", strip=True))
         href = clean(a.get("href"))
@@ -254,17 +296,23 @@ def collect_bok_notes():
         valid_links += 1
         if not relevant_text(title):
             continue
-        item = {
-            "title": title,
-            "link": urllib.parse.urljoin(BOK_LIST_URL, href),
-            "source": "한국은행",
-            "pub_kst": now_kst().isoformat(timespec="minutes"),
-            "kind": "bok",
-        }
+        row = a.find_parent(["li", "tr"])
+        m = re.search(r"(?<!\d)(20\d{2})[.\-/]\s*(\d{1,2})[.\-/]\s*(\d{1,2})(?!\d)",
+                      clean(row.get_text(" ", strip=True)) if row else "")
+        pub = ""
+        if m:
+            try:
+                date = dt.date(*map(int, m.groups()))
+                if date <= now_kst().date():
+                    pub = dt.datetime.combine(date, dt.time.min, KST).isoformat(timespec="minutes")
+            except ValueError:
+                pass
+        item = {"title": title, "link": urllib.parse.urljoin(BOK_LIST_URL, href),
+                "source": "한국은행", "pub_kst": pub, "pub_precision": "date", "kind": "bok"}
         item["key"] = stable_key(item)
         out.append(item)
     if not valid_links:
-        raise RuntimeError("BOK issue-note list unavailable or unrecognized")
+        raise RuntimeError("BOK issue-note RSS and list unavailable or unrecognized")
     return out
 
 
@@ -387,14 +435,13 @@ def build_alert(item, url, sentences):
     )
 
 
+def item_publication(item):
+    return publication_time(item.get("pub_kst", ""))
+
+
 def is_recent(item):
-    try:
-        pub = dt.datetime.fromisoformat(item["pub_kst"])
-        if pub.tzinfo is None:
-            pub = pub.replace(tzinfo=KST)
-        return now_kst() - pub.astimezone(KST) <= dt.timedelta(hours=MAX_ITEM_AGE_HOURS)
-    except Exception:
-        return True
+    pub = item_publication(item)
+    return pub is not None and now_kst() - pub <= dt.timedelta(hours=MAX_ITEM_AGE_HOURS)
 
 
 def fuzzy_duplicate(item, recent_titles):
@@ -464,6 +511,14 @@ def main():
                                     "bot_or_recipient_unverified")
     items, errors = collect_items()
     errors = list(errors)
+    # Save the last pre-outage collection boundary for historical review.
+    previous_collection = state.get("last_successful_collection_kst") or state.get("last_run_kst")
+    previous_time = publication_time(previous_collection)
+    if previous_time and now_kst() - previous_time > dt.timedelta(hours=MAX_ITEM_AGE_HOURS):
+        state.setdefault("recovery_gap_start_kst", previous_time.isoformat(timespec="seconds"))
+    invalid_dates = sum(1 for item in items if not item_publication(item))
+    if invalid_dates:
+        errors.append(f"source_publication_date_unverified:{invalid_dates}")
     state["last_source_outcome"] = "incomplete" if errors else "queried"
     state["last_delivery_preflight"] = "blocked" if delivery_error else "verified"
     state["last_delivery_preflight_error"] = delivery_error
@@ -603,8 +658,21 @@ def main():
         if send_attempt_count >= MAX_ALERTS_PER_RUN:
             queue(item, "pending_cap", stage="run_alert_limit")
             continue
+        pub = item_publication(item)
+        if pub is None:
+            queue(item, "pending_pre_send", stage="publication_date_unverified")
+            errors.append(f"{key}: publication_date_unverified")
+            continue
         if not is_recent(item) and not prior.get("eligible_at_discovery"):
-            terminal(item, "suppressed_stale")
+            gap_start = publication_time(state.get("recovery_gap_start_kst", ""))
+            if gap_start and pub > gap_start:
+                # No automatic replay outside the agreed 72-hour window: retain
+                # candidates for reconciliation against historical delivery evidence.
+                review = state.setdefault("recovery_review", {})
+                review[key] = {"item": dict(item), "reason": "historical_gap_delivery_unverified"}
+                terminal(item, "historical_gap_review")
+            else:
+                terminal(item, "suppressed_stale")
             continue
         if fuzzy_duplicate(item, recent_titles):
             duplicate_suppressed += 1
@@ -721,6 +789,8 @@ def main():
         "last_errors", "last_error_count", "last_item_outcomes",
         "last_source_outcome", "last_delivery_preflight", "last_delivery_preflight_error",
     )}
+    report["recovery_review_count"] = len(state.get("recovery_review", {}))
+    report["recovery_gap_start_kst"] = state.get("recovery_gap_start_kst")
     DIAGNOSTICS_PATH.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("tesla_scan_summary=" + json.dumps({k: v for k, v in report.items() if k not in {"last_item_outcomes", "last_errors"}}, sort_keys=True))
     if errors:
