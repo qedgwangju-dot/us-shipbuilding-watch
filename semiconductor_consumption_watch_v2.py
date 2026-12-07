@@ -102,7 +102,12 @@ def canonical_url(url):
         p = urllib.parse.urlsplit(url)
         host = (p.hostname or "").lower()
         path = re.sub(r"/+", "/", p.path or "/").rstrip("/") or "/"
-        return urllib.parse.urlunsplit((p.scheme.lower(), host, path, "", ""))
+        # Keep article identity (idxno, nttId, article_id, etc.).
+        pairs = urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+        tracking = {"fbclid", "gclid", "dclid", "igshid", "mc_cid", "mc_eid", "outputtype"}
+        query = urllib.parse.urlencode(sorted((k, v) for k, v in pairs
+            if not k.lower().startswith("utm_") and k.lower() not in tracking))
+        return urllib.parse.urlunsplit((p.scheme.lower(), host, path, query, ""))
     except Exception:
         return clean(url)
 
@@ -163,16 +168,17 @@ def validate_bot(token):
 
 
 def resolve_chat_id(token, configured=""):
+    # getUpdates is an ephemeral inbox, not a destination registry.
+    # Never select a different private chat simply because it messaged last.
     configured = clean(configured)
-    if configured:
-        return configured
-    updates = tg_api(token, "getUpdates").get("result") or []
-    for update in reversed(updates):
-        msg = update.get("message") or update.get("edited_message") or {}
-        chat = msg.get("chat") or {}
-        if chat.get("id") is not None and chat.get("type") == "private":
-            return str(chat["id"])
-    raise RuntimeError(f"@{EXPECTED_BOT}에서 /start를 먼저 보내야 합니다")
+    if not configured:
+        raise RuntimeError("KHS887900_CHAT_ID secret is required; recipient not verified")
+    if not re.fullmatch(r"[1-9]\d*", configured):
+        raise RuntimeError("KHS887900_CHAT_ID must be the confirmed private chat ID")
+    chat = tg_api(token, "getChat", {"chat_id": configured}).get("result") or {}
+    if str(chat.get("id")) != configured or chat.get("type") != "private":
+        raise RuntimeError("Configured private Telegram recipient could not be verified")
+    return configured
 
 
 def send_telegram(token, chat_id, text):
@@ -199,7 +205,7 @@ def send_telegram(token, chat_id, text):
 def relevant_text(text):
     low = clean(text).lower()
     semicon = any(t.lower() in low for t in SEMICON_TERMS)
-    consumption = any(t.lower() in low for t in CONSUMPTION_TERMS)
+    consumption = any(t.lower() in low for t in CONSUMPTION_TERMS if t not in REGIONAL_TERMS)
     regional = any(t.lower() in low for t in REGIONAL_TERMS)
     return (semicon and consumption) or (regional and consumption)
 
@@ -239,10 +245,14 @@ def collect_bok_notes():
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     out = []
+    valid_links = 0
     for a in soup.select("a[href]"):
         title = clean(a.get_text(" ", strip=True))
         href = clean(a.get("href"))
-        if not title or "P0002353" not in href or "view.do" not in href or not relevant_text(title):
+        if not title or "P0002353" not in href or "view.do" not in href:
+            continue
+        valid_links += 1
+        if not relevant_text(title):
             continue
         item = {
             "title": title,
@@ -253,6 +263,8 @@ def collect_bok_notes():
         }
         item["key"] = stable_key(item)
         out.append(item)
+    if not valid_links:
+        raise RuntimeError("BOK issue-note list unavailable or unrecognized")
     return out
 
 
@@ -430,17 +442,35 @@ def main():
             path.unlink()
     token = clean(os.getenv("KHS887900_BOT_TOKEN"))
     configured_chat_id = clean(os.getenv("KHS887900_CHAT_ID"))
-    if not token:
-        raise RuntimeError("KHS887900_BOT_TOKEN secret이 없습니다")
-
     # Do not turn unreadable existing history into a fresh baseline.
     state = load_state()
     if not isinstance(state, dict):
         raise RuntimeError("Invalid consumption state; refusing to reset deduplication")
-    validate_bot(token)
-    chat_id = resolve_chat_id(token, configured_chat_id)
+    # Collection must continue during an authentication/recipient outage.
+    # Never expose credentials, chat identifiers or raw Telegram exceptions.
+    chat_id = None
+    delivery_error = None
+    try:
+        if not token:
+            raise RuntimeError("KHS887900_BOT_TOKEN secret missing")
+        validate_bot(token)
+        if not configured_chat_id:
+            raise RuntimeError("KHS887900_CHAT_ID secret missing")
+        chat_id = resolve_chat_id(token, configured_chat_id)
+    except Exception as exc:
+        delivery_error = safe_item_error("telegram_preflight", exc)
+        delivery_error["reason"] = ("token_missing" if not token else
+                                    "chat_id_missing" if not configured_chat_id else
+                                    "bot_or_recipient_unverified")
     items, errors = collect_items()
     errors = list(errors)
+    state["last_source_outcome"] = "incomplete" if errors else "queried"
+    state["last_delivery_preflight"] = "blocked" if delivery_error else "verified"
+    state["last_delivery_preflight_error"] = delivery_error
+    if not errors:
+        state["last_successful_collection_kst"] = now_kst().isoformat(timespec="seconds")
+    if delivery_error:
+        errors.append("telegram_preflight:" + delivery_error["reason"])
 
     # Preserve the existing v1 -> v2 baseline policy. Existing v2 seen history,
     # including the historical 43 items, is never cleared or replayed here.
@@ -509,7 +539,9 @@ def main():
 
     def queue(item, status, **details):
         previous = pending.get(item["key"], {})
-        preserved = {k: previous[k] for k in ("canonical_url", "message_sha256", "destination_sha256", "checkpoint_commit") if k in previous}
+        preserved = {k: previous[k] for k in ("canonical_url", "message_sha256", "destination_sha256", "checkpoint_commit", "eligible_at_discovery") if k in previous}
+        if "eligible_at_discovery" not in preserved:
+            preserved["eligible_at_discovery"] = is_recent(item)
         pending[item["key"]] = {
             **preserved, "item": dict(item), "status": status,
             "updated_at_kst": now_kst().isoformat(timespec="seconds"), **details,
@@ -571,12 +603,16 @@ def main():
         if send_attempt_count >= MAX_ALERTS_PER_RUN:
             queue(item, "pending_cap", stage="run_alert_limit")
             continue
-        if not is_recent(item):
+        if not is_recent(item) and not prior.get("eligible_at_discovery"):
             terminal(item, "suppressed_stale")
             continue
         if fuzzy_duplicate(item, recent_titles):
             duplicate_suppressed += 1
             terminal(item, "suppressed_fuzzy_duplicate")
+            continue
+        # During delivery outages, retain candidates without marking them sent.
+        if delivery_error:
+            queue(item, "pending_pre_send", stage="telegram_preflight", reason=delivery_error["reason"])
             continue
         # An alias of an uncertain send must not become an automatic retry.
         uncertain = [r for r in pending.values() if r.get("status") in {"delivery_unknown", "delivery_unknown_duplicate"}]
@@ -611,6 +647,8 @@ def main():
             message = build_alert(item, url, sentences)
             if not clean(message):
                 raise RuntimeError("Empty alert")
+            if len(message) > 3900:
+                raise RuntimeError("Alert too long; refusing partial HTML transmission")
         except Exception as exc:
             detail = safe_item_error(stage, exc)
             queue(item, "pending_pre_send", **detail)
@@ -681,6 +719,7 @@ def main():
         "last_sent_count", "last_duplicate_suppressed", "last_pending_count",
         "last_send_attempt_count",
         "last_errors", "last_error_count", "last_item_outcomes",
+        "last_source_outcome", "last_delivery_preflight", "last_delivery_preflight_error",
     )}
     DIAGNOSTICS_PATH.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("tesla_scan_summary=" + json.dumps({k: v for k, v in report.items() if k not in {"last_item_outcomes", "last_errors"}}, sort_keys=True))

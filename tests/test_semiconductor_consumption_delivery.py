@@ -341,6 +341,75 @@ class DeliveryStateTests(unittest.TestCase):
         self.assertTrue(state['last_errors'])
 
 
+
+    def test_missing_chat_keeps_fresh_candidates_and_reports_collection_separately(self):
+        self.items = [self.item()]
+        with mock.patch.dict(os.environ, {"KHS887900_CHAT_ID": ""}):
+            state = self.run_main(failed=True)
+        self.collect.assert_called_once()
+        self.send.assert_not_called()
+        self.assertEqual(state["last_source_outcome"], "queried")
+        self.assertEqual(state["last_delivery_preflight"], "blocked")
+        self.assertEqual(state["last_delivery_preflight_error"]["reason"], "chat_id_missing")
+        self.assertEqual(state["seen_keys"], [])
+        self.assertTrue(state["pending_items"]["key-1"]["eligible_at_discovery"])
+        self.now += dt.timedelta(hours=73)
+        self.items = []
+        state = self.run_main()
+        self.assertEqual(state["last_sent_count"], 1)
+        self.assertEqual(state["pending_items"], {})
+        self.send.assert_called_once()
+
+    def test_missing_token_and_source_failure_remain_separate(self):
+        self.collect.side_effect = None
+        self.collect.return_value = ([], ["source unavailable"])
+        with mock.patch.dict(os.environ, {"KHS887900_BOT_TOKEN": ""}):
+            state = self.run_main(failed=True)
+        self.assertEqual(state["last_source_outcome"], "incomplete")
+        self.assertEqual(state["last_delivery_preflight_error"]["reason"], "token_missing")
+        self.assertEqual(state["last_outcome"], "degraded")
+        self.send.assert_not_called()
+
+    def test_oversized_html_is_held_before_sending(self):
+        self.items = [self.item()]
+        self.format.side_effect = None
+        self.format.return_value = "<b>" + "가" * 3900 + "</b>"
+        state = self.run_main(failed=True)
+        self.assertEqual(state["pending_items"]["key-1"]["stage"], "alert_formatting")
+        self.durable.assert_not_called()
+        self.send.assert_not_called()
+
+    def test_query_parameter_article_ids_are_not_collapsed(self):
+        self.assertNotEqual(w.canonical_url("https://example.com/news/articleView.html?idxno=1"),
+                            w.canonical_url("https://example.com/news/articleView.html?idxno=2"))
+        self.assertEqual(w.canonical_url("https://example.com/news/articleView.html?idxno=1&utm_source=rss"),
+                         w.canonical_url("https://example.com/news/articleView.html?idxno=1"))
+        self.assertNotEqual(w.canonical_url("https://www.bok.or.kr/view.do?nttId=1"),
+                            w.canonical_url("https://www.bok.or.kr/view.do?nttId=2"))
+
+    def test_region_name_alone_does_not_count_as_consumption(self):
+        self.assertFalse(w.relevant_text("청주 도로 공사"))
+        self.assertTrue(w.relevant_text("청주 지역 백화점 소비 증가"))
+
+    def test_bok_empty_error_page_is_not_a_successful_no_news_scan(self):
+        response = mock.Mock(text="<html>콘텐츠 준비중입니다.</html>")
+        with mock.patch.object(requests, "get", return_value=response):
+            with self.assertRaisesRegex(RuntimeError, "unavailable"):
+                w.collect_bok_notes()
+
+    def test_recipient_is_never_discovered_from_untrusted_recent_updates(self):
+        with mock.patch.object(w, "tg_api") as api:
+            with self.assertRaisesRegex(RuntimeError, "secret is required"):
+                w.resolve_chat_id("fixture-token", "")
+            api.assert_not_called()
+            api.return_value = {"result": {"id": 123, "type": "private"}}
+            self.assertEqual(w.resolve_chat_id("fixture-token", "123"), "123")
+            api.assert_called_once_with("fixture-token", "getChat", {"chat_id": "123"})
+            api.return_value = {"result": {"id": 456, "type": "private"}}
+            with self.assertRaisesRegex(RuntimeError, "not be verified"):
+                w.resolve_chat_id("fixture-token", "123")
+
+
 class TelegramAcknowledgementTests(unittest.TestCase):
     def response(self, payload, status=200):
         r = mock.Mock(status_code=status)
