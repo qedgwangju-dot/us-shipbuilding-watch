@@ -60,6 +60,24 @@
       "queued_at": "2026-12-07T11:36:17+09:00",
       "attempts": 1,
       "invalid_items": []
+    },
+    "refinery:news:refinery_article_ad239fafe69b799987fe9720": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_ad239fafe69b799987fe9720",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "ad239fafe69b799987fe9720",
+          "title": "Renewable Fuel Standard Exemptions for Small Refineries - U.S. Environmental Protection Agency (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUHFQZzVEVHllYktyRlk3czJ6aVM4bTBkZ2UwbERDNTlEa3VjZWdwblB5enFZeW9XTVNVdm9sRjVoVTJpZzZpdGVTekV3QUZrb2JZQUk3Z1paV3E3VmNIdVZzY2dIMzluUC1jVVZ2TnJOV0o0YTBHSTh1X0g3NGpuc0tHeDRQZmZTSXU4T1RuRzlKZTFhQWNjeG9WbTVQTTJYRDRWRUxfZEI5TElsSllJeldCcHNwSlZaVTF2R1V3?oc=5",
+          "source": "U.S. Environmental Protection Agency (.gov)",
+          "source_url": "https://19january2021snapshot.epa.gov",
+          "pub_kst": "2020-03-18T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-07T21:02:17+09:00",
+      "attempts": 0
     }
   },
   "receipts": [
