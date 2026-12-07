@@ -151,10 +151,13 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-10-13T12:53:40+09:00",
-  "last_new_count": 4,
+  "last_run_kst": "2026-12-07T21:23:45+09:00",
+  "last_new_count": 16,
   "last_sent_count": 0,
-  "last_errors": [],
+  "last_errors": [
+    "반도체 호황 소비 자동차 백화점 테슬라: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%ED%98%B8%ED%99%A9+%EC%86%8C%EB%B9%84+%EC%9E%90%EB%8F%99%EC%B0%A8+%EB%B0%B1%ED%99%94%EC%A0%90+%ED%85%8C%EC%8A%AC%EB%9D%BC&hl=ko&gl=KR&ceid=KR%3Ako",
+    "telegram_preflight:chat_id_missing"
+  ],
   "schema_version": 2,
   "seen_keys": [
     "8969b95cf43257a249807159bc4cd0fa",
@@ -473,7 +476,23 @@
     "09fc1dc91bd3123869230647f74e2b7b",
     "4a0cd962c3833b7c757f6d5d1b3437b5",
     "205c7b288f7916d6a3c305fe3577ef02",
-    "7a83aa85192a33b070abb21e35662513"
+    "7a83aa85192a33b070abb21e35662513",
+    "52657e473ba53e46558a027c4dcc31ad",
+    "8f33298ad302a1ec477dd632bbb5d377",
+    "b359bb8c1a1811bd574c2cc957ed9c4b",
+    "53a212cc23fcb62a3971dc4c41d5d8d7",
+    "6df207a91457a353f39628775b4a2685",
+    "2d6f9eb9ef803f661f53327411c853fa",
+    "58c2e9bfc7f6ffe6fe7171964f6d5efa",
+    "1a88c2ee7c6458580b2d26a6caad4602",
+    "fa05cfb4e52bb43a536ea9930e385213",
+    "8dbbe4f92947ffcf06f54437b93ce793",
+    "b55c8bc7fb60f3d4b7c390cdc85c3258",
+    "e835adecb0eb525158fa525bfb184912",
+    "25e1eb929fa1b3e4648da6c2a1f7b466",
+    "b826f5d9a0c7114bec7075f78bdd62c0",
+    "4e74d20d09994b4710ac04a2fc3ab6ca",
+    "4ed3729323652ea5c4c872a54d990423"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1310,25 +1329,137 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
+  "last_outcome": "degraded",
   "pending_items": {},
   "delivery_receipts": {},
-  "last_candidate_count": 4,
+  "last_candidate_count": 16,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
-  "last_error_count": 0,
+  "last_error_count": 2,
   "last_item_outcomes": {
-    "09fc1dc91bd3123869230647f74e2b7b": {
+    "52657e473ba53e46558a027c4dcc31ad": {
       "status": "suppressed_stale"
     },
-    "4a0cd962c3833b7c757f6d5d1b3437b5": {
+    "8f33298ad302a1ec477dd632bbb5d377": {
       "status": "suppressed_stale"
     },
-    "205c7b288f7916d6a3c305fe3577ef02": {
+    "b359bb8c1a1811bd574c2cc957ed9c4b": {
       "status": "suppressed_stale"
     },
-    "7a83aa85192a33b070abb21e35662513": {
+    "53a212cc23fcb62a3971dc4c41d5d8d7": {
       "status": "suppressed_stale"
+    },
+    "6df207a91457a353f39628775b4a2685": {
+      "status": "suppressed_stale"
+    },
+    "2d6f9eb9ef803f661f53327411c853fa": {
+      "status": "suppressed_stale"
+    },
+    "58c2e9bfc7f6ffe6fe7171964f6d5efa": {
+      "status": "suppressed_stale"
+    },
+    "1a88c2ee7c6458580b2d26a6caad4602": {
+      "status": "suppressed_stale"
+    },
+    "fa05cfb4e52bb43a536ea9930e385213": {
+      "status": "suppressed_stale"
+    },
+    "8dbbe4f92947ffcf06f54437b93ce793": {
+      "status": "suppressed_stale"
+    },
+    "b55c8bc7fb60f3d4b7c390cdc85c3258": {
+      "status": "historical_gap_review"
+    },
+    "e835adecb0eb525158fa525bfb184912": {
+      "status": "historical_gap_review"
+    },
+    "25e1eb929fa1b3e4648da6c2a1f7b466": {
+      "status": "historical_gap_review"
+    },
+    "b826f5d9a0c7114bec7075f78bdd62c0": {
+      "status": "historical_gap_review"
+    },
+    "4e74d20d09994b4710ac04a2fc3ab6ca": {
+      "status": "historical_gap_review"
+    },
+    "4ed3729323652ea5c4c872a54d990423": {
+      "status": "historical_gap_review"
+    }
+  },
+  "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
+  "last_source_outcome": "incomplete",
+  "last_delivery_preflight": "blocked",
+  "last_delivery_preflight_error": {
+    "stage": "telegram_preflight",
+    "error_type": "RuntimeError",
+    "reason": "chat_id_missing"
+  },
+  "recovery_review": {
+    "b55c8bc7fb60f3d4b7c390cdc85c3258": {
+      "item": {
+        "title": "반도체 성과급 60조 전망…한은, “소비 회복은 시차” - 한스경제",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hb3NpX1E0cXpjeGxBVzlXWWRaN0FIb29RS3hWNE95ZHZHeUFtS0NRd0cwTFUyS29kbU4tZ2IxNG5VSlFtRlBpbmNueW5MMGVQTmp0V1o2NUFBV09YdXVjUU43QS1WTGdwVUZF0gFvQVVfeXFMTnYxX2xJR3NLXzQyRzl5VEJndDd1azhqUndVaWNpTmZyanFjLWpkQjFuWC1tUmhNV0VtWnNkS2wwX01pcU8zMnlCUzI2UmZUTmFIVWZ3SEowYnNZd3FVT19kWXp0QUlfRThURDlBS0Fj?oc=5",
+        "source": "한스경제",
+        "pub_kst": "2026-10-22T16:00+09:00",
+        "kind": "news",
+        "key": "b55c8bc7fb60f3d4b7c390cdc85c3258"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "e835adecb0eb525158fa525bfb184912": {
+      "item": {
+        "title": "반도체 성과급 19조원, 백화점 1.9조 ‘특수’…추가 매출은 얼마나 - 파이낸셜투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZaXdOTUlPOTZKSVB1WUlBOUZmdjZkelJHdjQ4MFdxR1R0ZzF1bk9wdkFJMThzcVROVUg1MUJyR1pqSExSSHpyZHdLNENrYnV6d0dRQURlUzMwMmpSWUltcGs1Z1hkUzFyOUHSAW5BVV95cUxPeENqU0NrLWIwazVGM0tTUUtHWVFvZDRhRnY2S1cxbjBXWlFiRXM1WGFaNi10akVSUUFxYnNWWmFmWThDMkQzNTJDMmN5M0V6eGlqOGVnUENaaTJwYjZBcHp1cmhHV3dDNUhIdmJnQQ?oc=5",
+        "source": "파이낸셜투데이",
+        "pub_kst": "2026-11-10T17:00+09:00",
+        "kind": "news",
+        "key": "e835adecb0eb525158fa525bfb184912"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "25e1eb929fa1b3e4648da6c2a1f7b466": {
+      "item": {
+        "title": "한국 경제 3.4% 성장에도 민간소비 감소…반도체 호황의 온기는 어디로 갔나 - 시사프리즘",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzNnFhOElDTXM3d2ZYSHZodjBxZzhWT1NEM2ZzbExreTlGLXFzUFAzd1F5Y0I1V25EeVZIRVhVbGVOaTJHcUpqS3ItRERuSjFRT3gtcHJZem5mc292UFUzcGdIcEx6ZHRD?oc=5",
+        "source": "시사프리즘",
+        "pub_kst": "2026-11-11T17:00+09:00",
+        "kind": "news",
+        "key": "25e1eb929fa1b3e4648da6c2a1f7b466"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "b826f5d9a0c7114bec7075f78bdd62c0": {
+      "item": {
+        "title": "반도체 투자, 골목상권 '낙수효과' 기대…관건은 지역소비[반도체 호남시대⑤] - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11SURlNlNoMklwNDdSbVVMTnY2dlpfeXJobUg2Rm1TTFI3TndJdnJ5UHMySnQyX2k1bVE3SmxvTDA1QjY1NG9MV0NtM0NVUDZ0S3RSenlEWVhjNnUwNUFSLdIBeEFVX3lxTE1rbkQxS25jTmFjRkwtQzB3dXdGUU1hVDBSTFdIRDNjQUNIMGRaTHBIR0pyRTdmR1BjQ1ZEOE9fTmNmUGpJaE5aa3BoU0ZyZVNtaV9RY3RiUW10UE9jQUxmbXkybG1tYVZoNDU3OVhHbjhPWUtWOGRsWA?oc=5",
+        "source": "뉴시스",
+        "pub_kst": "2026-11-24T17:00+09:00",
+        "kind": "news",
+        "key": "b826f5d9a0c7114bec7075f78bdd62c0"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "4e74d20d09994b4710ac04a2fc3ab6ca": {
+      "item": {
+        "title": "한은, 내년 성장률 2.9%서 4.1%로 상향… 반도체 호황에도 3Q 소비 감소(상보) - 뉴스로드",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10aTFOcjhjMXVFT0N4MFRZMWthV2MxZmxNVXcwUkQ3cUlIV1E3YVdoYzBlejlVMVVEMjc1NjdHc2x5YlVwUFcxd0tVMnNOSmhLR2pWdGpBZTFFaHZLM2RvUjR2aFVzQ2lyOGdR0gFvQVVfeXFMUDhfMFBkQTFqb2txX1ppa1dZSkdXeWdfejQ3M3hPYVdxQ3h0a1ZZR1pwNF8yTHdpOFlGMVlhWGNnVDdWdmh3Q0xKSWRZeUkySDVidkNqUWxIYl9jV0UwX2YyZHllMU80TkpXQkJyWEZZ?oc=5",
+        "source": "뉴스로드",
+        "pub_kst": "2026-11-26T17:00+09:00",
+        "kind": "news",
+        "key": "4e74d20d09994b4710ac04a2fc3ab6ca"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "4ed3729323652ea5c4c872a54d990423": {
+      "item": {
+        "title": "수출은 웃는데 내수는 운다… 반도체 훈풍 비켜간 전북 - 전주일보",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RU29WbWl3WDg0UWczOTFuR1BIQ3praFhmR1kxSzJ4a05LNXdEcThlbkNzMHBrc3RmY0RTMjNFa1BHVjZNczJiR0JBOTZ1N2RSS3VzZEhRcE5pZ1N0cGtSY3hYRFdpenJFY3RF?oc=5",
+        "source": "전주일보",
+        "pub_kst": "2026-11-30T19:59+09:00",
+        "kind": "news",
+        "key": "4ed3729323652ea5c4c872a54d990423"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   }
 }
