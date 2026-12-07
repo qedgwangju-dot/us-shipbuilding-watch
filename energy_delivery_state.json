@@ -1,6 +1,43 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "spr:news:spr_article_4a242937b9a448c5e4f9365b": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_article_4a242937b9a448c5e4f9365b",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "4a242937b9a448c5e4f9365b",
+          "title": "Scoop: White House warns Venezuela's Machado not to interfere with U.S.-backed oil deals - Axios",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nV0ZZMVBTVkFkeGpTZThnOVVmSm1OR1ZaLVg3MFRVQjdxMW9zUWVabVhGWC1aemtVbnhiR21EelNNa0p3Y1RHVGhOU2ZSMDV2aEN2Q3AtQ2hPVzBydnpZX3AzUUZKcmluTFFPVGx3UGVSMHJm?oc=5",
+          "source": "Axios",
+          "source_url": "https://www.axios.com",
+          "pub_kst": "2026-12-07T00:08+09:00"
+        }
+      ],
+      "queued_at": "2026-12-07T11:36:17+09:00",
+      "attempts": 0
+    },
+    "spr:news:spr_article_053085ceecde91fc09664eed": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_article_053085ceecde91fc09664eed",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "053085ceecde91fc09664eed",
+          "title": "‘New avenues for corruption’: Democrats want answers from Trump on Venezuelan oil ‘gift’ - CNN",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83ZVc1N0FVMlZPRFBweWk2OHQwRVVPb2N6U2JTMjBwMklzZmFwbEpjU3lYaG9Rc2JSOHhUOHplOUFkemg0OHhJTU50ajNQVlFtNjVobGpIX2wwWE4xRkVBZFlFczE3SnBBRk5XOXVmaFN6VHpOZ05WTFNpWFN4NjA?oc=5",
+          "source": "CNN",
+          "source_url": "https://www.cnn.com",
+          "pub_kst": "2026-12-04T23:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-07T11:36:17+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
