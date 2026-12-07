@@ -27,7 +27,7 @@ def _ratio(new, old):
             return ""
         multiple = new_i / old_i
         yoy = (multiple - 1) * 100
-        return f"전년 대비 +{yoy:.1f}% · {multiple:.2f}배"
+        return f"전년 대비 {yoy:+.1f}% · {multiple:.2f}배"
     except Exception:
         return ""
 
@@ -89,7 +89,8 @@ def build_alert(item, url, sentences):
 
     pub = item.get("pub_kst", "")
     try:
-        pub = base.dt.datetime.fromisoformat(pub).astimezone(base.KST).strftime("%Y-%m-%d %H:%M KST")
+        parsed = base.dt.datetime.fromisoformat(pub).astimezone(base.KST)
+        pub = parsed.strftime("%Y-%m-%d (발표일, 시각 미확인)" if item.get("pub_precision") == "date" else "%Y-%m-%d %H:%M KST")
     except Exception:
         pass
 
