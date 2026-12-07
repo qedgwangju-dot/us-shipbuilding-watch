@@ -151,7 +151,7 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-07T21:49:36+09:00",
+  "last_run_kst": "2026-12-08T00:57:12+09:00",
   "last_new_count": 0,
   "last_sent_count": 0,
   "last_errors": [],
@@ -1406,5 +1406,5 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-07T21:49:36+09:00"
+  "last_successful_collection_kst": "2026-12-08T00:57:12+09:00"
 }
