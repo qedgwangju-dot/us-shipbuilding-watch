@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-08T13:45:33+09:00",
+  "last_run_kst": "2026-12-08T13:45:37+09:00",
   "last_new_count": 62,
-  "last_sent_count": 1,
+  "last_sent_count": 2,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -548,14 +548,16 @@
     "a10ad28769dad27bd00733d7b9393915",
     "b66f9646a3b428890a07a9f1b076265c",
     "7f5a097a8e946fe32e89740a30a659f1",
-    "7ebe7c40fc9285ac813a617914ebe4c4"
+    "7ebe7c40fc9285ac813a617914ebe4c4",
+    "0bb5082c66e9d555a297d8dc91f1fbdc"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
     "https://biz.chosun.com/policy/policy_sub/2026/08/31/ZVGFPH2BJBCY7AQAJZIIALC2QU",
     "http://www.nbnnews.co.kr/news/articleView.html",
     "https://tradersunion.com/ko/news/financial-news/show/3171465-semiconductor-growth-consumption-korea-bank",
-    "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182"
+    "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182",
+    "https://www.joongang.co.kr/article/25484853"
   ],
   "recent_titles": [
     {
@@ -1391,29 +1393,18 @@
         "31"
       ],
       "seen_at": "2026-12-08T13:45:31+09:00"
+    },
+    {
+      "title_norm": "하닉에서 로 20분 거리 가게 텅텅 다들 월세 못내 눈물 나",
+      "numbers": [
+        "20"
+      ],
+      "seen_at": "2026-12-08T13:45:35+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
   "last_outcome": "in_progress",
   "pending_items": {
-    "0bb5082c66e9d555a297d8dc91f1fbdc": {
-      "eligible_at_discovery": true,
-      "item": {
-        "recovery_id": "joongang-25484853",
-        "title": "하닉에서 車로 20분 거리…가게 텅텅 “다들 월세 못내, 눈물 나”",
-        "source": "중앙일보",
-        "kind": "news",
-        "pub_kst": "2026-12-04T21:00+09:00",
-        "link": "https://www.joongang.co.kr/article/25484853",
-        "key": "0bb5082c66e9d555a297d8dc91f1fbdc"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-08T13:45:33+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.joongang.co.kr/article/25484853",
-      "message_sha256": "d552a5633e33b289e55081cb5e1247eb7b3631a816d549e2673dbf1d426a2028",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    },
     "de6df280ff4d30f2c0c63841f5c5543d": {
       "eligible_at_discovery": true,
       "item": {
@@ -1424,9 +1415,12 @@
         "kind": "news",
         "key": "de6df280ff4d30f2c0c63841f5c5543d"
       },
-      "status": "pending_pre_send",
-      "updated_at_kst": "2026-12-08T13:45:26+09:00",
-      "stage": "queued"
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-08T13:45:37+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.newsvalue.kr/news/articleView.html?idxno=25209",
+      "message_sha256": "15c062bd139e769cb25f9d9f8f5e7f6ad67fb1840b5389df1aa49086f3bcaebb",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     },
     "51f5bfe02a139ced744a94b67d433fef": {
       "eligible_at_discovery": true,
@@ -1449,11 +1443,17 @@
       "bot_username": "khs887900_bot",
       "confirmed_at_kst": "2026-12-08T13:45:31+09:00",
       "checkpoint_commit": "087fb9626b76c3c360a069791ce844f9c895fdf3"
+    },
+    "0bb5082c66e9d555a297d8dc91f1fbdc": {
+      "message_id": 305,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-08T13:45:35+09:00",
+      "checkpoint_commit": "dad3ada3a07c4988254e608951605fb5cfa1dced"
     }
   },
   "last_candidate_count": 62,
-  "last_send_attempt_count": 1,
-  "last_pending_count": 3,
+  "last_send_attempt_count": 2,
+  "last_pending_count": 2,
   "last_error_count": 0,
   "last_item_outcomes": {
     "59ad85f15ae7cf784c2b1cb3d4a502a8": {
@@ -1635,15 +1635,15 @@
       "status": "historical_gap_review"
     },
     "0bb5082c66e9d555a297d8dc91f1fbdc": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.joongang.co.kr/article/25484853",
-      "message_sha256": "d552a5633e33b289e55081cb5e1247eb7b3631a816d549e2673dbf1d426a2028",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 305
     },
     "de6df280ff4d30f2c0c63841f5c5543d": {
-      "status": "pending_pre_send",
-      "stage": "queued"
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.newsvalue.kr/news/articleView.html?idxno=25209",
+      "message_sha256": "15c062bd139e769cb25f9d9f8f5e7f6ad67fb1840b5389df1aa49086f3bcaebb",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     },
     "51f5bfe02a139ced744a94b67d433fef": {
       "status": "pending_pre_send",
@@ -1969,6 +1969,10 @@
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
       "message_id": 304
+    },
+    "joongang-25484853": {
+      "key": "0bb5082c66e9d555a297d8dc91f1fbdc",
+      "message_id": 305
     }
   }
 }
