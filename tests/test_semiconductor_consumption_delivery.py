@@ -427,6 +427,80 @@ class DeliveryStateTests(unittest.TestCase):
         self.assertEqual(request.call_args.args[0], w.BOK_RSS_URL)
 
 
+
+    def test_spillover_negative_and_distribution_titles_are_discovered(self):
+        for title in (
+            "[제2026-31호] 반도체發 소득개선의 분배 및 지출 파급경로",
+            "하닉에서 車로 20분 거리…가게 텅텅 다들 월세 못내",
+            "청주 성안길 상가 공실률 상승",
+            "반도체 초과 부가가치 금융자산 축적",
+            "반도체 호황 내수 양극화 고용 격차",
+        ):
+            self.assertTrue(w.relevant_text(title), title)
+        self.assertFalse(w.relevant_text("반도체 장비 공급계약 체결"))
+        self.assertFalse(w.relevant_text("청주 도로 공사"))
+
+    def test_region_only_distress_requires_semiconductor_body(self):
+        self.items = [self.item(title="청주 성안길 상가 공실률 상승")]
+        self.article.return_value = ["청주 성안길 상가 공실률 상승과 점포 폐업 현황을 조사했다."]
+        state = self.run_main()
+        self.assertEqual(state["last_item_outcomes"]["key-1"]["status"], "suppressed_out_of_scope")
+        self.send.assert_not_called()
+
+    def test_expanded_article_later_paragraphs_are_not_lost(self):
+        parts = ["<p>" + ("지역의 일반적인 현황에 대한 설명입니다. " * 3) + "</p>" for _ in range(9)]
+        parts.append("<p>청주 성안길 상가 공실률은 전국 평균보다 높다. 반도체 공장 인근의 생활소비와 골목상권 격차가 확대됐다.</p>")
+        response = mock.Mock(text="<article>"+"".join(parts)+"</article>")
+        with mock.patch.object(requests, "get", return_value=response):
+            body = w.article_sentences("https://publisher.example/article")
+        self.assertIn("공실률", " ".join(body))
+
+    def test_recovery_candidates_are_bounded_by_recorded_gap(self):
+        now = dt.datetime(2026, 12, 8, 10, 0, tzinfo=w.KST)
+        self.now = now
+        self.assertEqual(w.recovery_items({}), [])
+        items = w.recovery_items({"recovery_gap_start_kst": "2026-10-13T12:53:40+09:00"})
+        self.assertEqual({i["recovery_id"] for i in items}, w.RECOVERY_IDS)
+        self.assertEqual(w.recovery_items({"recovery_gap_start_kst": "2026-12-05T00:00+09:00"}), [])
+
+    def test_exact_recovery_reprint_identity_and_real_data_required(self):
+        self.assertEqual(w.canonical_url("https://www.joongang.co.kr/article/25484853"),
+                         w.canonical_url("https://www.koreadaily.com/article/20261204130032432"))
+        self.assertEqual(w.canonical_url("https://www.joongang.co.kr/article/25484853"),
+                         w.canonical_url("https://www.joongang.co.kr/article/25484838"))
+        self.now = dt.datetime(2026, 12, 8, 10, 0, tzinfo=w.KST)
+        item = w.recovery_items({"recovery_gap_start_kst": "2026-10-13T12:53:40+09:00"})[0]
+        with mock.patch.object(requests, "get", return_value=mock.Mock(text="<html>not the article</html>")):
+            with self.assertRaisesRegex(RuntimeError, "unavailable"):
+                w.verified_recovery(item)
+
+    def test_recovery_is_sent_as_dated_recovery_only_once_after_ack(self):
+        self.now = dt.datetime(2026, 12, 8, 10, 0, tzinfo=w.KST)
+        s = copy.deepcopy(self.initial)
+        s["recovery_gap_start_kst"] = "2026-10-13T12:53:40+09:00"
+        w.STATE_PATH.write_text(json.dumps(s))
+        self.patch(w, "verified_recovery", side_effect=lambda i: (i["link"], ["반도체 호황 소득 분배와 상가 공실률의 검증된 과거 자료입니다."]))
+        self.publisher.side_effect = lambda i: i["link"]
+        state = self.run_main()
+        self.assertEqual(state["last_sent_count"], 2)
+        self.assertEqual(set(state["recovery_delivered"]), w.RECOVERY_IDS)
+        self.assertTrue(all("누락 복구" in c.args[2] for c in self.send.call_args_list))
+        self.run_main()
+        self.assertEqual(self.send.call_count, 2)
+
+    def test_recovery_unverified_source_is_not_marked_sent(self):
+        self.now = dt.datetime(2026, 12, 8, 10, 0, tzinfo=w.KST)
+        s = copy.deepcopy(self.initial)
+        s["recovery_gap_start_kst"] = "2026-10-13T12:53:40+09:00"
+        w.STATE_PATH.write_text(json.dumps(s))
+        self.patch(w, "verified_recovery", side_effect=RuntimeError("unavailable"))
+        self.publisher.side_effect = lambda i: i["link"]
+        state = self.run_main(failed=True)
+        self.assertEqual(len(state["pending_items"]), 2)
+        self.assertEqual(state["last_sent_count"], 0)
+        self.send.assert_not_called()
+
+
 class TelegramAcknowledgementTests(unittest.TestCase):
     def test_recipient_is_never_discovered_from_untrusted_recent_updates(self):
         with mock.patch.object(w, "tg_api") as api:

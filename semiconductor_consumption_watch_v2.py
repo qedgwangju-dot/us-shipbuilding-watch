@@ -40,15 +40,67 @@ QUERIES = [
     '반도체 수혜지역 주택 소비',
     'site:bok.or.kr 반도체 소비 성과급',
     'site:kaida.co.kr 테슬라 신규등록 지역',
+    '반도체 호황 소득 분배 지출 파급경로',
+    '반도체 초과 부가가치 금융자산 민간소비 기업저축',
+    '반도체 낙수효과 내수 양극화 자영업',
+    '하닉 하이닉스 청주 원도심 상권 공실률',
+    '하닉 월세 가게 텅텅 상가',
+    '반도체 산업 고용 소득 격차 지역경제',
+    'site:bok.or.kr 반도체 소득 분배 내수',
 ]
 
-SEMICON_TERMS = ("반도체", "삼성전자", "sk하이닉스", "sk hynix", "semiconductor")
+SEMICON_TERMS = ("반도체", "삼성전자", "삼전", "하이닉스", "하닉", "sk hynix", "semiconductor")
+DISTRIBUTION_TERMS = ("소득개선", "소득 개선", "소득 분배", "분배 및 지출", "지출 파급", "초과 부가가치",
+                      "기업저축", "기업 저축", "금융자산", "순금융투자", "가처분소득", "실질소득", "피용자보수",
+                      "법인세", "배당", "실물투자", "정부지출", "이전지출")
+DISTRESS_TERMS = ("공실률", "공실", "골목상권", "골목 상권", "원도심", "자영업", "상권", "상가",
+                  "월세", "가게 텅텅", "점포정리", "폐업", "소매판매", "내수 부진", "내수 침체",
+                  "양극화", "낙수효과", "낙수 효과", "온기", "고용 효과", "고용 창출", "일자리")
+# Exact, independently reviewed missed publications from the recorded outage.
+# These are not recurring search defaults or a general exemption from the 72h window.
+RECOVERY_SPECS = (
+    {
+        "recovery_id": "bok-2026-31",
+        "title": "[제2026-31호] 반도체發 소득개선의 분배 및 지출 파급경로",
+        "source": "한국은행", "kind": "bok", "pub_kst": "2026-11-29T00:00+09:00",
+        "pub_precision": "date",
+        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&menuNo=200433&nttId=11067182&programType=newsData&relate=Y",
+        "fallbacks": ["https://www.yna.co.kr/view/AKR20261127144900002", "https://imnews.imbc.com/news/2026/econo/article/6869412_36932.html"],
+        "anchors": ("576조", "328조", "177조", "41조"),
+        "facts": (
+            "한국은행의 2026년 추정: 최근 10년 추세를 초과하는 비금융기업 부가가치 약 576조원.",
+            "1차 분배: 피용자보수 55조원(약 10%), 총영업잉여 520조원(약 90%).",
+            "최종 귀속 추정: 기업 328조원(57%), 정부 177조원(31%), 가계 41조원(7%), 나머지 금융기관·해외 약 5%.",
+            "기업 몫 328조원 중 실물투자 62조원, 저축 등 순금융투자 266조원(81%)으로 추정.",
+            "전체 초과 부가가치 중 2026년 민간소비 약 5조원(0.9%), 금융자산 축적 약 77%, 실물투자 약 14% 전망; 확정 집행액이 아님.",
+            "2027년 이후 성과급·배당·추가 세수 집행으로 소비와 투자가 확대될 가능성; 지출 전환 시차와 산업별 격차가 핵심."
+        ),
+    },
+    {
+        "recovery_id": "joongang-25484853",
+        "title": "하닉에서 車로 20분 거리…가게 텅텅 “다들 월세 못내, 눈물 나”",
+        "source": "중앙일보", "kind": "news", "pub_kst": "2026-12-04T21:00+09:00",
+        "link": "https://www.joongang.co.kr/article/25484853",
+        "fallbacks": ["https://www.koreadaily.com/article/20261204130032432", "https://www.joongang.co.kr/article/25484838"],
+        "anchors": ("성안길", "28.5%", "14.7%", "테크노폴리스", "2.4명"),
+        "facts": (
+            "2026년 3분기 청주 성안길 중대형 상가 공실률 28.5%, 전국 평균 14.7% 대비 13.8%p 높음(약 1.94배).",
+            "청주 SK하이닉스 P&T7 공사장 주변 식당·편의점은 작업자 수요로 붐비지만 원도심 상권은 매출 감소와 폐업 압력에 직면.",
+            "배후 주거지 테크노폴리스 아파트값은 최근 1년 5,000만~1억원 상승했다고 보도.",
+            "한국금융연구원 인용 고용 효과: 생산액 10억원당 반도체 2.4명, 자동차 5.3명, 선박 5.9명, 전 산업 평균 8.2명.",
+            "2026년 3분기 전국 가구 의류·신발 지출 전년 동기 대비 -4.6%; 10월 전국 소매판매 전월 대비 -4.2%, 전년 동월 대비 -2.7%.",
+            "반도체 호황이 소비·고용·지역 전체로 균등하게 확산되지 않는다는 현장 보도이며, 개별 집값·소비 변화의 원인 전체를 성과급으로 단정할 수 없음."
+        ),
+    },
+)
+RECOVERY_IDS = {x["recovery_id"] for x in RECOVERY_SPECS}
 CONSUMPTION_TERMS = (
     "소비", "성과급", "자동차", "백화점", "가전", "가구", "온라인", "테슬라", "tesla",
     "인도량", "신규등록", "등록대수", "내수", "서비스", "생활소비", "주택", "부동산",
     "이천", "화성", "청주", "평택", "기흥",
 )
-REGIONAL_TERMS = ("이천", "화성", "청주", "평택", "기흥", "반도체 수혜지역", "반도체 고노출")
+REGIONAL_TERMS = ("이천", "화성", "청주", "평택", "기흥", "용인", "동탄", "영통", "수원", "흥덕구",
+                  "성안길", "테크노폴리스", "반도체 수혜지역", "반도체 고노출", "반도체 벨트")
 HIGH_VALUE_TERMS = ("자동차", "백화점", "가전", "가구", "테슬라", "tesla", "고가", "재량")
 BROADENING_TERMS = ("생활소비", "서비스", "외식", "의료", "교육", "편의점", "대형마트")
 HOUSING_TERMS = ("주택", "부동산", "아파트", "매매")
@@ -106,6 +158,11 @@ def canonical_url(url):
         # Keep article identity (idxno, nttId, article_id, etc.).
         pairs = urllib.parse.parse_qsl(p.query, keep_blank_values=True)
         tracking = {"fbclid", "gclid", "dclid", "igshid", "mc_cid", "mc_eid", "outputtype"}
+        # Exact original/reprint identity for the two verified recovery articles.
+        if (host in {"www.joongang.co.kr", "joongang.co.kr"} and path in {"/article/25484853", "/article/25484838"}) or (host in {"www.koreadaily.com", "koreadaily.com"} and path == "/article/20261204130032432"):
+            return "https://www.joongang.co.kr/article/25484853"
+        if host in {"www.bok.or.kr", "bok.or.kr"} and any(k.lower() == "nttid" and v == "11067182" for k, v in pairs):
+            return "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182"
         query = urllib.parse.urlencode(sorted((k, v) for k, v in pairs
             if not k.lower().startswith("utm_") and k.lower() not in tracking))
         return urllib.parse.urlunsplit((p.scheme.lower(), host, path, query, ""))
@@ -208,7 +265,20 @@ def relevant_text(text):
     semicon = any(t.lower() in low for t in SEMICON_TERMS)
     consumption = any(t.lower() in low for t in CONSUMPTION_TERMS if t not in REGIONAL_TERMS)
     regional = any(t.lower() in low for t in REGIONAL_TERMS)
-    return (semicon and consumption) or (regional and consumption)
+    distribution = any(t in low for t in DISTRIBUTION_TERMS)
+    distress = any(t in low for t in DISTRESS_TERMS)
+    # Broad title matching discovers articles with no explicit chip name.
+    # A later body gate rejects new-scope candidates lacking semiconductor context.
+    return (semicon and (consumption or distribution or distress)) or (regional and (consumption or distress))
+
+
+def expanded_scope(text):
+    low = clean(text).lower()
+    return any(t in low for t in DISTRIBUTION_TERMS + DISTRESS_TERMS)
+
+
+def has_semiconductor_context(text):
+    return any(t.lower() in clean(text).lower() for t in SEMICON_TERMS)
 
 
 def publication_time(value):
@@ -316,6 +386,34 @@ def collect_bok_notes():
     return out
 
 
+def collect_regional_reports():
+    # Official Bank of Korea RSS directory, independent regional report feed.
+    url = "https://www.bok.or.kr/portal/bbs/P0002507/news.rss?menuNo=200069"
+    r = requests.get(url, headers=HEADERS, timeout=25)
+    r.raise_for_status()
+    root = ET.fromstring(r.content)
+    nodes = root.findall("./channel/item")
+    if root.tag != "rss" or not nodes:
+        raise RuntimeError("BOK regional RSS unavailable")
+    out = []
+    for node in nodes:
+        title = clean(node.findtext("title"))
+        link = urllib.parse.urljoin(url, clean(node.findtext("link")))
+        if not title or urllib.parse.urlsplit(link).hostname not in {"bok.or.kr", "www.bok.or.kr"}:
+            raise RuntimeError("BOK regional RSS item identity invalid")
+        # Regional reports often have generic titles; inspect only recent ones.
+        pub = publication_time(node.findtext("pubDate"))
+        if not pub:
+            raise RuntimeError("BOK regional RSS publication date unavailable")
+        if now_kst() - pub > dt.timedelta(hours=MAX_ITEM_AGE_HOURS):
+            continue
+        item = {"title": title, "link": link, "source": "한국은행", "kind": "bok",
+                "pub_kst": pub.isoformat(timespec="minutes"), "regional_report": True}
+        item["key"] = stable_key(item)
+        out.append(item)
+    return out
+
+
 def collect_items():
     merged = {}
     errors = []
@@ -324,6 +422,11 @@ def collect_items():
             merged[item["key"]] = item
     except Exception as exc:
         errors.append(f"한국은행: {exc}")
+    try:
+        for item in collect_regional_reports():
+            merged[item["key"]] = item
+    except Exception as exc:
+        errors.append(f"한국은행 지역경제보고서: {type(exc).__name__}")
     for query in QUERIES:
         try:
             for item in google_news_rss(query):
@@ -337,7 +440,7 @@ def collect_items():
 
 
 def publisher_url(item):
-    if item.get("kind") == "bok":
+    if item.get("recovery_id") in RECOVERY_IDS or item.get("kind") == "bok":
         return item["link"]
     try:
         decoded = gnewsdecoder(item["link"], interval=0.2)
@@ -369,17 +472,56 @@ def article_sentences(url):
             text = clean(p.get_text(" ", strip=True))
             if len(text) >= 45 and not is_error_text(text) and text not in paras:
                 paras.append(text)
-        if len(paras) >= 8:
+        if paras:
+            # Prefer the article-specific selector; collect its entire body.
             break
     if not paras:
         raise RuntimeError("본문 추출 실패")
-    selected = []
-    for p in paras[:12]:
-        if relevant_text(p):
-            selected.append(p)
-        if len(selected) >= 3:
-            break
-    return selected or paras[:3]
+    # Look beyond the introductory paragraphs: regional distress and distribution
+    # figures frequently appear much later. Never classify by the headline alone.
+    full = " ".join(paras)
+    if expanded_scope(full) and has_semiconductor_context(full):
+        selected = []
+        for p in paras:
+            if expanded_scope(p) or relevant_text(p):
+                selected.append(p)
+        return selected[:12] or paras[:3]
+    selected = [p for p in paras[:12] if relevant_text(p)]
+    return selected[:3] or paras[:3]
+
+
+def recovery_items(state):
+    gap = publication_time(state.get("recovery_gap_start_kst", ""))
+    if gap is None:
+        return []
+    out = []
+    for spec in RECOVERY_SPECS:
+        pub = publication_time(spec["pub_kst"])
+        if pub is None or pub <= gap:
+            continue
+        item = {k: v for k, v in spec.items() if k not in {"facts", "anchors", "fallbacks"}}
+        item["key"] = stable_key(item)
+        out.append(item)
+    return out
+
+
+def verified_recovery(item):
+    spec = next((s for s in RECOVERY_SPECS if s["recovery_id"] == item.get("recovery_id")), None)
+    if spec is None or item["link"] != spec["link"] or item["pub_kst"] != spec["pub_kst"]:
+        raise RuntimeError("Unknown recovery identity")
+    for url in [spec["link"], *spec["fallbacks"]]:
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=30, allow_redirects=True)
+            r.raise_for_status()
+            soup = BeautifulSoup(r.text, "html.parser")
+            for tag in soup(["script", "style", "nav", "footer", "header"]):
+                tag.decompose()
+            body = re.sub(r"\s+", "", soup.get_text(" ", strip=True))
+            if all(re.sub(r"\s+", "", a) in body for a in spec["anchors"]):
+                return url, list(spec["facts"])
+        except Exception:
+            continue
+    raise RuntimeError("Recovery source and verified same-article alternatives unavailable")
 
 
 def to_korean(text):
@@ -404,6 +546,10 @@ def classify(text):
         labels.append("Tesla·자동차")
     if "성과급" in low or "임금" in low:
         labels.append("성과급·소득")
+    if any(t in low for t in DISTRIBUTION_TERMS):
+        labels.append("소득 분배·저축·지출")
+    if any(t in low for t in DISTRESS_TERMS):
+        labels.append("내수·상권·고용 격차")
     if any(t.lower() in low for t in HOUSING_TERMS):
         labels.append("주택·자산흡수")
     return " · ".join(dict.fromkeys(labels)) or "반도체 소비파급"
@@ -516,6 +662,12 @@ def main():
     previous_time = publication_time(previous_collection)
     if previous_time and now_kst() - previous_time > dt.timedelta(hours=MAX_ITEM_AGE_HOURS):
         state.setdefault("recovery_gap_start_kst", previous_time.isoformat(timespec="seconds"))
+    # Only the two explicitly reviewed missing articles are allowed a dated,
+    # clearly labelled recovery; no bulk replay or state deletion.
+    by_key = {i["key"]: i for i in items}
+    for item in recovery_items(state):
+        by_key[item["key"]] = item
+    items = list(by_key.values())
     invalid_dates = sum(1 for item in items if not item_publication(item))
     if invalid_dates:
         errors.append(f"source_publication_date_unverified:{invalid_dates}")
@@ -596,7 +748,7 @@ def main():
         previous = pending.get(item["key"], {})
         preserved = {k: previous[k] for k in ("canonical_url", "message_sha256", "destination_sha256", "checkpoint_commit", "eligible_at_discovery") if k in previous}
         if "eligible_at_discovery" not in preserved:
-            preserved["eligible_at_discovery"] = is_recent(item)
+            preserved["eligible_at_discovery"] = is_recent(item) or item.get("recovery_id") in RECOVERY_IDS
         pending[item["key"]] = {
             **preserved, "item": dict(item), "status": status,
             "updated_at_kst": now_kst().isoformat(timespec="seconds"), **details,
@@ -708,9 +860,17 @@ def main():
                 errors.append(f"{key}: uncertain_url_match")
                 continue
             stage = "article_extraction"
-            sentences = article_sentences(url)
-            if not sentences:
-                raise RuntimeError("Article body unavailable")
+            if item.get("recovery_id") in RECOVERY_IDS:
+                url, sentences = verified_recovery(item)
+                # Use original identity even when the verified equivalent is read.
+            else:
+                sentences = article_sentences(url)
+                if not sentences:
+                    raise RuntimeError("Article body unavailable")
+                joined_body = " ".join(sentences)
+                if (item.get("regional_report") or (expanded_scope(item.get("title", "")) and not has_semiconductor_context(item.get("title", "")))) and not has_semiconductor_context(joined_body):
+                    terminal(item, "suppressed_out_of_scope")
+                    continue
             stage = "alert_formatting"
             message = build_alert(item, url, sentences)
             if not clean(message):
@@ -775,6 +935,8 @@ def main():
             })
             receipts[key] = {**receipt, "checkpoint_commit": remote_commit}
             terminal(item, "delivery_confirmed")
+            if item.get("recovery_id") in RECOVERY_IDS:
+                state.setdefault("recovery_delivered", {})[item["recovery_id"]] = {"key": key, "message_id": receipt["message_id"]}
             outcome(item, "delivery_confirmed", message_id=receipt["message_id"])
             print(f"tesla_delivery_confirmed=true item_key={key} message_id={receipt['message_id']}")
         checkpoint()
