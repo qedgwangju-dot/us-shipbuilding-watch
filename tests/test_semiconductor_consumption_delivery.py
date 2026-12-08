@@ -18,6 +18,7 @@ import semiconductor_consumption_watch_v2 as w
 import semiconductor_consumption_watch_v6 as v6
 import tesla_state_checkpoint as durable
 
+REAL_ARTICLE_SENTENCES = w.article_sentences
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / '.github/workflows/semiconductor-consumption-watch.yml'
 
@@ -448,11 +449,11 @@ class DeliveryStateTests(unittest.TestCase):
         self.send.assert_not_called()
 
     def test_expanded_article_later_paragraphs_are_not_lost(self):
-        parts = ["<p>" + ("지역의 일반적인 현황에 대한 설명입니다. " * 3) + "</p>" for _ in range(9)]
+        parts = ["<p>" + str(i) + ("지역의 일반적인 현황에 대한 설명입니다. " * 3) + "</p>" for i in range(9)]
         parts.append("<p>청주 성안길 상가 공실률은 전국 평균보다 높다. 반도체 공장 인근의 생활소비와 골목상권 격차가 확대됐다.</p>")
         response = mock.Mock(text="<article>"+"".join(parts)+"</article>")
         with mock.patch.object(requests, "get", return_value=response):
-            body = w.article_sentences("https://publisher.example/article")
+            body = REAL_ARTICLE_SENTENCES("https://publisher.example/article")
         self.assertIn("공실률", " ".join(body))
 
     def test_recovery_candidates_are_bounded_by_recorded_gap(self):
