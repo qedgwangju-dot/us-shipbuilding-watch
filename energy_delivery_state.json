@@ -28,38 +28,6 @@
       "queued_at": "2026-12-07T11:36:17+09:00",
       "attempts": 1,
       "invalid_items": []
-    },
-    "spr:news:spr_article_053085ceecde91fc09664eed": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_053085ceecde91fc09664eed",
-      "status": "source_blocked",
-      "items": [
-        {
-          "id": "053085ceecde91fc09664eed",
-          "title": "‘New avenues for corruption’: Democrats want answers from Trump on Venezuelan oil ‘gift’ - CNN",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83ZVc1N0FVMlZPRFBweWk2OHQwRVVPb2N6U2JTMjBwMklzZmFwbEpjU3lYaG9Rc2JSOHhUOHplOUFkemg0OHhJTU50ajNQVlFtNjVobGpIX2wwWE4xRkVBZFlFczE3SnBBRk5XOXVmaFN6VHpOZ05WTFNpWFN4NjA?oc=5",
-          "source": "CNN",
-          "source_url": "https://www.cnn.com",
-          "pub_kst": "2026-12-04T23:00+09:00",
-          "_source_blocked": true,
-          "_source_failure": {
-            "stage": "news_decode",
-            "reason": "in_run_circuit",
-            "blocked_before_request": true,
-            "provider": "news.google.com",
-            "request_url_sha256": "317b02c32e68def68cca030c3a1a5bdfcd614b92e75705cdaacc3318f06be5ab",
-            "origin_provider": "www.google.com",
-            "origin_request_url_sha256": "5bb960c54a17d1e41f91ad6501c365cd8ddcbe15873337f6b89bfdfecf4912da",
-            "origin_http_status": 429,
-            "origin_stage": "news_decode",
-            "origin_reason": "http_rate_limit"
-          }
-        }
-      ],
-      "queued_at": "2026-12-07T11:36:17+09:00",
-      "attempts": 1,
-      "invalid_items": []
     }
   },
   "receipts": [
@@ -3653,6 +3621,16 @@
       "ids": [
         "ad239fafe69b799987fe9720"
       ]
+    },
+    {
+      "key": "spr:news:spr_article_053085ceecde91fc09664eed",
+      "reason": "expired_unverified_no_telegram_delivery",
+      "at": "2026-12-08T10:37:58+09:00",
+      "ids": [
+        "053085ceecde91fc09664eed"
+      ],
+      "delivered": false,
+      "archived": true
     }
   ],
   "observed_data": {
@@ -6509,6 +6487,42 @@
           }
         ],
         "queued_at": "2026-12-05T03:04:10+09:00",
+        "attempts": 1,
+        "invalid_items": []
+      }
+    },
+    "spr:news:spr_article_053085ceecde91fc09664eed": {
+      "archived_at": "2026-12-08T10:37:58+09:00",
+      "reason": "expired_unverified_no_telegram_delivery",
+      "entry": {
+        "topic": "spr",
+        "kind": "news",
+        "event_key": "spr_article_053085ceecde91fc09664eed",
+        "status": "source_blocked",
+        "items": [
+          {
+            "id": "053085ceecde91fc09664eed",
+            "title": "‘New avenues for corruption’: Democrats want answers from Trump on Venezuelan oil ‘gift’ - CNN",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83ZVc1N0FVMlZPRFBweWk2OHQwRVVPb2N6U2JTMjBwMklzZmFwbEpjU3lYaG9Rc2JSOHhUOHplOUFkemg0OHhJTU50ajNQVlFtNjVobGpIX2wwWE4xRkVBZFlFczE3SnBBRk5XOXVmaFN6VHpOZ05WTFNpWFN4NjA?oc=5",
+            "source": "CNN",
+            "source_url": "https://www.cnn.com",
+            "pub_kst": "2026-12-04T23:00+09:00",
+            "_source_blocked": true,
+            "_source_failure": {
+              "stage": "news_decode",
+              "reason": "in_run_circuit",
+              "blocked_before_request": true,
+              "provider": "news.google.com",
+              "request_url_sha256": "317b02c32e68def68cca030c3a1a5bdfcd614b92e75705cdaacc3318f06be5ab",
+              "origin_provider": "www.google.com",
+              "origin_request_url_sha256": "5bb960c54a17d1e41f91ad6501c365cd8ddcbe15873337f6b89bfdfecf4912da",
+              "origin_http_status": 429,
+              "origin_stage": "news_decode",
+              "origin_reason": "http_rate_limit"
+            }
+          }
+        ],
+        "queued_at": "2026-12-07T11:36:17+09:00",
         "attempts": 1,
         "invalid_items": []
       }
