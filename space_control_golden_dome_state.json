@@ -22,7 +22,7 @@
     }
   },
   "initialized": true,
-  "last_checked_kst": "2026-12-08T00:31:18+09:00",
+  "last_checked_kst": "2026-12-08T13:36:18+09:00",
   "semantic_keys": [
     "2024-06-28|space_control||is there a path to counter russia s space weapons aerospace security",
     "2025-07-25|sbi||pentagon eyes industry collaboration to accelerate golden dome s space based interceptor development executivegov",
@@ -46,14 +46,39 @@
     "space_control|launch|sector|2026-09|na",
     "space_control|status|sector|unknown|na"
   ],
-  "source_deferred": {},
+  "source_deferred": {
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnBiV1hZaDhmZURCWEh3cTVsODZuMWpfSTFIWHdia3NGOVMzekNHSmhENjlCSTl4eTVpazRpM1RKQVZEa3F2emZ0YVVkNnk5ajFqTGlLYlU2TlIzQVppa0NkTTZNcHJhRS1qdk9kekNyN2dzV2dQNDRJakFKOG5VeEpPMlY4LThPOWpIWkdXM28wRnpYcUhSSmwzRDhERmVpOW1HUXczWU9fWFdwd2FFUjFRMFlTeHlYNVRra0RZOU5kcnkxUEE": {
+      "item": {
+        "_source_group": "우주통제·대우주 감시::d6a8a393",
+        "published_date": "2026-12-08 06:37 KST",
+        "source": "Designboom",
+        "stage": "보도",
+        "summary": "counterspace founder sumayya vally becomes first architect to receive art basel awards gold medal Designboom",
+        "title": "counterspace founder sumayya vally becomes first architect to receive art basel awards gold medal - Designboom",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnBiV1hZaDhmZURCWEh3cTVsODZuMWpfSTFIWHdia3NGOVMzekNHSmhENjlCSTl4eTVpazRpM1RKQVZEa3F2emZ0YVVkNnk5ajFqTGlLYlU2TlIzQVppa0NkTTZNcHJhRS1qdk9kekNyN2dzV2dQNDRJakFKOG5VeEpPMlY4LThPOWpIWkdXM28wRnpYcUhSSmwzRDhERmVpOW1HUXczWU9fWFdwd2FFUjFRMFlTeHlYNVRra0RZOU5kcnkxUEE?oc=5"
+      },
+      "reason": "article_unverified:ValueError"
+    },
+    "https://www.airandspaceforces.com/china-space-weapons-test-missile-defense-dual-purpose": {
+      "item": {
+        "_source_group": "Air & Space Forces",
+        "published_date": "",
+        "source": "Air & Space Forces",
+        "stage": "전문매체 보도",
+        "summary": "",
+        "title": "China Tests Space Weapon for Missile Defense: ‘A Challenge We Must Answer’",
+        "url": "https://www.airandspaceforces.com/china-space-weapons-test-missile-defense-dual-purpose"
+      },
+      "reason": "article_unverified:ValueError"
+    }
+  },
   "source_health": {
     "Air & Space Forces": {
-      "candidates": 0,
-      "status": "zero_extraction_unverified"
+      "candidates": 1,
+      "status": "retrieved"
     },
     "Golden Dome·SBI 감시::31625a0c": {
-      "candidates": 62,
+      "candidates": 63,
       "status": "retrieved"
     },
     "Space-Based AMTI 감시::30b03428": {
@@ -77,7 +102,7 @@
       "status": "zero_extraction_unverified"
     },
     "우주통제·대우주 감시::d6a8a393": {
-      "candidates": 49,
+      "candidates": 50,
       "status": "retrieved"
     }
   },
