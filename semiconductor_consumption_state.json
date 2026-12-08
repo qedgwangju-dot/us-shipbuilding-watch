@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-08T13:45:37+09:00",
+  "last_run_kst": "2026-12-08T13:45:42+09:00",
   "last_new_count": 62,
-  "last_sent_count": 2,
+  "last_sent_count": 3,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -549,7 +549,8 @@
     "b66f9646a3b428890a07a9f1b076265c",
     "7f5a097a8e946fe32e89740a30a659f1",
     "7ebe7c40fc9285ac813a617914ebe4c4",
-    "0bb5082c66e9d555a297d8dc91f1fbdc"
+    "0bb5082c66e9d555a297d8dc91f1fbdc",
+    "de6df280ff4d30f2c0c63841f5c5543d"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -557,7 +558,8 @@
     "http://www.nbnnews.co.kr/news/articleView.html",
     "https://tradersunion.com/ko/news/financial-news/show/3171465-semiconductor-growth-consumption-korea-bank",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182",
-    "https://www.joongang.co.kr/article/25484853"
+    "https://www.joongang.co.kr/article/25484853",
+    "https://www.newsvalue.kr/news/articleView.html?idxno=25209"
   ],
   "recent_titles": [
     {
@@ -1400,28 +1402,19 @@
         "20"
       ],
       "seen_at": "2026-12-08T13:45:35+09:00"
+    },
+    {
+      "title_norm": "2027년 한국 경제성장률 3 9 의 이면 반도체 호황과 산업 양극화 한국 경제의 두 얼굴",
+      "numbers": [
+        "2027",
+        "3.9%"
+      ],
+      "seen_at": "2026-12-08T13:45:40+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
   "last_outcome": "in_progress",
   "pending_items": {
-    "de6df280ff4d30f2c0c63841f5c5543d": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "[심층 경제진단] 2027년 한국 경제성장률 3.9%의 이면…반도체 호황과 산업 양극화, 한국 경제의 두 얼굴 - 뉴스밸류",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IY3dHMlRSTmdtVDlZbkw1bUg2SVhQUHZQdWNSTm9WaDgxUmtvc1pzRGpiWWp0RzlVOVQxWkthOUVBS1lleHZ0VDU2YzR5UjhhelFSa2h4UnA4QWZPYVVGSlpSVWEtVmVQcnc?oc=5",
-        "source": "뉴스밸류",
-        "pub_kst": "2026-12-07T11:10+09:00",
-        "kind": "news",
-        "key": "de6df280ff4d30f2c0c63841f5c5543d"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-08T13:45:37+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.newsvalue.kr/news/articleView.html?idxno=25209",
-      "message_sha256": "15c062bd139e769cb25f9d9f8f5e7f6ad67fb1840b5389df1aa49086f3bcaebb",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    },
     "51f5bfe02a139ced744a94b67d433fef": {
       "eligible_at_discovery": true,
       "item": {
@@ -1432,9 +1425,12 @@
         "kind": "news",
         "key": "51f5bfe02a139ced744a94b67d433fef"
       },
-      "status": "pending_pre_send",
-      "updated_at_kst": "2026-12-08T13:45:26+09:00",
-      "stage": "queued"
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-08T13:45:42+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.dailyjn.com/news/articleView.html?idxno=105079",
+      "message_sha256": "d34d0fcd68a36df97bb87d36f7ade0b7fad9a7f87a21060514a6858bd3090e0f",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     }
   },
   "delivery_receipts": {
@@ -1449,11 +1445,17 @@
       "bot_username": "khs887900_bot",
       "confirmed_at_kst": "2026-12-08T13:45:35+09:00",
       "checkpoint_commit": "dad3ada3a07c4988254e608951605fb5cfa1dced"
+    },
+    "de6df280ff4d30f2c0c63841f5c5543d": {
+      "message_id": 306,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-08T13:45:40+09:00",
+      "checkpoint_commit": "0a43ee2e8e2dc5936841adf844e3f2eec5b8150d"
     }
   },
   "last_candidate_count": 62,
-  "last_send_attempt_count": 2,
-  "last_pending_count": 2,
+  "last_send_attempt_count": 3,
+  "last_pending_count": 1,
   "last_error_count": 0,
   "last_item_outcomes": {
     "59ad85f15ae7cf784c2b1cb3d4a502a8": {
@@ -1639,15 +1641,15 @@
       "message_id": 305
     },
     "de6df280ff4d30f2c0c63841f5c5543d": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.newsvalue.kr/news/articleView.html?idxno=25209",
-      "message_sha256": "15c062bd139e769cb25f9d9f8f5e7f6ad67fb1840b5389df1aa49086f3bcaebb",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 306
     },
     "51f5bfe02a139ced744a94b67d433fef": {
-      "status": "pending_pre_send",
-      "stage": "queued"
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.dailyjn.com/news/articleView.html?idxno=105079",
+      "message_sha256": "d34d0fcd68a36df97bb87d36f7ade0b7fad9a7f87a21060514a6858bd3090e0f",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
