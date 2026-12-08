@@ -151,10 +151,12 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-08T13:56:47+09:00",
-  "last_new_count": 1,
+  "last_run_kst": "2026-12-09T01:32:51+09:00",
+  "last_new_count": 2,
   "last_sent_count": 0,
-  "last_errors": [],
+  "last_errors": [
+    "반도체 수혜지역 백화점 자동차 온라인 소비: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%88%98%ED%98%9C%EC%A7%80%EC%97%AD+%EB%B0%B1%ED%99%94%EC%A0%90+%EC%9E%90%EB%8F%99%EC%B0%A8+%EC%98%A8%EB%9D%BC%EC%9D%B8+%EC%86%8C%EB%B9%84&hl=ko&gl=KR&ceid=KR%3Ako"
+  ],
   "schema_version": 2,
   "seen_keys": [
     "8969b95cf43257a249807159bc4cd0fa",
@@ -552,7 +554,9 @@
     "0bb5082c66e9d555a297d8dc91f1fbdc",
     "de6df280ff4d30f2c0c63841f5c5543d",
     "51f5bfe02a139ced744a94b67d433fef",
-    "29385e0d88247a6a93264ed59a9c466a"
+    "29385e0d88247a6a93264ed59a9c466a",
+    "b4c6575acdc90acb22469b1a430bd67e",
+    "8dc9354f97fb60007dcff6f80bf855ba"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1423,7 +1427,7 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
+  "last_outcome": "degraded",
   "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
@@ -1451,17 +1455,20 @@
       "checkpoint_commit": "b7de016b3d76e7c599675ec004ccdb4a802b502b"
     }
   },
-  "last_candidate_count": 1,
+  "last_candidate_count": 2,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
-  "last_error_count": 0,
+  "last_error_count": 1,
   "last_item_outcomes": {
-    "29385e0d88247a6a93264ed59a9c466a": {
+    "b4c6575acdc90acb22469b1a430bd67e": {
+      "status": "suppressed_stale"
+    },
+    "8dc9354f97fb60007dcff6f80bf855ba": {
       "status": "historical_gap_review"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
-  "last_source_outcome": "queried",
+  "last_source_outcome": "incomplete",
   "last_delivery_preflight": "verified",
   "last_delivery_preflight_error": null,
   "recovery_review": {
@@ -1781,6 +1788,17 @@
         "pub_kst": "2026-10-30T16:00+09:00",
         "kind": "news",
         "key": "29385e0d88247a6a93264ed59a9c466a"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "8dc9354f97fb60007dcff6f80bf855ba": {
+      "item": {
+        "title": "K반도체 ‘억’ 소리나는데 성장 온기는?···“K자형 경제구조, 내수 파급 제약” - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBESUZLbFdnRDJ6dkE2N3oxa3JXbTJJRDRGTnNOOWpESjBOeUF4Q3BpVzVsME9sQkgwc1gwQ3g2Vzl3V1B5dXhkNUZKQmpNaE9uZEgtaDd5OWI5QdIBX0FVX3lxTE9HYzNWX3BIY2RPczB0a255MnJkQ0h1Q0xBQlhPS3VFaDVOR0ljMk1SZ3dLc2tEalE0VmJqcGpUWkFhV0kzVkw1LVJLS2Y1S3dWVkRTNTI2cUFXa1JuQzJF?oc=5",
+        "source": "경향신문",
+        "pub_kst": "2026-11-15T17:00+09:00",
+        "kind": "news",
+        "key": "8dc9354f97fb60007dcff6f80bf855ba"
       },
       "reason": "historical_gap_delivery_unverified"
     }
