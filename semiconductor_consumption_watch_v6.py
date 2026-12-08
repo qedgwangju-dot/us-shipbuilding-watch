@@ -80,12 +80,38 @@ def semantic_highlights(text):
 
 def build_alert(item, url, sentences):
     title = base.to_korean(v4.display_title(item.get("title", ""), item.get("source", "")))
-    body = [base.to_korean(s) for s in sentences[:3]]
-    joined = " ".join([title] + body)
-
-    highlights = semantic_highlights(joined)
-    detail_lines = v4.readable_body(body)
-    checks = v4.next_check_lines(joined)
+    expanded = bool(item.get("recovery_id")) or base.expanded_scope(" ".join([title, *sentences]))
+    if expanded:
+        body = [base.to_korean(s) for s in sentences]
+        joined = " ".join([title] + body)
+        # Preserve context rather than extracting free-floating numbers or
+        # applying old 2026 projections to unrelated later reports.
+        detail_lines = []
+        for sentence in body:
+            sentence = base.clean(sentence)
+            if not sentence:
+                continue
+            line = "• " + html.escape(sentence)
+            if sum(len(x) + 1 for x in detail_lines) + len(line) > 2750:
+                break
+            if line not in detail_lines:
+                detail_lines.append(line)
+        if not detail_lines:
+            raise RuntimeError("Expanded scope article body cannot be formatted safely")
+        highlights = []
+        checks = []
+        if any(t in joined.lower() for t in base.DISTRIBUTION_TERMS):
+            checks.append("• 기업·정부·가계 귀속 소득이 저축에서 실제 소비·투자·재정지출로 바뀌는지")
+        if any(t in joined.lower() for t in base.DISTRESS_TERMS):
+            checks.append("• 지역별 공실률·매출·고용과 생활소비가 개선되는지, 격차가 확대되는지")
+        if not checks:
+            checks.append("• 고가 소비에서 일반 내수로 파급되는지")
+    else:
+        body = [base.to_korean(s) for s in sentences[:3]]
+        joined = " ".join([title] + body)
+        highlights = semantic_highlights(joined)
+        detail_lines = v4.readable_body(body)
+        checks = v4.next_check_lines(joined)
 
     pub = item.get("pub_kst", "")
     try:
@@ -98,6 +124,8 @@ def build_alert(item, url, sentences):
         "📊 <b>[반도체 수혜지역 소비 웹감시]</b>",
         f"<b>{html.escape(title)}</b>",
     ]
+    if item.get("recovery_id"):
+        parts.extend(["", "<b>누락 복구 · 과거 발표</b> (신규 발표 아님)"])
     if highlights:
         parts.extend(["", "<b>한눈에 보기</b>", *highlights])
 
