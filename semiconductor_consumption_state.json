@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-08T00:57:12+09:00",
-  "last_new_count": 0,
+  "last_run_kst": "2026-12-08T13:45:28+09:00",
+  "last_new_count": 62,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -489,7 +489,52 @@
     "25e1eb929fa1b3e4648da6c2a1f7b466",
     "b826f5d9a0c7114bec7075f78bdd62c0",
     "4e74d20d09994b4710ac04a2fc3ab6ca",
-    "4ed3729323652ea5c4c872a54d990423"
+    "4ed3729323652ea5c4c872a54d990423",
+    "59ad85f15ae7cf784c2b1cb3d4a502a8",
+    "ddad1514d0154b7d69807eceec86fd5d",
+    "bf6f09af785ca0278a9f21ed739a1fa2",
+    "dab2b44e71d3d22b30b6bbb5fddc0c76",
+    "74f58905e772e7bdf4f529ff693fc6f0",
+    "9a97ffe162b1e0d025c650650823b80f",
+    "efc2aaef942555629fa4470f8e44d2ef",
+    "7a7559f96342e9f378264a08f857c212",
+    "045a2f044d8076aaaa1642003d792f9b",
+    "beed0a8e1a2806a2748adee2783dfcec",
+    "abe46f205a867ad4cdda9dcbffbea0a2",
+    "64238404fa1b17e0064a5a90d3ef901b",
+    "f4f10d37a83fc7654463d076fc042f8c",
+    "f26e9685190282f9ba3f500d2a87e631",
+    "d99c6dc32a8694fade0b6cf04c0e1215",
+    "9188ce9b18d9121d272f3beb4b2d853d",
+    "564fe3f19e4dbb4ed6cc8c5481ed5048",
+    "dcf9db67dd8b50821782727e52bad223",
+    "e20994270b7b44e5bf413ee38364998c",
+    "942c8e3c083abaccb8fb8c5fead06aa5",
+    "4d8406604a3d34f9f03d146b142cbc7b",
+    "85b4aa8d663ca3fd68ac2869c338cdd7",
+    "e102c4737213fa28aeced213d6ee2744",
+    "114c78dd96145002392dbb0f2b6aef32",
+    "5ac4302b0d128be9da3a5ac2a257fbb1",
+    "d2f67762462994554007fd930c6aa92a",
+    "9c9ed31b642d28e5799d674300f069f2",
+    "a807c2238cf58e442a639dc89a3dad44",
+    "22fc3b3bdda6498a081b739bef72fce6",
+    "de32f3bb08e59bb84957da0287959d7b",
+    "679f94edbb40f19d5713e2f63afaeff1",
+    "1514a8b7104ef1c1d317b48e48c8f598",
+    "7e88d5969e6c4b6f275769a7c8ccd06b",
+    "689dd19214bc7684709e0fc7a0294540",
+    "7d1110048758abdfbdf4ceb6a3281e9c",
+    "51eede329d5afc5a9ac1cc41c43b0caa",
+    "bc6a1a289edf990bb0db8b895b59b71c",
+    "c07cae52835b2e6bbe99cdeb0e049558",
+    "6a9c1e5f385fe0e6b3dd343ce4f17b00",
+    "a8fb5e4fa982b6928e792d9fd61b4466",
+    "faa7f1cc11834642df58c70db576c778",
+    "24d48681dd182dd28e701a84eab2d234",
+    "e0ce00e0a9d6019a781454550dce3717",
+    "3b9d150b5a6427ed4b37401a7132c217",
+    "0c323d2fb2af736cf039f4d077eefce0"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1326,14 +1371,466 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
-  "pending_items": {},
+  "last_outcome": "in_progress",
+  "pending_items": {
+    "358a3347a6c70db4f37da0a7c7c278cf": {
+      "eligible_at_discovery": true,
+      "item": {
+        "recovery_id": "bok-2026-31",
+        "title": "[제2026-31호] 반도체發 소득개선의 분배 및 지출 파급경로",
+        "source": "한국은행",
+        "kind": "bok",
+        "pub_kst": "2026-11-29T00:00+09:00",
+        "pub_precision": "date",
+        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&menuNo=200433&nttId=11067182&programType=newsData&relate=Y",
+        "key": "358a3347a6c70db4f37da0a7c7c278cf"
+      },
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-08T13:45:28+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182",
+      "message_sha256": "7a5ae43aca797304bb4e2ae61562c373e2ff9a1b63f8da0163f90bc9b3721bfb",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    },
+    "d0112a369f398dde0803dd7e0ddc391d": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "한은 \"반도체 초과 소득의 7%가 가계로…41조, 내년 민간소비 뒷받침\" - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0cVJCX0F1THZmTm1xQUc4dGRLdXdrTFBtU2xsU0hMY2NMZDFzWWFfeXlkdUU3MTZ5RG5ManBDM19PUlJRdG5vTUJhUEdyV3I2bGp1WGdjYXBJWFFEcWxPZdIBeEFVX3lxTE05dklvTFFiU2Npa3FFNnpNUHJHQlJMNmJ0cHQ0akFDaG5FdWJib1FqMUktWjc2cF9tWWg4OGVwTldnRXZUc1JvTkxMWHFFVTNwLUhjZ3BJRE5OdUI5VV9SUjNrLWo2bzlGY2czTzU4TFR4Q2J5R0pacg?oc=5",
+        "source": "뉴시스",
+        "pub_kst": "2026-11-29T12:00+09:00",
+        "kind": "news",
+        "key": "d0112a369f398dde0803dd7e0ddc391d"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "0d3d956db79c5ce4f1f6ce721029e9a9": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "반도체 낙수효과 언제쯤…576조원 가계 몫은 7%뿐 - 아주경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1T2lySHZtbGhWUGJVSmNUcFVUaU56eXJvWjFGdGlnc29Jam5KWVh2U0tOR2hZVU1tTDRWQ0RsdjhnXzRmU1ZRSXF3Z09VR0F0TG9FWjcyQ1h2UdIBWEFVX3lxTE13WkRnWTMxM2lLMEh5U0h3MUUwcVgxUjRqQ2s0dlJyM0Jpanp4V1R0ZDVOeGM5dC1FQVRiY2hRbjd0M2NiTldLM29GblpPaGFsbGd4bW9HT1Y?oc=5",
+        "source": "아주경제",
+        "pub_kst": "2026-11-29T12:00+09:00",
+        "kind": "news",
+        "key": "0d3d956db79c5ce4f1f6ce721029e9a9"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "02e936dcc13a154265e6d4843386bc6b": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "반도체 호황에 초과 부가가치 576조원…한은 \"내년 이후 내수 뒷받침\" - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZHV4bkZmajJlWUdzX1ktTmpqY01fdHlBb0dFZ2FoLTl1WHl2UU5kcGlhQ0pCTk5DZTNLd1oxUUlUZEpYeXdyRXRza2d1alQzSnBzb0pza1BOdUxt?oc=5",
+        "source": "뉴스핌",
+        "pub_kst": "2026-11-29T12:00+09:00",
+        "kind": "news",
+        "key": "02e936dcc13a154265e6d4843386bc6b"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "041bffc9c3b1ccffca9c95fd6d998a55": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "‘반도체 초과이익’ 어디로?...“77%가 금융자산, 민간 소비론 1%만” - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmlRUzMtbHJkMUt1UWdiZEg5dHdMai1PQmZXS2tUaV9uUldES1VycmlwY0lhWlNpdzRQUkZRUjl3LWpNLTZFRWlLYl9uRlFkYkEyeXRjRlV5Q0RrdmRSMGtWZ0xTS1B6aGhqelY3X3VyN3pCc09nMWFrcGZnU0VhYWk2NDNCUFYzZUh5M3BR?oc=5",
+        "source": "조선일보",
+        "pub_kst": "2026-11-29T12:20+09:00",
+        "kind": "news",
+        "key": "041bffc9c3b1ccffca9c95fd6d998a55"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "c0f37a52d3f48b9a8efe2fe46e92ed0d": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "반도체 호황이 가져온 576조 원, 내년 가계 소비로 이어질 듯 - 금강일보",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JejFIdE9xSDhlUDRJcG1KWUpJenk3aG5QVEVvdWxLZ3dhVFBnajlFSzFES0lwcHZzSkRRd001eTRGR0ZGMzlIbE40NlJ4Z2VLa1lnSVZhWDdycjI2NkpIUUVJS25ZNjJralE?oc=5",
+        "source": "금강일보",
+        "pub_kst": "2026-11-29T16:11+09:00",
+        "kind": "news",
+        "key": "c0f37a52d3f48b9a8efe2fe46e92ed0d"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "3601236f95ddda0e57bb398e58cb9279": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "한은, 반도체 호황 초과 부가가치 576조원 달해 - SR타임스",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiSVNobF9pZUJSWDVYejdHZm5aWVBFVjVrMTI5T2wtRmhUYTAyZWNPMWZVWFV2a1hKQVhXaTBKa0gtNHA1NkpmSllOU1UxQXBPOUI3ZnU0SnJGOGpJNzluVHlYU0czd0nSAWtBVV95cUxPY0oxRXd0eTl6aFdBYktxVmpma3RVOWZBMklXek5DQWRRc0h2NW50ZXFpWFZHY2tWQzFPSnhpd3UtRVZjZ1Q1VWlDb3BMLWF6VDJrNVNsM2ZGZHY0ZmtERlYyUmFIcEZFN0N4Zw?oc=5",
+        "source": "SR타임스",
+        "pub_kst": "2026-11-29T16:32+09:00",
+        "kind": "news",
+        "key": "3601236f95ddda0e57bb398e58cb9279"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "6cf53f137aaf11581b12c35da16b8323": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "[제2026-31호] 반도체發 소득개선의 분배 및 지출 파급경로 - bok.or.kr",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGJiUDhiYmJKeUhISUlQVklhclNQalNKcVh6R1MxaUdYdHRIMXlLTzhJMWxmb1haNGxEWGMzeUxCRHhZdm5vMVFRaW9MSDdUdjRQVTZWX0FfemtXbmcwNlZxTFd6V2FsaUNnbkw5QVpYZnI5Tk00ampCVmI5Tm84S1dDMkQ?oc=5",
+        "source": "bok.or.kr",
+        "pub_kst": "2026-11-29T17:00+09:00",
+        "kind": "news",
+        "key": "6cf53f137aaf11581b12c35da16b8323"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "a16578411d915510971a41530f1735e4": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "576조 반도체 호황 ‘열매’ 7%만 가계 몫…그마저 IT업종 성과급으로 - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44aWJBVzRZdzA5eXA0dTQtZFFOLU9EakdvYmpRSnNBRmlKb243R0ZoemVCdWZ0bmlza2IxUXNTc3dPeFc5emxKaFVHZDdNMEZVMUJJcWRVVnJzdWJCM1JHZU81WWhIZnM?oc=5",
+        "source": "한겨레",
+        "pub_kst": "2026-11-29T17:00+09:00",
+        "kind": "news",
+        "key": "a16578411d915510971a41530f1735e4"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "9318cd0fa4f46fe74ff4f7e7655761b4": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "‘반도체 초과이익’ 576조원 어디로?… 올해 소비로 갈 몫은 1%뿐 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXQ1Z0hlTGdNRlNvLWFHaFItb2dLaWxFTU43MDFLTkFxTjZBV3ZjQTZPamZ5TWxNWG5oS1NUT2tDVEJwaFBrbmVCVXh3bnNVMnE4d2pIR190QlVpWlo5bUxETXYzT1ppVUtOUjFaT0tCcERSd2ZpemlLcExvcnl1Tkw1OHJpaGVRV1YxMnJB?oc=5",
+        "source": "조선일보",
+        "pub_kst": "2026-11-30T00:37+09:00",
+        "kind": "news",
+        "key": "9318cd0fa4f46fe74ff4f7e7655761b4"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "a10ad28769dad27bd00733d7b9393915": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "한은 \"반도체發 호황에 576조원 초과 부가가치 예상 ... 내년 내수 뒷받침\" - 파이낸셜신문",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DSEQ4WkpYRlZZU3FRYVJtaFpaMkdsQUlZdDBJSGNMd0FKWUZiYXVISVZtVDNiNmZqTlJCWjJIa2ZEbXpzSjZsaXVMN2RQM2JUZkE2RU5RaWZmTmg2WmtjWWY5VGVldmNXdUtz?oc=5",
+        "source": "파이낸셜신문",
+        "pub_kst": "2026-11-30T10:30+09:00",
+        "kind": "news",
+        "key": "a10ad28769dad27bd00733d7b9393915"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "b66f9646a3b428890a07a9f1b076265c": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "반도체 호황에 기업 소득 328조원…투자·소비 확산은 시차 - 농민신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81OU5RX29sbmswRmtYTGZnaTU5ejBBTWhZdERyNkljU29OT1BFZmU4RDVqbktEVTZWLTZWSHdodVdjRmFCTi1XckRtMHlVZTA5dElVd1NOVjJiQQ?oc=5",
+        "source": "농민신문",
+        "pub_kst": "2026-11-30T16:50+09:00",
+        "kind": "news",
+        "key": "b66f9646a3b428890a07a9f1b076265c"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "7f5a097a8e946fe32e89740a30a659f1": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "[아주초대석] 윤경수 한은 수석이코노미스트 겸 경제연구원장 반도체 호황 온기 결국 퍼질 것…네덜란드병과 거리 멀어 - 아주경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XWkllbW1PdkZDenluRlN2dmY5R3J5VU9qM09aUDFnc2t0Wk51LVplU0xIN2lMc2Z2T0dDYXR3S3hDQ0dFbG5nMUZuMXJPM0VOWFcxWmNicjhPd9IBWEFVX3lxTE1HRFcxbzUwSk1NQXYyQ3QxU2NfT3k1RkJTRG1JdHlwLTdHN0N1X3RWdHl5M1BMdUF3dHFlbmlyR1J5Qmp1QlVyR210MUtfSHEzYjY3cGw5UjQ?oc=5",
+        "source": "아주경제",
+        "pub_kst": "2026-12-03T05:00+09:00",
+        "kind": "news",
+        "key": "7f5a097a8e946fe32e89740a30a659f1"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "7ebe7c40fc9285ac813a617914ebe4c4": {
+      "eligible_at_discovery": false,
+      "item": {
+        "title": "반도체 초과 부가가치 576조 원 어디로 갔나… \"2027년 이후 시차 두고 확산\" - 이로운넷",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96OS0xVHRRTjl5Y1B0TmZRdFVzeVp2X0F1cXN4akdLZHVrMlFQeUZyN0xFLXFFWEdRbnZqdl9ZMUVGMGt3MVVVYVkyLVVhdUJxU0VlUGx5N0s2OF9WNDBlSWxNR0JkZw?oc=5",
+        "source": "이로운넷",
+        "pub_kst": "2026-12-03T10:09+09:00",
+        "kind": "news",
+        "key": "7ebe7c40fc9285ac813a617914ebe4c4"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "0bb5082c66e9d555a297d8dc91f1fbdc": {
+      "eligible_at_discovery": true,
+      "item": {
+        "recovery_id": "joongang-25484853",
+        "title": "하닉에서 車로 20분 거리…가게 텅텅 “다들 월세 못내, 눈물 나”",
+        "source": "중앙일보",
+        "kind": "news",
+        "pub_kst": "2026-12-04T21:00+09:00",
+        "link": "https://www.joongang.co.kr/article/25484853",
+        "key": "0bb5082c66e9d555a297d8dc91f1fbdc"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "de6df280ff4d30f2c0c63841f5c5543d": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "[심층 경제진단] 2027년 한국 경제성장률 3.9%의 이면…반도체 호황과 산업 양극화, 한국 경제의 두 얼굴 - 뉴스밸류",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IY3dHMlRSTmdtVDlZbkw1bUg2SVhQUHZQdWNSTm9WaDgxUmtvc1pzRGpiWWp0RzlVOVQxWkthOUVBS1lleHZ0VDU2YzR5UjhhelFSa2h4UnA4QWZPYVVGSlpSVWEtVmVQcnc?oc=5",
+        "source": "뉴스밸류",
+        "pub_kst": "2026-12-07T11:10+09:00",
+        "kind": "news",
+        "key": "de6df280ff4d30f2c0c63841f5c5543d"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    },
+    "51f5bfe02a139ced744a94b67d433fef": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "[칼럼] ‘반도체 축포’ 뒤에 가려진 ‘자영업 폐업 100만’의 눈물 - 데일리저널",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mYWRfUENvenpEdmpBUzd0STFvMF8zNGxRb0QwQlVodG1CYzNtUTBHZGdGSDN3SEVNWVFGZnJQVjBxeTNtc3NzTHF6bVNBTnhRMVh6YUFWUjhWUVBUNnR5QWJtVFNZQWhBMXc?oc=5",
+        "source": "데일리저널",
+        "pub_kst": "2026-12-08T08:51+09:00",
+        "kind": "news",
+        "key": "51f5bfe02a139ced744a94b67d433fef"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-08T13:45:26+09:00",
+      "stage": "queued"
+    }
+  },
   "delivery_receipts": {},
-  "last_candidate_count": 0,
+  "last_candidate_count": 62,
   "last_send_attempt_count": 0,
-  "last_pending_count": 0,
+  "last_pending_count": 17,
   "last_error_count": 0,
-  "last_item_outcomes": {},
+  "last_item_outcomes": {
+    "59ad85f15ae7cf784c2b1cb3d4a502a8": {
+      "status": "suppressed_stale"
+    },
+    "ddad1514d0154b7d69807eceec86fd5d": {
+      "status": "suppressed_stale"
+    },
+    "bf6f09af785ca0278a9f21ed739a1fa2": {
+      "status": "suppressed_stale"
+    },
+    "dab2b44e71d3d22b30b6bbb5fddc0c76": {
+      "status": "suppressed_stale"
+    },
+    "74f58905e772e7bdf4f529ff693fc6f0": {
+      "status": "suppressed_stale"
+    },
+    "9a97ffe162b1e0d025c650650823b80f": {
+      "status": "suppressed_stale"
+    },
+    "efc2aaef942555629fa4470f8e44d2ef": {
+      "status": "suppressed_stale"
+    },
+    "7a7559f96342e9f378264a08f857c212": {
+      "status": "suppressed_stale"
+    },
+    "045a2f044d8076aaaa1642003d792f9b": {
+      "status": "suppressed_stale"
+    },
+    "beed0a8e1a2806a2748adee2783dfcec": {
+      "status": "suppressed_stale"
+    },
+    "abe46f205a867ad4cdda9dcbffbea0a2": {
+      "status": "suppressed_stale"
+    },
+    "64238404fa1b17e0064a5a90d3ef901b": {
+      "status": "suppressed_stale"
+    },
+    "f4f10d37a83fc7654463d076fc042f8c": {
+      "status": "suppressed_stale"
+    },
+    "f26e9685190282f9ba3f500d2a87e631": {
+      "status": "suppressed_stale"
+    },
+    "d99c6dc32a8694fade0b6cf04c0e1215": {
+      "status": "suppressed_stale"
+    },
+    "9188ce9b18d9121d272f3beb4b2d853d": {
+      "status": "suppressed_stale"
+    },
+    "564fe3f19e4dbb4ed6cc8c5481ed5048": {
+      "status": "suppressed_stale"
+    },
+    "dcf9db67dd8b50821782727e52bad223": {
+      "status": "suppressed_stale"
+    },
+    "e20994270b7b44e5bf413ee38364998c": {
+      "status": "suppressed_stale"
+    },
+    "942c8e3c083abaccb8fb8c5fead06aa5": {
+      "status": "suppressed_stale"
+    },
+    "4d8406604a3d34f9f03d146b142cbc7b": {
+      "status": "suppressed_stale"
+    },
+    "85b4aa8d663ca3fd68ac2869c338cdd7": {
+      "status": "suppressed_stale"
+    },
+    "e102c4737213fa28aeced213d6ee2744": {
+      "status": "suppressed_stale"
+    },
+    "114c78dd96145002392dbb0f2b6aef32": {
+      "status": "suppressed_stale"
+    },
+    "5ac4302b0d128be9da3a5ac2a257fbb1": {
+      "status": "suppressed_stale"
+    },
+    "d2f67762462994554007fd930c6aa92a": {
+      "status": "suppressed_stale"
+    },
+    "9c9ed31b642d28e5799d674300f069f2": {
+      "status": "suppressed_stale"
+    },
+    "a807c2238cf58e442a639dc89a3dad44": {
+      "status": "suppressed_stale"
+    },
+    "22fc3b3bdda6498a081b739bef72fce6": {
+      "status": "suppressed_stale"
+    },
+    "de32f3bb08e59bb84957da0287959d7b": {
+      "status": "suppressed_stale"
+    },
+    "679f94edbb40f19d5713e2f63afaeff1": {
+      "status": "suppressed_stale"
+    },
+    "1514a8b7104ef1c1d317b48e48c8f598": {
+      "status": "suppressed_stale"
+    },
+    "7e88d5969e6c4b6f275769a7c8ccd06b": {
+      "status": "suppressed_stale"
+    },
+    "689dd19214bc7684709e0fc7a0294540": {
+      "status": "suppressed_stale"
+    },
+    "7d1110048758abdfbdf4ceb6a3281e9c": {
+      "status": "suppressed_stale"
+    },
+    "51eede329d5afc5a9ac1cc41c43b0caa": {
+      "status": "suppressed_stale"
+    },
+    "bc6a1a289edf990bb0db8b895b59b71c": {
+      "status": "historical_gap_review"
+    },
+    "c07cae52835b2e6bbe99cdeb0e049558": {
+      "status": "historical_gap_review"
+    },
+    "6a9c1e5f385fe0e6b3dd343ce4f17b00": {
+      "status": "historical_gap_review"
+    },
+    "a8fb5e4fa982b6928e792d9fd61b4466": {
+      "status": "historical_gap_review"
+    },
+    "faa7f1cc11834642df58c70db576c778": {
+      "status": "historical_gap_review"
+    },
+    "24d48681dd182dd28e701a84eab2d234": {
+      "status": "historical_gap_review"
+    },
+    "e0ce00e0a9d6019a781454550dce3717": {
+      "status": "historical_gap_review"
+    },
+    "3b9d150b5a6427ed4b37401a7132c217": {
+      "status": "historical_gap_review"
+    },
+    "0c323d2fb2af736cf039f4d077eefce0": {
+      "status": "historical_gap_review"
+    },
+    "358a3347a6c70db4f37da0a7c7c278cf": {
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182",
+      "message_sha256": "7a5ae43aca797304bb4e2ae61562c373e2ff9a1b63f8da0163f90bc9b3721bfb",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    },
+    "d0112a369f398dde0803dd7e0ddc391d": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "0d3d956db79c5ce4f1f6ce721029e9a9": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "02e936dcc13a154265e6d4843386bc6b": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "041bffc9c3b1ccffca9c95fd6d998a55": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "c0f37a52d3f48b9a8efe2fe46e92ed0d": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "3601236f95ddda0e57bb398e58cb9279": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "6cf53f137aaf11581b12c35da16b8323": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "a16578411d915510971a41530f1735e4": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "9318cd0fa4f46fe74ff4f7e7655761b4": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "a10ad28769dad27bd00733d7b9393915": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "b66f9646a3b428890a07a9f1b076265c": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "7f5a097a8e946fe32e89740a30a659f1": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "7ebe7c40fc9285ac813a617914ebe4c4": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "0bb5082c66e9d555a297d8dc91f1fbdc": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "de6df280ff4d30f2c0c63841f5c5543d": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    },
+    "51f5bfe02a139ced744a94b67d433fef": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    }
+  },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
   "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
@@ -1404,7 +1901,106 @@
         "key": "4ed3729323652ea5c4c872a54d990423"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "bc6a1a289edf990bb0db8b895b59b71c": {
+      "item": {
+        "title": "[기자의 눈] 반도체 호황, 일자리·소득 개선으로 이어져야 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50dnBvMDE1QVgzdWNzMzV1MXAtMi1DZXZjb3plM0lnTFVBR1ZqeExHMlVNejd1bkU3RU5ERFB6eU9ZMThNYmNFdDcxREQtS3p4MFFlMg?oc=5",
+        "source": "뉴스1",
+        "pub_kst": "2026-10-20T16:00+09:00",
+        "kind": "news",
+        "key": "bc6a1a289edf990bb0db8b895b59b71c"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "c07cae52835b2e6bbe99cdeb0e049558": {
+      "item": {
+        "title": "반도체 호황에도 벌어지는 격차…정부, 5대 양극화 개선 착수 - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxc255RWVzN05ldEl6TVkxUTF3M2lnaXlBNHN2ZUt1ZlhLbTNvZmZ1dExRb1Y5cjFoaXgxSWMxNzFUMGp1OE9GZUUzcExPa3MzWEZxSlVOMGhydDBC?oc=5",
+        "source": "뉴스핌",
+        "pub_kst": "2026-11-11T17:00+09:00",
+        "kind": "news",
+        "key": "c07cae52835b2e6bbe99cdeb0e049558"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "6a9c1e5f385fe0e6b3dd343ce4f17b00": {
+      "item": {
+        "title": "[데일리 경제 분석] (11월 11일) 반도체는 달리고 청년 일자리는 멈췄다, K자 성장의 비용표가 선명해졌다 - 미디어피아",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52bGZkRFVDNE5DVWpfazdZdXBVaDBqQXZ4ZjdnMlo2Z3o5ck10OFNiNm0xa2VTZTRDeHU0dWdCemJuX0lkWDV4LThEVVNBOHprUWMxQXRJLWRFVmNUSktIZG05N1JfRnh5LTF0OC13?oc=5",
+        "source": "미디어피아",
+        "pub_kst": "2026-11-11T17:00+09:00",
+        "kind": "news",
+        "key": "6a9c1e5f385fe0e6b3dd343ce4f17b00"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "a8fb5e4fa982b6928e792d9fd61b4466": {
+      "item": {
+        "title": "반도체 호황에도 깊어진 양극화…범정부 TF로 격차 완화 나선다 - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40WVF6NlNzZVV4SW13ckxieklWSHU1YTRMSW0xRmt1dkFfY2IwaENQc24tNVJQZFVnakwzWTBaNnFPTEV2M3IxeXlybnZCeld0ekxZaHp5eVFxQ1VfbFZ5NW1vcUdmUzVzbHhlQVFYeTNuQQ?oc=5",
+        "source": "한겨레",
+        "pub_kst": "2026-11-12T17:00+09:00",
+        "kind": "news",
+        "key": "a8fb5e4fa982b6928e792d9fd61b4466"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "faa7f1cc11834642df58c70db576c778": {
+      "item": {
+        "title": "반도체 호황에 내년 소비 회복 탄력…KDI 전망 - 팩트인뉴스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KSTJHc1hWTWV0YXFqZk9tSzJUNEpOYmtoNDdIdzdkamxEMU1ncy1RZlpaSkp6VjNVVi1lOWt1TTB4N0VyNnQxOG5Pa18wNjh2QUpoMVZhMTFDYlVYUzR5dlZpQnhhZzJlVkNfQnhlNk7SAXRBVV95cUxNTXYzUHUxeHlQMkpBZWhxMFVoYlhMMjRybTZlWndYdkZoRkF6QVdmY0kzRTFzaDVyNWVXaU0xMEljRHF1Yld3a0dVVm9tOHpGUENFQmZNT3pHNkdFWFFIWTFLejZpS1N5YVYwM1c1WXFzbXNqeQ?oc=5",
+        "source": "팩트인뉴스",
+        "pub_kst": "2026-11-12T17:00+09:00",
+        "kind": "news",
+        "key": "faa7f1cc11834642df58c70db576c778"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "24d48681dd182dd28e701a84eab2d234": {
+      "item": {
+        "title": "반도체가 벌어도 소비는 더디다…대만 사례가 보여준 한국 경제의 시차 - 강릉뉴스",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iellkXzJhVXN5c3dwbHRfVHpKT0JJUTMzenZ4eThDeFF5Ny1MNkNqUTZFZXItcHNsNlFvWFpYUDJVN3AyUlRwUGYtZzhjS1NDWUlfQllTcDlYUFA4VlZhVmkwbUc0NUJEZGpzSldNZw?oc=5",
+        "source": "강릉뉴스",
+        "pub_kst": "2026-11-14T17:00+09:00",
+        "kind": "news",
+        "key": "24d48681dd182dd28e701a84eab2d234"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "e0ce00e0a9d6019a781454550dce3717": {
+      "item": {
+        "title": "[정성희의 주권찾기] 반도체 호황에 가려진 한국경제의 위기 - 산업 양극화와 대외 의존 심화, 자립경제 전환 절실 - 통일시대",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85d0pHNU1jdm1YbkliTUlXdGgzV2lSVlhMYzFfMzhqekN1MGZodnI2YlJTOE5zN2p1Zzl2R0cxLTNKMlI2WEd6MnJDZXZQaVo1Q1FKRWZkQ3Q2c3FjY3gxQ1p2T3Bwa2EzS0l0bQ?oc=5",
+        "source": "통일시대",
+        "pub_kst": "2026-11-19T17:00+09:00",
+        "kind": "news",
+        "key": "e0ce00e0a9d6019a781454550dce3717"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "3b9d150b5a6427ed4b37401a7132c217": {
+      "item": {
+        "title": "반도체 '나홀로 질주'…창업·골목상권엔 한기만 - 동행일보",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00TGcwdlN3b2dDcTJXcTBaNEY0VTdaMVk5YnRRT3NFSGFTUDVtdDR4UlBWaWlIOXF6cVBMUTNWa3dFYTZ4UXR3RFR6UEtERGRzT3dha1NjM0M0VDNKZTY4M1lOUGxxTlNR?oc=5",
+        "source": "동행일보",
+        "pub_kst": "2026-11-21T11:07+09:00",
+        "kind": "news",
+        "key": "3b9d150b5a6427ed4b37401a7132c217"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "0c323d2fb2af736cf039f4d077eefce0": {
+      "item": {
+        "title": "한은 \"반도체 호황이 더한 576조원…내년부터 내수 뒷받침\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00RERSLUljaDE0V2NSUWdUWkQwbUNvM3VlU245d1hsdTF3YmsySjFia09WUnVTWE1GWXFEaTNIQUE5VnVuRVlsME9veURCeGJIVktleUxJTHQtV1HSAWBBVV95cUxPbzNvbC15Q2J4eUVlODl2Z2paQUNCekhSRnl4RXZ6QW03cXRyTlJVb3JXMXVoTDdMUXcwS3ZGWW13V2J4S09pcXA1eE80MmpTd1NERVdxTlhmZ3dpTlJ4VFU?oc=5",
+        "source": "연합뉴스",
+        "pub_kst": "2026-11-27T17:00+09:00",
+        "kind": "news",
+        "key": "0c323d2fb2af736cf039f4d077eefce0"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-08T00:57:12+09:00"
+  "last_successful_collection_kst": "2026-12-08T13:45:26+09:00"
 }
