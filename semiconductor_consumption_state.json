@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-08T13:45:42+09:00",
+  "last_run_kst": "2026-12-08T13:45:44+09:00",
   "last_new_count": 62,
-  "last_sent_count": 3,
+  "last_sent_count": 4,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -550,7 +550,8 @@
     "7f5a097a8e946fe32e89740a30a659f1",
     "7ebe7c40fc9285ac813a617914ebe4c4",
     "0bb5082c66e9d555a297d8dc91f1fbdc",
-    "de6df280ff4d30f2c0c63841f5c5543d"
+    "de6df280ff4d30f2c0c63841f5c5543d",
+    "51f5bfe02a139ced744a94b67d433fef"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -559,7 +560,8 @@
     "https://tradersunion.com/ko/news/financial-news/show/3171465-semiconductor-growth-consumption-korea-bank",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182",
     "https://www.joongang.co.kr/article/25484853",
-    "https://www.newsvalue.kr/news/articleView.html?idxno=25209"
+    "https://www.newsvalue.kr/news/articleView.html?idxno=25209",
+    "https://www.dailyjn.com/news/articleView.html?idxno=105079"
   ],
   "recent_titles": [
     {
@@ -1410,29 +1412,18 @@
         "3.9%"
       ],
       "seen_at": "2026-12-08T13:45:40+09:00"
+    },
+    {
+      "title_norm": "반도체 축포 뒤에 가려진 자영업 폐업 100만 의 눈물",
+      "numbers": [
+        "100"
+      ],
+      "seen_at": "2026-12-08T13:45:44+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
-  "pending_items": {
-    "51f5bfe02a139ced744a94b67d433fef": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "[칼럼] ‘반도체 축포’ 뒤에 가려진 ‘자영업 폐업 100만’의 눈물 - 데일리저널",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mYWRfUENvenpEdmpBUzd0STFvMF8zNGxRb0QwQlVodG1CYzNtUTBHZGdGSDN3SEVNWVFGZnJQVjBxeTNtc3NzTHF6bVNBTnhRMVh6YUFWUjhWUVBUNnR5QWJtVFNZQWhBMXc?oc=5",
-        "source": "데일리저널",
-        "pub_kst": "2026-12-08T08:51+09:00",
-        "kind": "news",
-        "key": "51f5bfe02a139ced744a94b67d433fef"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-08T13:45:42+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.dailyjn.com/news/articleView.html?idxno=105079",
-      "message_sha256": "d34d0fcd68a36df97bb87d36f7ade0b7fad9a7f87a21060514a6858bd3090e0f",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    }
-  },
+  "last_outcome": "complete",
+  "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1451,11 +1442,17 @@
       "bot_username": "khs887900_bot",
       "confirmed_at_kst": "2026-12-08T13:45:40+09:00",
       "checkpoint_commit": "0a43ee2e8e2dc5936841adf844e3f2eec5b8150d"
+    },
+    "51f5bfe02a139ced744a94b67d433fef": {
+      "message_id": 307,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-08T13:45:44+09:00",
+      "checkpoint_commit": "b7de016b3d76e7c599675ec004ccdb4a802b502b"
     }
   },
   "last_candidate_count": 62,
-  "last_send_attempt_count": 3,
-  "last_pending_count": 1,
+  "last_send_attempt_count": 4,
+  "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
     "59ad85f15ae7cf784c2b1cb3d4a502a8": {
@@ -1645,11 +1642,8 @@
       "message_id": 306
     },
     "51f5bfe02a139ced744a94b67d433fef": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.dailyjn.com/news/articleView.html?idxno=105079",
-      "message_sha256": "d34d0fcd68a36df97bb87d36f7ade0b7fad9a7f87a21060514a6858bd3090e0f",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 307
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
