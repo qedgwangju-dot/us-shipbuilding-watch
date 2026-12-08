@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-08T13:45:44+09:00",
-  "last_new_count": 62,
-  "last_sent_count": 4,
+  "last_run_kst": "2026-12-08T13:56:47+09:00",
+  "last_new_count": 1,
+  "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -551,7 +551,8 @@
     "7ebe7c40fc9285ac813a617914ebe4c4",
     "0bb5082c66e9d555a297d8dc91f1fbdc",
     "de6df280ff4d30f2c0c63841f5c5543d",
-    "51f5bfe02a139ced744a94b67d433fef"
+    "51f5bfe02a139ced744a94b67d433fef",
+    "29385e0d88247a6a93264ed59a9c466a"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1450,200 +1451,13 @@
       "checkpoint_commit": "b7de016b3d76e7c599675ec004ccdb4a802b502b"
     }
   },
-  "last_candidate_count": 62,
-  "last_send_attempt_count": 4,
+  "last_candidate_count": 1,
+  "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "59ad85f15ae7cf784c2b1cb3d4a502a8": {
-      "status": "suppressed_stale"
-    },
-    "ddad1514d0154b7d69807eceec86fd5d": {
-      "status": "suppressed_stale"
-    },
-    "bf6f09af785ca0278a9f21ed739a1fa2": {
-      "status": "suppressed_stale"
-    },
-    "dab2b44e71d3d22b30b6bbb5fddc0c76": {
-      "status": "suppressed_stale"
-    },
-    "74f58905e772e7bdf4f529ff693fc6f0": {
-      "status": "suppressed_stale"
-    },
-    "9a97ffe162b1e0d025c650650823b80f": {
-      "status": "suppressed_stale"
-    },
-    "efc2aaef942555629fa4470f8e44d2ef": {
-      "status": "suppressed_stale"
-    },
-    "7a7559f96342e9f378264a08f857c212": {
-      "status": "suppressed_stale"
-    },
-    "045a2f044d8076aaaa1642003d792f9b": {
-      "status": "suppressed_stale"
-    },
-    "beed0a8e1a2806a2748adee2783dfcec": {
-      "status": "suppressed_stale"
-    },
-    "abe46f205a867ad4cdda9dcbffbea0a2": {
-      "status": "suppressed_stale"
-    },
-    "64238404fa1b17e0064a5a90d3ef901b": {
-      "status": "suppressed_stale"
-    },
-    "f4f10d37a83fc7654463d076fc042f8c": {
-      "status": "suppressed_stale"
-    },
-    "f26e9685190282f9ba3f500d2a87e631": {
-      "status": "suppressed_stale"
-    },
-    "d99c6dc32a8694fade0b6cf04c0e1215": {
-      "status": "suppressed_stale"
-    },
-    "9188ce9b18d9121d272f3beb4b2d853d": {
-      "status": "suppressed_stale"
-    },
-    "564fe3f19e4dbb4ed6cc8c5481ed5048": {
-      "status": "suppressed_stale"
-    },
-    "dcf9db67dd8b50821782727e52bad223": {
-      "status": "suppressed_stale"
-    },
-    "e20994270b7b44e5bf413ee38364998c": {
-      "status": "suppressed_stale"
-    },
-    "942c8e3c083abaccb8fb8c5fead06aa5": {
-      "status": "suppressed_stale"
-    },
-    "4d8406604a3d34f9f03d146b142cbc7b": {
-      "status": "suppressed_stale"
-    },
-    "85b4aa8d663ca3fd68ac2869c338cdd7": {
-      "status": "suppressed_stale"
-    },
-    "e102c4737213fa28aeced213d6ee2744": {
-      "status": "suppressed_stale"
-    },
-    "114c78dd96145002392dbb0f2b6aef32": {
-      "status": "suppressed_stale"
-    },
-    "5ac4302b0d128be9da3a5ac2a257fbb1": {
-      "status": "suppressed_stale"
-    },
-    "d2f67762462994554007fd930c6aa92a": {
-      "status": "suppressed_stale"
-    },
-    "9c9ed31b642d28e5799d674300f069f2": {
-      "status": "suppressed_stale"
-    },
-    "a807c2238cf58e442a639dc89a3dad44": {
-      "status": "suppressed_stale"
-    },
-    "22fc3b3bdda6498a081b739bef72fce6": {
-      "status": "suppressed_stale"
-    },
-    "de32f3bb08e59bb84957da0287959d7b": {
-      "status": "suppressed_stale"
-    },
-    "679f94edbb40f19d5713e2f63afaeff1": {
-      "status": "suppressed_stale"
-    },
-    "1514a8b7104ef1c1d317b48e48c8f598": {
-      "status": "suppressed_stale"
-    },
-    "7e88d5969e6c4b6f275769a7c8ccd06b": {
-      "status": "suppressed_stale"
-    },
-    "689dd19214bc7684709e0fc7a0294540": {
-      "status": "suppressed_stale"
-    },
-    "7d1110048758abdfbdf4ceb6a3281e9c": {
-      "status": "suppressed_stale"
-    },
-    "51eede329d5afc5a9ac1cc41c43b0caa": {
-      "status": "suppressed_stale"
-    },
-    "bc6a1a289edf990bb0db8b895b59b71c": {
+    "29385e0d88247a6a93264ed59a9c466a": {
       "status": "historical_gap_review"
-    },
-    "c07cae52835b2e6bbe99cdeb0e049558": {
-      "status": "historical_gap_review"
-    },
-    "6a9c1e5f385fe0e6b3dd343ce4f17b00": {
-      "status": "historical_gap_review"
-    },
-    "a8fb5e4fa982b6928e792d9fd61b4466": {
-      "status": "historical_gap_review"
-    },
-    "faa7f1cc11834642df58c70db576c778": {
-      "status": "historical_gap_review"
-    },
-    "24d48681dd182dd28e701a84eab2d234": {
-      "status": "historical_gap_review"
-    },
-    "e0ce00e0a9d6019a781454550dce3717": {
-      "status": "historical_gap_review"
-    },
-    "3b9d150b5a6427ed4b37401a7132c217": {
-      "status": "historical_gap_review"
-    },
-    "0c323d2fb2af736cf039f4d077eefce0": {
-      "status": "historical_gap_review"
-    },
-    "358a3347a6c70db4f37da0a7c7c278cf": {
-      "status": "delivery_confirmed",
-      "message_id": 304
-    },
-    "d0112a369f398dde0803dd7e0ddc391d": {
-      "status": "historical_gap_review"
-    },
-    "0d3d956db79c5ce4f1f6ce721029e9a9": {
-      "status": "historical_gap_review"
-    },
-    "02e936dcc13a154265e6d4843386bc6b": {
-      "status": "historical_gap_review"
-    },
-    "041bffc9c3b1ccffca9c95fd6d998a55": {
-      "status": "historical_gap_review"
-    },
-    "c0f37a52d3f48b9a8efe2fe46e92ed0d": {
-      "status": "historical_gap_review"
-    },
-    "3601236f95ddda0e57bb398e58cb9279": {
-      "status": "historical_gap_review"
-    },
-    "6cf53f137aaf11581b12c35da16b8323": {
-      "status": "historical_gap_review"
-    },
-    "a16578411d915510971a41530f1735e4": {
-      "status": "historical_gap_review"
-    },
-    "9318cd0fa4f46fe74ff4f7e7655761b4": {
-      "status": "historical_gap_review"
-    },
-    "a10ad28769dad27bd00733d7b9393915": {
-      "status": "historical_gap_review"
-    },
-    "b66f9646a3b428890a07a9f1b076265c": {
-      "status": "historical_gap_review"
-    },
-    "7f5a097a8e946fe32e89740a30a659f1": {
-      "status": "historical_gap_review"
-    },
-    "7ebe7c40fc9285ac813a617914ebe4c4": {
-      "status": "historical_gap_review"
-    },
-    "0bb5082c66e9d555a297d8dc91f1fbdc": {
-      "status": "delivery_confirmed",
-      "message_id": 305
-    },
-    "de6df280ff4d30f2c0c63841f5c5543d": {
-      "status": "delivery_confirmed",
-      "message_id": 306
-    },
-    "51f5bfe02a139ced744a94b67d433fef": {
-      "status": "delivery_confirmed",
-      "message_id": 307
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -1958,9 +1772,20 @@
         "key": "7ebe7c40fc9285ac813a617914ebe4c4"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "29385e0d88247a6a93264ed59a9c466a": {
+      "item": {
+        "title": "일반 소비재는 죽고 명품만 산다?…롯데·신세계·현대백화점, 반도체 성과급이 소환할 ‘그들만의 호황’ - 뉴스퀘스트",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PRDVyMTNmYXpEcGlpX1RxMW1PZnFRVG5yVHJ1TXJTYU04T0dJYjV5MHJqVUpfWXltcWs4Z0Z5Q21sUEQwRWQ3RTU3WWVxSEJHU05WUm9rWW82UkM1US14RjZZbGw1dEN0bmZUYkljaw?oc=5",
+        "source": "뉴스퀘스트",
+        "pub_kst": "2026-10-30T16:00+09:00",
+        "kind": "news",
+        "key": "29385e0d88247a6a93264ed59a9c466a"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-08T13:45:26+09:00",
+  "last_successful_collection_kst": "2026-12-08T13:56:47+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
