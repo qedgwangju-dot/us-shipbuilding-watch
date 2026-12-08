@@ -161,8 +161,10 @@ def canonical_url(url):
         # Exact original/reprint identity for the two verified recovery articles.
         if (host in {"www.joongang.co.kr", "joongang.co.kr"} and path in {"/article/25484853", "/article/25484838"}) or (host in {"www.koreadaily.com", "koreadaily.com"} and path == "/article/20261204130032432"):
             return "https://www.joongang.co.kr/article/25484853"
-        if host in {"www.bok.or.kr", "bok.or.kr"} and any(k.lower() == "nttid" and v == "11067182" for k, v in pairs):
-            return "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182"
+        if host in {"www.bok.or.kr", "bok.or.kr"} and "/bbs/" in path and path.endswith("/view.do"):
+            identity = next((v for k, v in pairs if k.lower() == "nttid" and v.isdigit()), "")
+            if identity:
+                return "https://www.bok.or.kr" + path + "?nttId=" + identity
         query = urllib.parse.urlencode(sorted((k, v) for k, v in pairs
             if not k.lower().startswith("utm_") and k.lower() not in tracking))
         return urllib.parse.urlunsplit((p.scheme.lower(), host, path, query, ""))
@@ -265,7 +267,11 @@ def relevant_text(text):
     semicon = any(t.lower() in low for t in SEMICON_TERMS)
     consumption = any(t.lower() in low for t in CONSUMPTION_TERMS if t not in REGIONAL_TERMS)
     regional = any(t.lower() in low for t in REGIONAL_TERMS)
-    distribution = any(t in low for t in DISTRIBUTION_TERMS)
+    # Standalone corporate dividend/capex/tax news is not sufficient.
+    distribution = any(t in low for t in DISTRIBUTION_TERMS if t not in {"배당", "법인세", "실물투자", "정부지출", "이전지출"}) or (
+        any(t in low for t in ("배당", "법인세", "실물투자", "정부지출", "이전지출")) and
+        any(t in low for t in ("내수", "가계", "소비", "파급", "분배", "소득"))
+    )
     distress = any(t in low for t in DISTRESS_TERMS)
     # Broad title matching discovers articles with no explicit chip name.
     # A later body gate rejects new-scope candidates lacking semiconductor context.
@@ -485,7 +491,13 @@ def article_sentences(url):
         for p in paras:
             if expanded_scope(p) or relevant_text(p):
                 selected.append(p)
-        return selected[:12] or paras[:3]
+        # Retain a semiconductor-context paragraph even if the first twelve
+        # matching paragraphs contain only local figures.
+        first = next((p for p in selected if has_semiconductor_context(p)), None)
+        result = selected[:12]
+        if first and first not in result:
+            result = [first] + result[:11]
+        return result or paras[:3]
     selected = [p for p in paras[:12] if relevant_text(p)]
     return selected[:3] or paras[:3]
 
@@ -496,6 +508,8 @@ def recovery_items(state):
         return []
     out = []
     for spec in RECOVERY_SPECS:
+        if spec["recovery_id"] in (state.get("recovery_delivered") or {}):
+            continue
         pub = publication_time(spec["pub_kst"])
         if pub is None or pub <= gap:
             continue
