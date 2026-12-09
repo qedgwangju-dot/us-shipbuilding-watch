@@ -1,25 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "spr:news:spr_article_0bcc3fac3b2324333c6df91d": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_0bcc3fac3b2324333c6df91d",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "0bcc3fac3b2324333c6df91d",
-          "title": "U.S. oil giant Chevron confirms it will expand operations in Venezuela - PBS",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTFoU19JLWhlZUUwSzQ0NlNGem9zTDVrbEJJQ0hNVE9CMTNELW83SE5YNzFBcW03TVF3ajRZVXh2YWNrVWdmd1hzUTdHWHJsbG9scmlPMVYtdS1Rd2Y5NmlIZ2RHQ09VME9IcTlrVk1FOVJxVjJrdWhpeU9OLUg0cmRmejNDQTNsd2RKanlQMXZoVVZLSkZ3THktMVZ0bVZYU1U4YXNWaw?oc=5",
-          "source": "PBS",
-          "source_url": "https://www.pbs.org",
-          "pub_kst": "2026-09-02T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-10T08:00:19+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3661,6 +3642,14 @@
       ],
       "delivered": false,
       "archived": true
+    },
+    {
+      "key": "spr:news:spr_article_0bcc3fac3b2324333c6df91d",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-10T08:00:36+09:00",
+      "ids": [
+        "0bcc3fac3b2324333c6df91d"
+      ]
     }
   ],
   "observed_data": {
