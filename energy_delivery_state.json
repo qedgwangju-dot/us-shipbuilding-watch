@@ -28,24 +28,6 @@
       "queued_at": "2026-12-07T11:36:17+09:00",
       "attempts": 1,
       "invalid_items": []
-    },
-    "refinery:news:refinery_article_6b37571cdccc8759363d4cea": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_6b37571cdccc8759363d4cea",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "6b37571cdccc8759363d4cea",
-          "title": "Bryan Urges Trump Administration to Treat St. Croix Refinery as National Asset, Create Federal Path to Restart - The Virgin Islands Consortium",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORGU0Q2tjSEVtSzVXLUlYbWNiWnRnc09DbGx1VXYtR1RwLWRQSzdYWjUtcGFtdURjUEdIenAwUWhzcUZlRXI3dndnc2hEdjRtaTlfMDVxR1VTVmlrZDZjcUFUUFJoYUNDVVpvdnZqUV9DcHZHbzFCalQwcnZiN010NXpDZWxoZl83MkdxUkNNUTA2MThfNWVTVmR2cldLaHR3UnlNT3dGQUtlSFVyYi1wanNzRFdrVFRtRjlWQWdpUzJBdk5mTncwaGplWnZzRW1Fem5OY05ESE9TbmpPVE1YNUZFYm95amhjUWkwUWtn?oc=5",
-          "source": "The Virgin Islands Consortium",
-          "source_url": "https://viconsortium.com",
-          "pub_kst": "2026-09-25T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-09T16:53:38+09:00",
-      "attempts": 0
     }
   },
   "receipts": [
@@ -3649,6 +3631,14 @@
       ],
       "delivered": false,
       "archived": true
+    },
+    {
+      "key": "refinery:news:refinery_article_6b37571cdccc8759363d4cea",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-09T16:53:41+09:00",
+      "ids": [
+        "6b37571cdccc8759363d4cea"
+      ]
     }
   ],
   "observed_data": {
