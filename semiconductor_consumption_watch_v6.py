@@ -145,5 +145,8 @@ def build_alert(item, url, sentences):
 
 
 if __name__ == "__main__":
-    base.build_alert = build_alert
+    from semiconductor_consumption_image import build_photo_report
+    # Production always builds an image. Legacy text helper remains available
+    # for old offline regressions, never used as a fallback when rendering fails.
+    base.build_alert = build_photo_report
     base.main()
