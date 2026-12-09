@@ -1,32 +1,6 @@
 {
   "schema_version": 1,
   "outbox": {
-    "spr:data:spr:2026-12-04": {
-      "topic": "spr",
-      "kind": "data",
-      "field": "spr",
-      "current": {
-        "date": "2026-12-04",
-        "value_kbbl": 267072,
-        "prev_kbbl": 270458,
-        "source": "https://www.eia.gov/dnav/pet/PET_STOC_WSTK_A_EPC0_SAS_MBBL_W.htm"
-      },
-      "status": "ready",
-      "message": "<b>[SPR 공식 수치]</b>\n<b>2026-12-04 | 267.072백만 배럴</b>\n\n<b>한눈에 보기</b>\n• 전주 변화: <b>-3.386백만 배럴</b>\n• 저장능력 7억1,400만 배럴 대비: <b>37.4%</b>\n• 완전 충전까지: <b>446.928백만 배럴</b> 부족\n\n<b>판정</b>\n• 아직 보충 효과 미확인\n• 증가분이 나와도 베네수엘라 신규 반입과 기존 교환계약 반환물량을 DOE 자료로 분리 확인\n\n<a href=\"https://www.eia.gov/dnav/pet/PET_STOC_WSTK_A_EPC0_SAS_MBBL_W.htm\">EIA 원문</a>",
-      "queued_at": "2026-12-10T08:00:14+09:00",
-      "attempts": 1,
-      "destination_sha256": "728ec791404aeb88f2a5ccd146b28840c29808c1d672417c35a08bbc69fed5bc",
-      "chunks": [
-        {
-          "text": "<b>[SPR 공식 수치]</b>\n<b>2026-12-04 | 267.072백만 배럴</b>\n\n<b>한눈에 보기</b>\n• 전주 변화: <b>-3.386백만 배럴</b>\n• 저장능력 7억1,400만 배럴 대비: <b>37.4%</b>\n• 완전 충전까지: <b>446.928백만 배럴</b> 부족\n\n<b>판정</b>\n• 아직 보충 효과 미확인\n• 증가분이 나와도 베네수엘라 신규 반입과 기존 교환계약 반환물량을 DOE 자료로 분리 확인\n\n<a href=\"https://www.eia.gov/dnav/pet/PET_STOC_WSTK_A_EPC0_SAS_MBBL_W.htm\">EIA 원문</a>",
-          "message_sha256": "d9049c00fa5e80a24fdb21e2a09a88111916bcc864e74097b1e9c7d5e3fde28c",
-          "status": "confirmed",
-          "prepared_at": "2026-12-10T08:00:22+09:00",
-          "message_id": 728,
-          "confirmed_at": "2026-12-10T08:00:24+09:00"
-        }
-      ]
-    },
     "spr:data:venezuela_imports:2026-12-04": {
       "topic": "spr",
       "kind": "data",
@@ -235,6 +209,17 @@
         {
           "message_id": 695,
           "message_sha256": "d583cb7175772f7a693f6cf6fae2f8e0386a1a4ece160232b47a24ce63de1f77"
+        }
+      ]
+    },
+    {
+      "key": "spr:data:spr:2026-12-04",
+      "at": "2026-12-10T08:00:27+09:00",
+      "destination_sha256": "728ec791404aeb88f2a5ccd146b28840c29808c1d672417c35a08bbc69fed5bc",
+      "chunks": [
+        {
+          "message_id": 728,
+          "message_sha256": "d9049c00fa5e80a24fdb21e2a09a88111916bcc864e74097b1e9c7d5e3fde28c"
         }
       ]
     }
