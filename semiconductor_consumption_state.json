@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-09T11:06:25+09:00",
-  "last_new_count": 0,
+  "last_run_kst": "2026-12-09T23:52:33+09:00",
+  "last_new_count": 2,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -1425,8 +1425,40 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
-  "pending_items": {},
+  "last_outcome": "in_progress",
+  "pending_items": {
+    "cfa2342469eac9769fc74bb92f34acb1": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "“내년 4%대 성장은 착시 아냐…반도체 온기 점차 내수로 번질 것” - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtLTBuOF9KVFhMSFdvVEhiazZOTHl4OTlpVXg5SVBJODJIaWkxdERoQzlwdmRlTEFoTEh1ajZvTVpJLU1TQkg3b3JNMURtTFdmNm9HMw?oc=5",
+        "source": "매일경제",
+        "pub_kst": "2026-12-09T11:17+09:00",
+        "kind": "news",
+        "key": "cfa2342469eac9769fc74bb92f34acb1"
+      },
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-09T23:52:33+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.mk.co.kr/news/economy/12229745",
+      "message_sha256": "f7e7c5545a80ccb5fa06e43e7fa479c9a3ee38505e8707ed6d3ffd2a1145ed48",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    },
+    "adfe34df307b32c22f15e7ff99330b6c": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "AI가 끌어올린 한국 경제…반도체 호황에도 소비·상권 회복은 더뎌 - https://www.didimkorea.net/",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbWhMQlFLejBUR0JPTldLRFZfY1VzLTNQZzIwMWRJNDloLWlPRUgwLW1INjFEUTBBcjhsTzlfWk15T1NmUndva2RiTmVxY1k?oc=5",
+        "source": "https://www.didimkorea.net/",
+        "pub_kst": "2026-12-09T12:58+09:00",
+        "kind": "news",
+        "key": "adfe34df307b32c22f15e7ff99330b6c"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-09T23:52:30+09:00",
+      "stage": "queued"
+    }
+  },
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1453,11 +1485,23 @@
       "checkpoint_commit": "b7de016b3d76e7c599675ec004ccdb4a802b502b"
     }
   },
-  "last_candidate_count": 0,
+  "last_candidate_count": 2,
   "last_send_attempt_count": 0,
-  "last_pending_count": 0,
+  "last_pending_count": 2,
   "last_error_count": 0,
-  "last_item_outcomes": {},
+  "last_item_outcomes": {
+    "cfa2342469eac9769fc74bb92f34acb1": {
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.mk.co.kr/news/economy/12229745",
+      "message_sha256": "f7e7c5545a80ccb5fa06e43e7fa479c9a3ee38505e8707ed6d3ffd2a1145ed48",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    },
+    "adfe34df307b32c22f15e7ff99330b6c": {
+      "status": "pending_pre_send",
+      "stage": "queued"
+    }
+  },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
   "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
@@ -1794,7 +1838,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-09T11:06:25+09:00",
+  "last_successful_collection_kst": "2026-12-09T23:52:30+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
