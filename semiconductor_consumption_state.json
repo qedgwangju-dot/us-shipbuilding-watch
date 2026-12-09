@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-09T23:52:39+09:00",
+  "last_run_kst": "2026-12-09T23:52:42+09:00",
   "last_new_count": 2,
-  "last_sent_count": 1,
+  "last_sent_count": 2,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -555,7 +555,8 @@
     "29385e0d88247a6a93264ed59a9c466a",
     "b4c6575acdc90acb22469b1a430bd67e",
     "8dc9354f97fb60007dcff6f80bf855ba",
-    "cfa2342469eac9769fc74bb92f34acb1"
+    "cfa2342469eac9769fc74bb92f34acb1",
+    "adfe34df307b32c22f15e7ff99330b6c"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -566,7 +567,8 @@
     "https://www.joongang.co.kr/article/25484853",
     "https://www.newsvalue.kr/news/articleView.html?idxno=25209",
     "https://www.dailyjn.com/news/articleView.html?idxno=105079",
-    "https://www.mk.co.kr/news/economy/12229745"
+    "https://www.mk.co.kr/news/economy/12229745",
+    "https://www.didimkorea.net/news/616184"
   ],
   "recent_titles": [
     {
@@ -1431,29 +1433,16 @@
         "4%"
       ],
       "seen_at": "2026-12-09T23:52:37+09:00"
+    },
+    {
+      "title_norm": "ai가 끌어올린 한국 경제 반도체 호황에도 소비 상권 회복은 더뎌",
+      "numbers": [],
+      "seen_at": "2026-12-09T23:52:42+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
-  "pending_items": {
-    "adfe34df307b32c22f15e7ff99330b6c": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "AI가 끌어올린 한국 경제…반도체 호황에도 소비·상권 회복은 더뎌 - https://www.didimkorea.net/",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NbWhMQlFLejBUR0JPTldLRFZfY1VzLTNQZzIwMWRJNDloLWlPRUgwLW1INjFEUTBBcjhsTzlfWk15T1NmUndva2RiTmVxY1k?oc=5",
-        "source": "https://www.didimkorea.net/",
-        "pub_kst": "2026-12-09T12:58+09:00",
-        "kind": "news",
-        "key": "adfe34df307b32c22f15e7ff99330b6c"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-09T23:52:39+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.didimkorea.net/news/616184",
-      "message_sha256": "2ba48d6a9500da1d3eca6d08a52ba215cc9bdc600ec817540f9060c401aafe1f",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    }
-  },
+  "last_outcome": "complete",
+  "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1484,11 +1473,17 @@
       "bot_username": "khs887900_bot",
       "confirmed_at_kst": "2026-12-09T23:52:37+09:00",
       "checkpoint_commit": "6cd1adf51f04b7b8d02edbeb291624df45201027"
+    },
+    "adfe34df307b32c22f15e7ff99330b6c": {
+      "message_id": 315,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-09T23:52:42+09:00",
+      "checkpoint_commit": "02224f07132e211a2bb46ea358971364ad7543fe"
     }
   },
   "last_candidate_count": 2,
-  "last_send_attempt_count": 1,
-  "last_pending_count": 1,
+  "last_send_attempt_count": 2,
+  "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
     "cfa2342469eac9769fc74bb92f34acb1": {
@@ -1496,11 +1491,8 @@
       "message_id": 314
     },
     "adfe34df307b32c22f15e7ff99330b6c": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.didimkorea.net/news/616184",
-      "message_sha256": "2ba48d6a9500da1d3eca6d08a52ba215cc9bdc600ec817540f9060c401aafe1f",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 315
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
