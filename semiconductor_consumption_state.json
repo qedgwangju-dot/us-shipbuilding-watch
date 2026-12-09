@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-09T23:52:42+09:00",
+  "last_run_kst": "2026-12-10T01:14:16+09:00",
   "last_new_count": 2,
-  "last_sent_count": 2,
+  "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -556,7 +556,9 @@
     "b4c6575acdc90acb22469b1a430bd67e",
     "8dc9354f97fb60007dcff6f80bf855ba",
     "cfa2342469eac9769fc74bb92f34acb1",
-    "adfe34df307b32c22f15e7ff99330b6c"
+    "adfe34df307b32c22f15e7ff99330b6c",
+    "dd8f2bdae2fb7beac27aa79dcaf3f265",
+    "37259df4b002de23e9a477912764030e"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1440,7 +1442,7 @@
       "seen_at": "2026-12-09T23:52:42+09:00"
     }
   ],
-  "last_duplicate_suppressed": 0,
+  "last_duplicate_suppressed": 1,
   "last_outcome": "complete",
   "pending_items": {},
   "delivery_receipts": {
@@ -1482,17 +1484,15 @@
     }
   },
   "last_candidate_count": 2,
-  "last_send_attempt_count": 2,
+  "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "cfa2342469eac9769fc74bb92f34acb1": {
-      "status": "delivery_confirmed",
-      "message_id": 314
+    "dd8f2bdae2fb7beac27aa79dcaf3f265": {
+      "status": "historical_gap_review"
     },
-    "adfe34df307b32c22f15e7ff99330b6c": {
-      "status": "delivery_confirmed",
-      "message_id": 315
+    "37259df4b002de23e9a477912764030e": {
+      "status": "suppressed_fuzzy_duplicate"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -1829,9 +1829,20 @@
         "key": "8dc9354f97fb60007dcff6f80bf855ba"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "dd8f2bdae2fb7beac27aa79dcaf3f265": {
+      "item": {
+        "title": "[김용춘의 Re:Think]반도체 낙수효과 없다고? 막힌 혈맥 뚫어야! - 매일산업뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40am1TTk5SQ0w3U0tmbjFYcy1qLXpJWlBiS3R2bHo3ZVNiNG40anRQN3IydHRGWFI2ZEFBY1VkNDZqV1VWam5KZDVkczk4bnV2VjMzeXRhcE9zcE9kaWZBNmZ1VQ?oc=5",
+        "source": "매일산업뉴스",
+        "pub_kst": "2026-11-25T17:00+09:00",
+        "kind": "news",
+        "key": "dd8f2bdae2fb7beac27aa79dcaf3f265"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-09T23:52:30+09:00",
+  "last_successful_collection_kst": "2026-12-10T01:14:16+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
