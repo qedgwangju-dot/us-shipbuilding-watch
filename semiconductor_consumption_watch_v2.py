@@ -17,6 +17,7 @@ from bs4 import BeautifulSoup
 from deep_translator import GoogleTranslator
 from googlenewsdecoder import gnewsdecoder
 from tesla_state_checkpoint import persist_intent as durable_checkpoint
+from semiconductor_consumption_image import PhotoReport, send_photo, meaningful_blocks, METRIC, METRIC_TOPIC
 
 KST = ZoneInfo("Asia/Seoul")
 STATE_PATH = pathlib.Path("semiconductor_consumption_state.json")
@@ -205,9 +206,12 @@ class TelegramDeliveryUnknown(RuntimeError):
     pass
 
 
-def tg_api(token, method, payload=None):
+def tg_api(token, method, payload=None, files=None):
     url = f"https://api.telegram.org/bot{token}/{method}"
-    r = requests.post(url, data=payload or {}, timeout=25) if payload is not None else requests.get(url, timeout=25)
+    if files is not None:
+        r = requests.post(url, data=payload or {}, files=files, timeout=45)
+    else:
+        r = requests.post(url, data=payload or {}, timeout=25) if payload is not None else requests.get(url, timeout=25)
     data = r.json()
     if isinstance(data, dict) and data.get("ok") is False:
         code = data.get("error_code")
@@ -242,6 +246,8 @@ def resolve_chat_id(token, configured=""):
 
 
 def send_telegram(token, chat_id, text):
+    if isinstance(text, PhotoReport):
+        return send_photo(token, chat_id, text)
     try:
         data = tg_api(token, "sendMessage", {
             "chat_id": chat_id,
@@ -474,12 +480,14 @@ def article_sentences(url):
         tag.decompose()
     paras = []
     for selector in ("article p", "[class*='article'] p", "[class*='content'] p", "main p", "p"):
+        raw = []
         for p in soup.select(selector):
-            text = clean(p.get_text(" ", strip=True))
-            if len(text) >= 45 and not is_error_text(text) and text not in paras:
-                paras.append(text)
+            value = clean(p.get_text(" ", strip=True))
+            if value and not is_error_text(value) and value not in raw:
+                raw.append(value)
+        paras = meaningful_blocks(raw)
         if paras:
-            # Prefer the article-specific selector; collect its entire body.
+            # Prefer the article-specific selector, joining split sentences first.
             break
     if not paras:
         raise RuntimeError("본문 추출 실패")
@@ -489,17 +497,13 @@ def article_sentences(url):
     if expanded_scope(full) and has_semiconductor_context(full):
         selected = []
         for p in paras:
-            if expanded_scope(p) or relevant_text(p):
+            if expanded_scope(p) or relevant_text(p) or (METRIC.search(p) and METRIC_TOPIC.search(p)):
                 selected.append(p)
-        # Retain a semiconductor-context paragraph even if the first twelve
-        # matching paragraphs contain only local figures.
-        first = next((p for p in selected if has_semiconductor_context(p)), None)
-        result = selected[:12]
-        if first and first not in result:
-            result = [first] + result[:11]
-        return result or paras[:3]
-    selected = [p for p in paras[:12] if relevant_text(p)]
-    return selected[:3] or paras[:3]
+        # Keep the semiconductor-context sentence and contextual numerical facts.
+        # The renderer lays out all selected claims; no raw 2,750-character crop.
+        return selected or paras[:3]
+    selected = [p for p in paras if relevant_text(p) or (METRIC.search(p) and METRIC_TOPIC.search(p))]
+    return selected or paras[:3]
 
 
 def recovery_items(state):
@@ -887,10 +891,16 @@ def main():
                     continue
             stage = "alert_formatting"
             message = build_alert(item, url, sentences)
-            if not clean(message):
-                raise RuntimeError("Empty alert")
-            if len(message) > 3900:
-                raise RuntimeError("Alert too long; refusing partial HTML transmission")
+            if isinstance(message, PhotoReport):
+                if not message.image or not message.caption:
+                    raise RuntimeError("Empty image alert")
+            elif isinstance(message, str):
+                if not clean(message):
+                    raise RuntimeError("Empty alert")
+                if len(message) > 3900:
+                    raise RuntimeError("Alert too long; refusing partial HTML transmission")
+            else:
+                raise RuntimeError("Invalid delivery payload")
         except Exception as exc:
             detail = safe_item_error(stage, exc)
             queue(item, "pending_pre_send", **detail)
@@ -900,7 +910,7 @@ def main():
         # The exact payload and destination intent must be remotely durable
         # BEFORE Telegram is called. A restart sees the hold even if this runner
         # disappears between transmission and receipt persistence.
-        message_digest = hashlib.sha256(message[:3900].encode("utf-8")).hexdigest()
+        message_digest = message.digest() if isinstance(message, PhotoReport) else hashlib.sha256(message[:3900].encode("utf-8")).hexdigest()
         destination_digest = hashlib.sha256((EXPECTED_BOT + "\0" + str(chat_id)).encode("utf-8")).hexdigest()
         queue(item, "delivery_unknown", stage="send_prepared", canonical_url=c_url,
               message_sha256=message_digest, destination_sha256=destination_digest)

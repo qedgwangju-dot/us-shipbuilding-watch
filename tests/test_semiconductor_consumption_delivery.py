@@ -502,6 +502,103 @@ class DeliveryStateTests(unittest.TestCase):
         self.send.assert_not_called()
 
 
+
+    def test_image_bytes_are_bound_before_transport_and_committed_only_on_receipt(self):
+        import semiconductor_consumption_image as im
+        report=im.PhotoReport(b"fixture-png","원문: https://example.com")
+        self.items=[self.item()]
+        self.format.side_effect=None
+        self.format.return_value=report
+        def inspect(*args):
+            state=json.loads(w.STATE_PATH.read_text())
+            self.assertEqual(state["pending_items"]["key-1"]["message_sha256"],report.digest())
+            self.assertEqual(args[3],report.digest())
+            self.send.assert_not_called()
+            return "a"*40
+        self.durable.side_effect=inspect
+        self.send.return_value={"message_id":9,"delivery_format":"image"}
+        state=self.run_main()
+        self.assertEqual(state["delivery_receipts"]["key-1"]["delivery_format"],"image")
+        self.assertIs(self.send.call_args.args[2],report)
+
+
+
+class ImageReportTests(unittest.TestCase):
+    def test_split_paragraphs_join_and_pseudotables_are_not_reported(self):
+        import semiconductor_consumption_image as im
+        blocks = ["AI 산업의 성과가 가계소득과 지역경제, 일반 상권으로 얼마나 확산될지가 향후 경제 회복의",
+                  "주요 변수로 떠오르고 있다.",
+                  "================ 산업별 지표 ===================",
+                  "2026년 1~9월 실질임금 상승률은 0.6%에 그쳤다.",
+                  "종합기사 출처·근거 기관·언론 발표·보도일 원문 자료",
+                  "소상공인의 경영 판단에는 해당 상권의"]
+        facts = im.meaningful_blocks(blocks)
+        self.assertEqual(len(facts), 2)
+        self.assertTrue(facts[0].endswith("주요 변수로 떠오르고 있다."))
+        self.assertIn("0.6%", facts[1])
+        self.assertNotIn("===", " ".join(facts))
+        self.assertNotIn("종합기사", " ".join(facts))
+
+    def test_metric_context_and_actual_korean_png(self):
+        import semiconductor_consumption_image as im
+        from PIL import Image
+        item = {"title":"AI가 이끄는 수출 호조와 소비 부진","source":"검증용 자료",
+                "pub_kst":"2026-12-09T12:58:00+09:00"}
+        facts = ["2026년 1~9월 실질임금은 전년 동기 대비 0.6% 상승하는 데 그쳤다.",
+                 "10월 소매판매는 전년 동월 대비 2.7% 감소했다.",
+                 "반도체 생산은 9~10월 평균 전년 동기 대비 18.8% 증가했다.",
+                 "가계 구매력 개선이 더뎌 일반 상권 회복이 지연되고 있다."]
+        groups = dict(im.report_sections(item,facts))
+        self.assertEqual(groups["핵심 수치 · 변화"],facts[:3])
+        self.assertEqual(groups["핵심 내용"],facts[3:])
+        report=im.build_photo_report(item,"https://example.com/article",facts)
+        self.assertEqual(report.caption,"원문: https://example.com/article")
+        with Image.open(io.BytesIO(report.image)) as image:
+            self.assertEqual(image.format,"PNG")
+            self.assertEqual(image.width,1080)
+            self.assertLess(image.width+image.height,10000)
+            self.assertGreater(image.height,900)
+            self.assertGreater(len(image.getcolors(100000) or []),5)
+        self.assertNotEqual(report.digest(),im.PhotoReport(report.image,report.caption+" changed").digest())
+        self.assertNotEqual(report.digest(),im.PhotoReport(report.image+b"x",report.caption).digest())
+
+    def test_photo_multipart_requires_photo_and_matching_chat_receipt(self):
+        import semiconductor_consumption_image as im
+        report=im.PhotoReport(b"fixture-png","원문: https://example.com/article")
+        for result,valid in [
+            ({"message_id":8,"chat":{"id":123},"photo":[{"file_id":"photo"}]},True),
+            ({"message_id":8,"chat":{"id":123}},False),
+            ({"message_id":8,"chat":{"id":456},"photo":[{"file_id":"photo"}]},False),
+        ]:
+            response=mock.Mock(status_code=200)
+            response.json.return_value={"ok":True,"result":result}
+            with mock.patch.object(requests,"post",return_value=response) as post:
+                if valid:
+                    receipt=w.send_telegram("fixture-token","123",report)
+                    self.assertEqual(receipt["delivery_format"],"image")
+                    self.assertEqual(receipt["payload_sha256"],report.digest())
+                else:
+                    with self.assertRaises(w.TelegramDeliveryUnknown):
+                        w.send_telegram("fixture-token","123",report)
+                post.assert_called_once()
+                self.assertTrue(post.call_args.args[0].endswith("/sendPhoto"))
+                self.assertEqual(post.call_args.kwargs["files"]["photo"][1],report.image)
+                self.assertEqual(post.call_args.kwargs["data"]["caption"],report.caption)
+
+    def test_photo_timeout_never_falls_back_to_text(self):
+        import semiconductor_consumption_image as im
+        with mock.patch.object(requests,"post",side_effect=requests.ReadTimeout("secret")) as post:
+            with self.assertRaises(w.TelegramDeliveryUnknown):
+                w.send_telegram("fixture-token","123",im.PhotoReport(b"png","원문: https://example.com"))
+            post.assert_called_once()
+            self.assertTrue(post.call_args.args[0].endswith("/sendPhoto"))
+
+    def test_production_entrypoint_uses_image_builder(self):
+        entry=(ROOT/"semiconductor_consumption_watch_v6.py").read_text()
+        self.assertIn("base.build_alert = build_photo_report",entry)
+        self.assertNotIn("base.build_alert = build_alert",entry)
+
+
 class TelegramAcknowledgementTests(unittest.TestCase):
     def test_recipient_is_never_discovered_from_untrusted_recent_updates(self):
         with mock.patch.object(w, "tg_api") as api:
