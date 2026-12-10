@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-10T14:40:45+09:00",
-  "last_new_count": 0,
+  "last_run_kst": "2026-12-11T06:15:43+09:00",
+  "last_new_count": 1,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -561,7 +561,8 @@
     "37259df4b002de23e9a477912764030e",
     "86b819b9a8c56e7b0c9afff7f29d21bb",
     "2c9d743fe3b611d5ace5c036ded6bf89",
-    "c3d20db15409757d5578cd8b7d78c317"
+    "c3d20db15409757d5578cd8b7d78c317",
+    "758f00e41ce043c699c95e1596bc1c91"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1500,11 +1501,15 @@
       "checkpoint_commit": "8a5f337a09b2ef9a7b136632018ebd65ebb1746a"
     }
   },
-  "last_candidate_count": 0,
+  "last_candidate_count": 1,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
-  "last_item_outcomes": {},
+  "last_item_outcomes": {
+    "758f00e41ce043c699c95e1596bc1c91": {
+      "status": "historical_gap_review"
+    }
+  },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
   "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
@@ -1861,9 +1866,20 @@
         "key": "2c9d743fe3b611d5ace5c036ded6bf89"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "758f00e41ce043c699c95e1596bc1c91": {
+      "item": {
+        "title": "반도체 호황 ‘초과 부가가치’ 576조원…가계 몫은 7% - 기호일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PaWFXaExjSm16SmdaY1FDZUlSNnROLWxjUUZpbEVMbERjWnRVYTVsaEhURjJpTVI5aWFQRE5iTGV3X1p0SDVwSEhBZERyT0hUZ1daT2VRSkljR2JMelBGemFRWGRfYkRaMHJaSUhudw?oc=5",
+        "source": "기호일보",
+        "pub_kst": "2026-11-29T13:08+09:00",
+        "kind": "news",
+        "key": "758f00e41ce043c699c95e1596bc1c91"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-10T14:40:45+09:00",
+  "last_successful_collection_kst": "2026-12-11T06:15:43+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
