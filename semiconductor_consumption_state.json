@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-10T14:29:07+09:00",
-  "last_new_count": 3,
-  "last_sent_count": 1,
+  "last_run_kst": "2026-12-10T14:40:45+09:00",
+  "last_new_count": 0,
+  "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -1500,22 +1500,11 @@
       "checkpoint_commit": "8a5f337a09b2ef9a7b136632018ebd65ebb1746a"
     }
   },
-  "last_candidate_count": 3,
-  "last_send_attempt_count": 1,
+  "last_candidate_count": 0,
+  "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
-  "last_item_outcomes": {
-    "86b819b9a8c56e7b0c9afff7f29d21bb": {
-      "status": "suppressed_stale"
-    },
-    "2c9d743fe3b611d5ace5c036ded6bf89": {
-      "status": "historical_gap_review"
-    },
-    "c3d20db15409757d5578cd8b7d78c317": {
-      "status": "delivery_confirmed",
-      "message_id": 316
-    }
-  },
+  "last_item_outcomes": {},
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
   "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
@@ -1874,7 +1863,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-10T14:28:59+09:00",
+  "last_successful_collection_kst": "2026-12-10T14:40:45+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
