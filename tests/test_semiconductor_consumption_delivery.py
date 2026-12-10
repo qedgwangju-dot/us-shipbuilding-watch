@@ -562,6 +562,55 @@ class ImageReportTests(unittest.TestCase):
         self.assertNotEqual(report.digest(),im.PhotoReport(report.image,report.caption+" changed").digest())
         self.assertNotEqual(report.digest(),im.PhotoReport(report.image+b"x",report.caption).digest())
 
+
+    def test_dashboard_current_account_comparisons_and_periods(self):
+        import semiconductor_consumption_image as im
+        facts=[
+            "한은은 올해 삼성전자와 SK하이닉스의 저축·투자 차액이 약 360조원에 달할 것으로 추정했다.",
+            "주요 전망기관들은 올해 두 기업의 영업이익 합계가 700조원에 가까울 것으로 예상하고 있다.",
+            "기존 반도체 공장에 장비를 추가하는 데는 수개월에서 1년6개월, 새로운 부지에 생산시설을 건설하는 데는 약 3~5년이 소요된다.",
+            "경제협력개발기구(OECD) 28개국의 국내총생산(GDP) 대비 기업 순대출 비율은 1995~2008년 연평균 -0.1%에서 2009~2019년 2.5%로 높아졌다.",
+            "2020~2025년에도 1.8%를 기록했다.",
+            "한은이 31개국의 1995~2023년 자료를 분석한 결과 GDP 대비 기업 총저축과 순대출 비율이 각각 1%포인트(p) 높아질 경우 GDP 대비 경상수지 비율은 각각 약 0.3%p, 0.4%p 상승하는 것으로 추정됐다.",
+            "한국은행이 발표한 자료에 따르면 올해 1~10월 누적 경상수지 흑자는 약 3900억달러로 지난해 연간 흑자 규모(1231억달러)의 세 배를 넘어섰다.",
+            "기업이익이 투자와 배당으로 이어지기까지 시차가 존재한다."
+        ]
+        model=im.dashboard_model(im.report_sections({},facts),2026)
+        cards=model["cards"];charts={c["label"]:c for c in model["charts"]}
+        self.assertEqual(cards[0]["value"],"약 360조원")
+        self.assertEqual(cards[1]["value"],"약 700조원")
+        self.assertEqual([x["value"] for x in charts["기업 순대출 비율"]["rows"]],[-0.1,2.5,1.8])
+        self.assertEqual([x["value"] for x in charts["경상수지 흑자 규모"]["rows"]],[1231,3900])
+        self.assertIn("2025년 연간",charts["경상수지 흑자 규모"]["rows"][0]["label"])
+        self.assertIn("2026년 1~10월 누적",charts["경상수지 흑자 규모"]["rows"][1]["label"])
+        self.assertIn("동일 기간 성장률 아님",charts["경상수지 흑자 규모"]["note"])
+        self.assertTrue(any(x["value"]=="→ +0.4%p" for x in cards))
+        self.assertTrue(any("투자와 배당" in x for x in model["details"]))
+        # Two monetary levels are separate KPIs, not a fabricated chart.
+        self.assertFalse(any([x["value"] for x in c["rows"]]==[360,700] for c in model["charts"]))
+        report=im.build_photo_report({"title":"반도체 경상흑자와 기업저축","source":"검증용 자료","pub_kst":"2026-12-10T12:00:00+09:00"},"https://example.com/article",facts)
+        from PIL import Image
+        with Image.open(io.BytesIO(report.image)) as img:
+            self.assertEqual(img.width,1080)
+            self.assertLess(img.width+img.height,9900)
+            self.assertGreater(img.height,1200)
+
+    def test_dashboard_no_comparison_for_unrelated_units_or_ranges(self):
+        import semiconductor_consumption_image as im
+        facts=["반도체 기업의 주택 매입은 12건에서 45건으로 증가했다.",
+               "반도체 수출은 20% 증가했고 설비투자는 30조원이었다.",
+               "반도체 수혜지역의 공실률은 28.5%로 집계됐다.",
+               "소비자물가 상승률 전망은 2~3%이다."]
+        model=im.dashboard_model(im.report_sections({},facts),2026)
+        self.assertEqual(len(model["charts"]),1)
+        self.assertEqual([x["value"] for x in model["charts"][0]["rows"]],[12,45])
+        self.assertTrue(any("20%" in x and "30조원" in x for x in model["details"]))
+        self.assertTrue(any(x["value"]=="28.5%" for x in model["cards"]))
+        self.assertFalse(any(c["label"]=="공실률" and c["trend"] for c in model["cards"]))
+        self.assertTrue(any(c["value"]=="2~3%" for c in model["cards"]))
+        self.assertFalse(any(c["value"]=="3%" for c in model["cards"]))
+
+
     def test_photo_multipart_requires_photo_and_matching_chat_receipt(self):
         import semiconductor_consumption_image as im
         report=im.PhotoReport(b"fixture-png","원문: https://example.com/article")

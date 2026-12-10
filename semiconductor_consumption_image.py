@@ -102,6 +102,8 @@ def report_sections(item, sentences):
     if re.search(r"설비투자|데이터센터|공장|수출|제조업", joined):
         checks.append("수출·설비투자 호조가 가계 구매력과 지역경제로 파급되는지")
     sections.append(("다음 확인", checks or ["지역별 생활소비와 고가 소비의 차이가 달라지는지"]))
+    # Retain source sequence for an adjacent sentence that continues a metric.
+    sections.append(("_source_order", facts))
     return sections
 
 @dataclass(frozen=True)
@@ -146,70 +148,280 @@ def wrap(draw, text, f, width):
         lines.append(line)
     return lines
 
+# Dashboard data is derived only from contextual statements. Do not infer
+# trend, units, periods, or percentages from unrelated figures.
+VALUE = re.compile(r"(?<![\d.])([+-]?\d[\d,]*(?:\.\d+)?)\s*(%p|%\s*포인트(?:\(p\))?|퍼센트포인트|%|조\s*원|억\s*달러|만\s*달러|억\s*원|만\s*원|만\s*대|만\s*명|만\s*건|천\s*명|천\s*대|천\s*건|건|명|대|배|곳|개사|개월|원)(?![\d])")
+TOPIC = re.compile(r"저축[·ㆍ\s]*투자\s*차액|경상수지\s*흑자|기업\s*순대출\s*비율|실질임금|소매판매|소비파급률|인도량|신규등록|등록대수|설비투자|주택\s*매입|상가\s*공실률|공실률|영업이익|초과\s*부가가치|금융자산|기업저축|수출|수입|생산|소비|매출|고용률|고용|임금|소득|폐업|주택|아파트|저축|성과급|등록|가격|배당|법인세|투자|거래량|미분양|성장률|금리|도소매|음식점|숙박|서비스")
+PERIOD = re.compile(r"(?:20\d{2}년\s*)?(?:\d{1,2}\s*[~∼～–-]\s*\d{1,2}월|\d{1,2}월|\d분기)|20\d{2}년|전년\s*동[월기]\s*대비|전월\s*대비|전분기\s*대비|전년\s*대비|올해|지난해")
+ARROW_WORDS = re.compile(r"증가|감소|상승|하락|확대|축소|개선|둔화|증가세|감소세|높아|낮아|늘어|줄어|늘었|줄었")
+N = r"([+-]?\d[\d,]*(?:\.\d+)?)"
+ 
+def num(raw):
+    return float(raw.replace(",", ""))
+ 
+def formatted(raw, unit):
+    # Preserve source precision, explicit sign and unit; no float rounding.
+    from decimal import Decimal
+    value=Decimal(raw.replace(",", ""))
+    return ("+" if raw.startswith("+") else "")+format(value,",f")+unit
+ 
+def compact(value):
+    value = clean(value)
+    value = re.sub(r"^[◆◇■▶●]\s*", "", value)
+    return value
+ 
+def direction(fact):
+    # Direction is not a positive/negative investment judgement.
+    terms = set(ARROW_WORDS.findall(fact))
+    up = terms & {"증가","상승","확대","높아","늘어","늘었","증가세"}
+    down = terms & {"감소","하락","축소","낮아","줄어","줄었","감소세"}
+    if up and not down:
+        return "↑ 증가·상승"
+    if down and not up:
+        return "↓ 감소·하락"
+    if "둔화" in terms:
+        return "↘ 둔화"
+    return ""
+ 
+def status_note(fact):
+    if re.search(r"전망|예상|추정|가능성", fact):
+        return "전망·추정"
+    if re.search(r"계획|예정|목표", fact):
+        return "계획·목표"
+    if re.search(r"집계|기록|확인|공식", fact):
+        return "발표·집계"
+    return "기사·자료 기준"
+ 
+def dashboard_model(sections, year=None):
+    groups = dict(sections)
+    original = groups.get("_source_order") or [s for name in ("핵심 수치 · 변화","핵심 내용") for s in groups.get(name,[])]
+    facts = list(dict.fromkeys(compact(s) for s in original if compact(s)))
+    used, cards, charts, details = set(), [], [], []
+    def card(label, value, note="", trend="", context="", index=None):
+        cards.append({"label":label,"value":value,"note":note,"trend":trend,"context":context})
+        if index is not None: used.add(index)
+    def chart(label, rows, note="", index=None):
+        # All rows must use the same unit and measure, explicitly sourced.
+        charts.append({"label":label,"rows":rows,"note":note})
+        if index is not None:
+            used.update(index if isinstance(index,(list,tuple,set)) else [index])
+    def row(label,raw,unit,display=None):
+        return {"label":label,"value":num(raw),"display":display or formatted(raw,unit)}
+    prev_year = str(year-1)+"년" if year else "지난해"
+    this_year = str(year)+"년" if year else "올해"
+    for i,fact in enumerate(facts):
+        if i in used: continue
+        if re.search(r"저축\s*[·ㆍ\-–]\s*투자\s*차액",fact) and "삼성전자" in fact and "하이닉스" in fact:
+            m=re.search(r"차액(?:이|은|는)?\s*(?:약\s*)?"+N+r"\s*조\s*원",fact)
+            if m:
+                card("삼성전자·SK하이닉스 저축−투자 차액",("약 " if "약" in m[0] else "")+formatted(m[1],"조원"),
+                     this_year+" · 한국은행 추정" if "한은" in fact or "한국은행" in fact else status_note(fact),index=i)
+                continue
+        m=re.search(r"영업이익\s*합계(?:가|는)?\s*(?:약\s*)?"+N+r"\s*조\s*원",fact)
+        if m and re.search(r"두\s*기업|양사|두\s*회사|삼성전자.*하이닉스",fact):
+            approximate=bool(re.search(r"가까|약\s*\d",fact))
+            card("두 기업 합산 영업이익",("약 " if approximate else "")+formatted(m[1],"조원"),
+                 this_year+" · 전망기관 예상" if "전망기관" in fact and ("예상" in fact or "전망" in fact) else status_note(fact),index=i)
+            continue
+        m=re.search(r"올해\s*(\d{1,2}\s*[~∼～–-]\s*\d{1,2}월)\s*누적\s*경상수지\s*흑자(?:액)?(?:는|가|은)?\s*(?:약\s*)?"+N+r"\s*억\s*달러",fact)
+        old=re.search(r"지난해\s*연간\s*흑자\s*규모\s*\(\s*"+N+r"\s*억\s*달러\s*\)",fact)
+        if m and old:
+            chart("경상수지 흑자 규모",[
+                row(prev_year+" 연간",old[1],"억달러"),
+                row(this_year+" "+m[1]+" 누적",m[2],"억달러","약 "+formatted(m[2],"억달러"))],
+                ("세 배 초과 · " if "세 배" in fact or "3배" in fact else "")+"누적 기간이 다름 · 동일 기간 성장률 아님",index=i)
+            continue
+        if "기업 순대출 비율" in fact and ("OECD" in fact or "경제협력개발기구" in fact):
+            # A continuation may omit the subject; only the next explicit
+            # period sentence is joined, never an unrelated later paragraph.
+            series=fact
+            indices=[i]
+            if i+1<len(facts) and re.match(r"^20\d{2}\s*[~∼～–-]\s*20\d{2}년에도",facts[i+1]):
+                series += " "+facts[i+1];indices.append(i+1)
+            pairs=re.findall(r"((?:19|20)\d{2}\s*[~∼～–-]\s*(?:19|20)\d{2})년(?:\s*연평균|에도|에|은|는)?\s*"+N+r"\s*%(?!p|포인트)",series)
+            if len(pairs)>=2:
+                denom="GDP 대비" if "GDP" in fact or "국내총생산" in fact else "자료 기준"
+                population=re.search(r"(\d+)개국",fact)
+                note=(population[1]+"개국 · " if population else "")+denom+" · 기간 평균/기사 표기"
+                chart("기업 순대출 비율", [row(p+"년",v,"%") for p,v in pairs],note,index=indices)
+                continue
+        if "공장" in fact and "장비" in fact and re.search(r"새로운\s*부지|신규\s*부지|신규\s*공장",fact):
+            a=re.search(r"(수개월\s*에서\s*\d+년\s*\d+개월|수개월\s*에서\s*\d+년)",fact)
+            b=re.search(r"(?:약\s*)?(\d+\s*[~∼～–-]\s*\d+년)",fact)
+            if a and b:
+                card("기존 공장 장비 추가",re.sub(r"\s*에서\s*","~",a[1]),"설비투자 소요기간")
+                card("신규 부지 생산시설 건설","약 "+b[1],"설비투자 소요기간",index=i)
+                continue
+        if "기업 총저축" in fact and "순대출" in fact and "경상수지" in fact and "각각" in fact and "상승" in fact:
+            inp=re.search(r"각각\s*"+N+r"\s*(?:%p|%포인트(?:\(p\))?|퍼센트포인트)",fact)
+            out=re.search(r"경상수지\s*비율(?:은|이)?\s*각각\s*(?:약\s*)?"+N+r"\s*%p\s*[,·]\s*"+N+r"\s*%p",fact)
+            if inp and out:
+                pop=re.search(r"(\d+)개국",fact)
+                period=re.search(r"((?:19|20)\d{2}\s*[~∼～–-]\s*(?:19|20)\d{2})년",fact)
+                note="경상수지/GDP 추정 상승폭"
+                if pop and period: note+=" · "+pop[1]+"개국 "+period[1]+"년"
+                card("총저축/GDP +"+formatted(inp[1],"%p"),"→ +"+formatted(out[1],"%p"),note)
+                card("순대출/GDP +"+formatted(inp[1],"%p"),"→ +"+formatted(out[2],"%p"),note,index=i)
+                continue
+    # Generic comparisons only for explicit before→after, same units and
+    # a single named metric. Never put unrelated amounts on the same axis.
+    for i,fact in enumerate(facts):
+        if i in used: continue
+        matches=list(VALUE.finditer(fact))
+        topic=list(TOPIC.finditer(fact))
+        if len(matches)==2 and topic:
+            a,b=matches
+            between=fact[a.end():b.start()]
+            after=fact[b.end():]
+            same_unit=re.sub(r"\s","",a[2])==re.sub(r"\s","",b[2])
+            explicit=bool(re.fullmatch(r"\s*(?:→|에서)\s*(?:(?:20\d{2}년|\d{1,2}월|올해|현재|이번\s*달|전년\s*동기)\s*)?",between))
+            if same_unit and explicit and ("→" in between or re.match(r"\s*(?:으?로|까지)",after)):
+                metric=topic[0][0]
+                chart(metric+" 변화",[row("기존",a[1],a[2]),row("변경",b[1],b[2])],
+                      fact,index=i)
+                continue
+        if len(matches)==1 and topic:
+            m=matches[0]
+            relevant=[t for t in topic if t.start()<m.start()]
+            label=(relevant[-1] if relevant else topic[0])[0]
+            period=" · ".join(dict.fromkeys(p[0] for p in PERIOD.finditer(fact)))
+            note=" · ".join(x for x in (period,status_note(fact)) if x)
+            # The source statement remains visible to prevent a misleading
+            # standalone figure (level vs change, estimate vs actual).
+            unit=re.sub(r"\s+","",m[2])
+            # A range or compound amount must never become its last component.
+            prefix=re.search(r"([+-]?\d[\d,]*(?:\.\d+)?)\s*[~∼～–-]\s*$",fact[:m.start()])
+            if re.search(r"\d+\s*조\s*\d",fact) and unit in {"억원","원"}:
+                continue
+            value=formatted(m[1],unit)
+            if prefix:
+                value=formatted(prefix[1],"")+"~"+value
+            card(label,value,note,direction(fact),fact,index=i)
+    for i,fact in enumerate(facts):
+        if i not in used:
+            details.append(fact)
+    checks=groups.get("다음 확인",[])
+    charts.sort(key=lambda c: 0 if c["label"]=="경상수지 흑자 규모" else 1)
+    return {"cards":cards,"charts":charts,"details":details,"checks":checks}
+
 def render(title, source, date, sections, recovery=False):
     from PIL import Image, ImageDraw
-    W, margin = 1080, 48
-    body_f, title_f, header_f, small_f = font(35), font(48, True), font(39, True), font(30)
-    # Layout is measured before drawing. Dynamic height: never silently cut
-    # a fact or shrink Korean text to unreadable sizes.
-    probe = ImageDraw.Draw(Image.new("RGB", (W, 8)))
-    title_lines = wrap(probe, title, title_f, W - 2*margin - 48)
-    meta = clean(date + "  |  " + source)
-    meta_lines = wrap(probe, meta, small_f, W - 2*margin - 48)
-    header_h = 98 + len(title_lines)*68 + len(meta_lines)*44 + (60 if recovery else 0) + 34
-    prepared = []
-    total = header_h + 34
-    for name, facts in sections:
-        lines = [wrap(probe, s, body_f, W-2*margin-100) for s in facts]
-        h = 84 + sum(50*len(ll)+26 for ll in lines) + 14
-        prepared.append((name, lines, h))
-        total += h + 25
-    total += 80
-    if total + W > 9900 or total > W*19:
-        raise ValueError("Image report exceeds safe Telegram dimensions; retain for review")
-    img = Image.new("RGB", (W, total), "#F1F5F9")
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((margin, 24, W-margin, header_h), radius=28, fill="#142B43")
-    d.text((margin+25, 48), "반도체 수혜지역 소비 웹감시", font=header_f, fill="#D5E8F6")
-    y = 110
-    for line in title_lines:
-        d.text((margin+25,y), line, font=title_f, fill="#FFFFFF")
-        y += 68
-    for line in meta_lines:
-        d.text((margin+25,y+6), line, font=small_f, fill="#D5E8F6")
-        y += 44
-    if recovery:
-        d.text((margin+25,y+9), "누락 복구 · 과거 발표 (신규 발표 아님)", font=small_f, fill="#F9D58B")
-    y = header_h + 34
-    for name, lines, h in prepared:
-        d.rounded_rectangle((margin,y,W-margin,y+h), radius=24, fill="#FFFFFF", outline="#DCE4EC", width=2)
-        d.rounded_rectangle((margin+22,y+20,margin+32,y+65),radius=5,fill="#287A78" if name.startswith("핵심 수치") else "#42658A")
-        d.text((margin+47,y+17),name,font=header_f,fill="#17334C")
-        row_y=y+88
-        for ll in lines:
-            d.ellipse((margin+28,row_y+17,margin+40,row_y+29),fill="#527389")
-            for line in ll:
-                # Emphasize values inline with their subject and period.
-                xpos = margin+55
-                end = 0
-                for match in METRIC.finditer(line):
-                    before = line[end:match.start()]
-                    d.text((xpos,row_y),before,font=body_f,fill="#24364A")
-                    xpos += d.textlength(before,font=body_f)
-                    val=match.group()
-                    d.text((xpos,row_y),val,font=body_f,fill="#126963")
-                    xpos += d.textlength(val,font=body_f)
-                    end=match.end()
-                d.text((xpos,row_y),line[end:],font=body_f,fill="#24364A")
-                row_y+=50
-            row_y+=26
-        y+=h+25
-    d.text((margin,y+4),"기사·자료의 핵심 문장 | 상세 출처는 하단 원문 링크",font=small_f,fill="#50677B")
-    out=io.BytesIO()
-    img.save(out, format="PNG", optimize=True)
+    W, M, GAP = 1080, 40, 20
+    inner=W-2*M
+    bg, ink, muted, navy, teal, blue, orange="#EDF2F6","#142D45","#53677B","#142B43","#087B76","#2F6697","#B05B36"
+    body_f, small_f, label_f, number_f, title_f, head_f=font(32),font(27),font(31,True),font(62,True),font(45,True),font(38,True)
+    probe=ImageDraw.Draw(Image.new("RGB",(W,8)))
+    year_match=re.match(r"^(20\d{2})-",date)
+    model=dashboard_model(sections,int(year_match[1]) if year_match else None)
+    def lines(text,f,width): return wrap(probe,text,f,width)
+    blocks=[]
+    tl=lines(title,title_f,inner-56); ml=lines(clean(date+"  |  "+source),small_f,inner-56)
+    header_h=108+len(tl)*61+len(ml)*39+(52 if recovery else 0)+24
+    # Cards are visually distinct from charts: no comparison implied by
+    # sharing a row. Large figures and periods are always on the first screen.
+    cw=(inner-GAP)//2
+    card_layout=[]
+    for c in model["cards"]:
+        ll=lines(c["label"],label_f,cw-44)
+        vf=number_f
+        while probe.textlength(c["value"],font=vf)>cw-44 and vf.size>33:
+            vf=font(vf.size-3,True)
+        vl=lines(c["value"],vf,cw-44)
+        nl=lines(c["note"],small_f,cw-44)
+        cl=lines(c["context"],body_f,cw-44) if c["context"] else []
+        h=35+len(ll)*42+len(vl)*(vf.size+20)+len(nl)*39+(40 if c["trend"] else 0)+(16+len(cl)*44 if cl else 0)+22
+        card_layout.append((c,ll,vf,vl,nl,cl,h))
+    # Put at most two leading KPI cards above comparison charts, then remaining
+    # cards. This prioritises data visualisation over long source excerpts.
+    first=card_layout[:2]; rest=card_layout[2:]
+    def add_cards(items):
+        for j in range(0,len(items),2):
+            rr=items[j:j+2];blocks.append(("cards",rr,max(x[-1] for x in rr)))
+    add_cards(first)
+    for c in model["charts"]:
+        nl=lines(c["note"],small_f,inner-54)
+        title_lines=lines(c["label"],head_f,inner-54)
+        row_data=[]
+        for rr in c["rows"]:
+            rl=lines(rr["label"],label_f,inner-54)
+            row_data.append((rr,rl))
+        h=36+len(title_lines)*53+sum(len(rl)*41+55 for _,rl in row_data)+len(nl)*39+25
+        blocks.append(("chart",(c,title_lines,row_data,nl),h))
+    add_cards(rest)
+    if model["details"]:
+        # Keep source facts, but move explanatory prose below all visual data.
+        dl=[lines(s,body_f,inner-86) for s in model["details"]]
+        blocks.append(("details",dl,88+sum(len(ll)*44+16 for ll in dl)+15))
+    if model["checks"]:
+        checks=[lines(s,small_f,inner-86) for s in model["checks"]]
+        blocks.append(("checks",checks,78+sum(len(ll)*39+12 for ll in checks)+14))
+    total=header_h+30+sum(h+GAP for _,_,h in blocks)+66
+    if total+W>9900 or total>W*19:
+        raise ValueError("Dashboard exceeds safe Telegram dimensions; retain for review")
+    im=Image.new("RGB",(W,total),bg); d=ImageDraw.Draw(im)
+    def box(x,y,w,h,fill="#FFFFFF",outline="#D6E1EB"):
+        d.rounded_rectangle((x,y,x+w,y+h),radius=24,fill=fill,outline=outline,width=2)
+    def text_lines(x,y,ll,f,color,step):
+        for l in ll:
+            d.text((x,y),l,font=f,fill=color);y+=step
+        return y
+    box(M,18,inner,header_h-18,navy,navy)
+    d.text((M+28,40),"반도체 수혜지역 소비 웹감시",font=label_f,fill="#CDE3F4")
+    y=text_lines(M+28,94,tl,title_f,"#FFFFFF",61)
+    y=text_lines(M+28,y+8,ml,small_f,"#CDE3F4",39)
+    if recovery: d.text((M+28,y+4),"누락 복구 · 과거 발표",font=small_f,fill="#FFD58A")
+    y=header_h+30
+    for kind,data,h in blocks:
+        if kind=="cards":
+            for j,(c,ll,vf,vl,nl,cl,_) in enumerate(data):
+                x=M+j*(cw+GAP)
+                box(x,y,cw,h)
+                yy=text_lines(x+22,y+18,ll,label_f,ink,42)
+                yy=text_lines(x+22,yy+3,vl,vf,teal,vf.size+20)
+                yy=text_lines(x+22,yy,nl,small_f,muted,39)
+                if c["trend"]:
+                    col=orange if c["trend"].startswith(("↓","↘")) else blue
+                    d.text((x+22,yy),c["trend"],font=label_f,fill=col); yy+=40
+                if cl:
+                    d.line((x+22,yy+3,x+cw-22,yy+3),fill="#E3EBF2",width=2)
+                    text_lines(x+22,yy+14,cl,body_f,ink,44)
+        elif kind=="chart":
+            c,tt,row_data,nl=data
+            box(M,y,inner,h)
+            yy=text_lines(M+26,y+18,tt,head_f,ink,53)
+            vals=[rr["value"] for rr,_ in row_data]
+            lo,hi=min(0,min(vals)),max(0,max(vals))
+            span=hi-lo or 1
+            left,right=M+28,W-M-28
+            axis=left+(right-left)*(-lo)/span
+            for rr,rl in row_data:
+                yy=text_lines(M+28,yy,rl,label_f,ink,41)
+                value=rr["value"]
+                end=left+(right-left)*(value-lo)/span
+                d.rounded_rectangle((left,yy+12,right,yy+32),radius=10,fill="#E5EDF3")
+                if value:
+                    d.rounded_rectangle((min(axis,end),yy+12,max(axis,end),yy+32),radius=6,fill=teal if value>=0 else orange)
+                d.line((axis,yy+7,axis,yy+37),fill="#6C8093",width=2)
+                # Exact values are drawn above the bar's right edge rather
+                # than inside tiny bars. Bars always share one zero baseline.
+                val=rr["display"]
+                d.text((right-d.textlength(val,font=label_f),yy-37),val,font=label_f,fill=teal if value>=0 else orange)
+                yy+=55
+            text_lines(M+26,yy+3,nl,small_f,muted,39)
+        elif kind in {"details","checks"}:
+            box(M,y,inner,h)
+            d.text((M+26,y+18),"추가 핵심 사실" if kind=="details" else "다음 확인",font=head_f,fill=ink)
+            yy=y+(82 if kind=="details" else 72)
+            f,step=(body_f,44) if kind=="details" else (small_f,39)
+            for ll in data:
+                d.ellipse((M+28,yy+13,M+39,yy+24),fill=blue)
+                yy=text_lines(M+54,yy,ll,f,ink,step)+(16 if kind=="details" else 12)
+        y+=h+GAP
+    d.text((M,y+4),"수치·기간·추정 여부는 원문 기준 | 상세 내용: 원문 링크",font=small_f,fill=muted)
+    out=io.BytesIO();im.save(out,format="PNG",optimize=True)
     result=out.getvalue()
     if len(result)>9_500_000:
-        raise ValueError("Image report exceeds safe Telegram upload size")
+        raise ValueError("Dashboard exceeds safe Telegram upload size")
     return result
 
 def build_photo_report(item, url, sentences):
