@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-10T14:29:02+09:00",
+  "last_run_kst": "2026-12-10T14:29:07+09:00",
   "last_new_count": 3,
-  "last_sent_count": 0,
+  "last_sent_count": 1,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -560,7 +560,8 @@
     "dd8f2bdae2fb7beac27aa79dcaf3f265",
     "37259df4b002de23e9a477912764030e",
     "86b819b9a8c56e7b0c9afff7f29d21bb",
-    "2c9d743fe3b611d5ace5c036ded6bf89"
+    "2c9d743fe3b611d5ace5c036ded6bf89",
+    "c3d20db15409757d5578cd8b7d78c317"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -572,7 +573,8 @@
     "https://www.newsvalue.kr/news/articleView.html?idxno=25209",
     "https://www.dailyjn.com/news/articleView.html?idxno=105079",
     "https://www.mk.co.kr/news/economy/12229745",
-    "https://www.didimkorea.net/news/616184"
+    "https://www.didimkorea.net/news/616184",
+    "https://www.newspim.com/news/view/20261210000620"
   ],
   "recent_titles": [
     {
@@ -1442,29 +1444,16 @@
       "title_norm": "ai가 끌어올린 한국 경제 반도체 호황에도 소비 상권 회복은 더뎌",
       "numbers": [],
       "seen_at": "2026-12-09T23:52:42+09:00"
+    },
+    {
+      "title_norm": "반도체가 키운 경상흑자 한은 가계보다 기업저축에 주목해야",
+      "numbers": [],
+      "seen_at": "2026-12-10T14:29:07+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
-  "pending_items": {
-    "c3d20db15409757d5578cd8b7d78c317": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "반도체가 키운 경상흑자…한은 \"가계보다 기업저축에 주목해야\" - 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdDQ4NFE3X2hyOS0tcnh0R1FKODRIVmtSY200REhReEtyVUNEYlBJZnZXUVU5N081VFN4M0ZUUEd1NWxwbEg0U3h5ZzRsQnpsWFVGcENlUGRoaDJY?oc=5",
-        "source": "뉴스핌",
-        "pub_kst": "2026-12-10T12:00+09:00",
-        "kind": "news",
-        "key": "c3d20db15409757d5578cd8b7d78c317"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-10T14:29:02+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.newspim.com/news/view/20261210000620",
-      "message_sha256": "e8836513a8c5c32d0285cf26977157daae1ecb0f8d8f916d478179ca2ad8b728",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    }
-  },
+  "last_outcome": "complete",
+  "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1501,11 +1490,19 @@
       "bot_username": "khs887900_bot",
       "confirmed_at_kst": "2026-12-09T23:52:42+09:00",
       "checkpoint_commit": "02224f07132e211a2bb46ea358971364ad7543fe"
+    },
+    "c3d20db15409757d5578cd8b7d78c317": {
+      "message_id": 316,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-10T14:29:07+09:00",
+      "delivery_format": "image",
+      "payload_sha256": "e8836513a8c5c32d0285cf26977157daae1ecb0f8d8f916d478179ca2ad8b728",
+      "checkpoint_commit": "8a5f337a09b2ef9a7b136632018ebd65ebb1746a"
     }
   },
   "last_candidate_count": 3,
-  "last_send_attempt_count": 0,
-  "last_pending_count": 1,
+  "last_send_attempt_count": 1,
+  "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
     "86b819b9a8c56e7b0c9afff7f29d21bb": {
@@ -1515,11 +1512,8 @@
       "status": "historical_gap_review"
     },
     "c3d20db15409757d5578cd8b7d78c317": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.newspim.com/news/view/20261210000620",
-      "message_sha256": "e8836513a8c5c32d0285cf26977157daae1ecb0f8d8f916d478179ca2ad8b728",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 316
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
