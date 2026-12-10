@@ -102,6 +102,8 @@ def report_sections(item, sentences):
     if re.search(r"설비투자|데이터센터|공장|수출|제조업", joined):
         checks.append("수출·설비투자 호조가 가계 구매력과 지역경제로 파급되는지")
     sections.append(("다음 확인", checks or ["지역별 생활소비와 고가 소비의 차이가 달라지는지"]))
+    # Retain source sequence for an adjacent sentence that continues a metric.
+    sections.append(("_source_order", facts))
     return sections
 
 @dataclass(frozen=True)
@@ -148,7 +150,7 @@ def wrap(draw, text, f, width):
 
 # Dashboard data is derived only from contextual statements. Do not infer
 # trend, units, periods, or percentages from unrelated figures.
-VALUE = re.compile(r"(?<![\d.])([+-]?\d[\d,]*(?:\.\d+)?)\s*(%p|%\s*포인트(?:\(p\))?|퍼센트포인트|%|조\s*원|억\s*달러|만\s*달러|억\s*원|만\s*원|만\s*대|만\s*명|만\s*건|천\s*명|천\s*대|천\s*건|건|명|대|배|곳|개사|개월|원)(?![가-힣\d])")
+VALUE = re.compile(r"(?<![\d.])([+-]?\d[\d,]*(?:\.\d+)?)\s*(%p|%\s*포인트(?:\(p\))?|퍼센트포인트|%|조\s*원|억\s*달러|만\s*달러|억\s*원|만\s*원|만\s*대|만\s*명|만\s*건|천\s*명|천\s*대|천\s*건|건|명|대|배|곳|개사|개월|원)(?![\d])")
 TOPIC = re.compile(r"저축[·ㆍ\s]*투자\s*차액|경상수지\s*흑자|기업\s*순대출\s*비율|실질임금|소매판매|소비파급률|인도량|신규등록|등록대수|설비투자|주택\s*매입|상가\s*공실률|공실률|영업이익|초과\s*부가가치|금융자산|기업저축|수출|수입|생산|소비|매출|고용률|고용|임금|소득|폐업|주택|아파트|저축|성과급|등록|가격|배당|법인세|투자|거래량|미분양|성장률|금리|도소매|음식점|숙박|서비스")
 PERIOD = re.compile(r"(?:20\d{2}년\s*)?(?:\d{1,2}\s*[~∼～–-]\s*\d{1,2}월|\d{1,2}월|\d분기)|20\d{2}년|전년\s*동[월기]\s*대비|전월\s*대비|전분기\s*대비|전년\s*대비|올해|지난해")
 ARROW_WORDS = re.compile(r"증가|감소|상승|하락|확대|축소|개선|둔화|증가세|감소세|높아|낮아|늘어|줄어|늘었|줄었")
@@ -158,10 +160,10 @@ def num(raw):
     return float(raw.replace(",", ""))
  
 def formatted(raw, unit):
-    value=num(raw)
-    if value.is_integer():
-        return f"{int(value):,}{unit}"
-    return f"{value:,g}{unit}"
+    # Preserve source precision, explicit sign and unit; no float rounding.
+    from decimal import Decimal
+    value=Decimal(raw.replace(",", ""))
+    return ("+" if raw.startswith("+") else "")+format(value,",f")+unit
  
 def compact(value):
     value = clean(value)
@@ -192,8 +194,8 @@ def status_note(fact):
  
 def dashboard_model(sections, year=None):
     groups = dict(sections)
-    facts = list(dict.fromkeys(compact(s) for name in ("핵심 수치 · 변화","핵심 내용")
-                               for s in groups.get(name,[]) if compact(s)))
+    original = groups.get("_source_order") or [s for name in ("핵심 수치 · 변화","핵심 내용") for s in groups.get(name,[])]
+    facts = list(dict.fromkeys(compact(s) for s in original if compact(s)))
     used, cards, charts, details = set(), [], [], []
     def card(label, value, note="", trend="", context="", index=None):
         cards.append({"label":label,"value":value,"note":note,"trend":trend,"context":context})
@@ -212,7 +214,7 @@ def dashboard_model(sections, year=None):
         if re.search(r"저축\s*[·ㆍ\-–]\s*투자\s*차액",fact) and "삼성전자" in fact and "하이닉스" in fact:
             m=re.search(r"차액(?:이|은|는)?\s*(?:약\s*)?"+N+r"\s*조\s*원",fact)
             if m:
-                card("삼성전자·SK하이닉스 저축−투자 차액","약 "+formatted(m[1],"조원"),
+                card("삼성전자·SK하이닉스 저축−투자 차액",("약 " if "약" in m[0] else "")+formatted(m[1],"조원"),
                      this_year+" · 한국은행 추정" if "한은" in fact or "한국은행" in fact else status_note(fact),index=i)
                 continue
         m=re.search(r"영업이익\s*합계(?:가|는)?\s*(?:약\s*)?"+N+r"\s*조\s*원",fact)
@@ -227,7 +229,7 @@ def dashboard_model(sections, year=None):
             chart("경상수지 흑자 규모",[
                 row(prev_year+" 연간",old[1],"억달러"),
                 row(this_year+" "+m[1]+" 누적",m[2],"억달러","약 "+formatted(m[2],"억달러"))],
-                "누적 기간이 다름 · 동일 기간 성장률 아님",index=i)
+                ("세 배 초과 · " if "세 배" in fact or "3배" in fact else "")+"누적 기간이 다름 · 동일 기간 성장률 아님",index=i)
             continue
         if "기업 순대출 비율" in fact and ("OECD" in fact or "경제협력개발기구" in fact):
             # A continuation may omit the subject; only the next explicit
@@ -254,8 +256,12 @@ def dashboard_model(sections, year=None):
             inp=re.search(r"각각\s*"+N+r"\s*(?:%p|%포인트(?:\(p\))?|퍼센트포인트)",fact)
             out=re.search(r"경상수지\s*비율(?:은|이)?\s*각각\s*(?:약\s*)?"+N+r"\s*%p\s*[,·]\s*"+N+r"\s*%p",fact)
             if inp and out:
-                card("총저축/GDP +"+formatted(inp[1],"%p"),"→ +"+formatted(out[1],"%p"),"경상수지/GDP 추정 상승폭")
-                card("순대출/GDP +"+formatted(inp[1],"%p"),"→ +"+formatted(out[2],"%p"),"경상수지/GDP 추정 상승폭",index=i)
+                pop=re.search(r"(\d+)개국",fact)
+                period=re.search(r"((?:19|20)\d{2}\s*[~∼～–-]\s*(?:19|20)\d{2})년",fact)
+                note="경상수지/GDP 추정 상승폭"
+                if pop and period: note+=" · "+pop[1]+"개국 "+period[1]+"년"
+                card("총저축/GDP +"+formatted(inp[1],"%p"),"→ +"+formatted(out[1],"%p"),note)
+                card("순대출/GDP +"+formatted(inp[1],"%p"),"→ +"+formatted(out[2],"%p"),note,index=i)
                 continue
     # Generic comparisons only for explicit before→after, same units and
     # a single named metric. Never put unrelated amounts on the same axis.
@@ -287,6 +293,7 @@ def dashboard_model(sections, year=None):
         if i not in used:
             details.append(fact)
     checks=groups.get("다음 확인",[])
+    charts.sort(key=lambda c: 0 if c["label"]=="경상수지 흑자 규모" else 1)
     return {"cards":cards,"charts":charts,"details":details,"checks":checks}
 
 def render(title, source, date, sections, recovery=False):
