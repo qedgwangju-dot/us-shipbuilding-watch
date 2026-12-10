@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-10T01:14:16+09:00",
-  "last_new_count": 2,
+  "last_run_kst": "2026-12-10T14:29:02+09:00",
+  "last_new_count": 3,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -558,7 +558,9 @@
     "cfa2342469eac9769fc74bb92f34acb1",
     "adfe34df307b32c22f15e7ff99330b6c",
     "dd8f2bdae2fb7beac27aa79dcaf3f265",
-    "37259df4b002de23e9a477912764030e"
+    "37259df4b002de23e9a477912764030e",
+    "86b819b9a8c56e7b0c9afff7f29d21bb",
+    "2c9d743fe3b611d5ace5c036ded6bf89"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1442,9 +1444,27 @@
       "seen_at": "2026-12-09T23:52:42+09:00"
     }
   ],
-  "last_duplicate_suppressed": 1,
-  "last_outcome": "complete",
-  "pending_items": {},
+  "last_duplicate_suppressed": 0,
+  "last_outcome": "in_progress",
+  "pending_items": {
+    "c3d20db15409757d5578cd8b7d78c317": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "반도체가 키운 경상흑자…한은 \"가계보다 기업저축에 주목해야\" - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdDQ4NFE3X2hyOS0tcnh0R1FKODRIVmtSY200REhReEtyVUNEYlBJZnZXUVU5N081VFN4M0ZUUEd1NWxwbEg0U3h5ZzRsQnpsWFVGcENlUGRoaDJY?oc=5",
+        "source": "뉴스핌",
+        "pub_kst": "2026-12-10T12:00+09:00",
+        "kind": "news",
+        "key": "c3d20db15409757d5578cd8b7d78c317"
+      },
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-10T14:29:02+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.newspim.com/news/view/20261210000620",
+      "message_sha256": "e8836513a8c5c32d0285cf26977157daae1ecb0f8d8f916d478179ca2ad8b728",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    }
+  },
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1483,16 +1503,23 @@
       "checkpoint_commit": "02224f07132e211a2bb46ea358971364ad7543fe"
     }
   },
-  "last_candidate_count": 2,
+  "last_candidate_count": 3,
   "last_send_attempt_count": 0,
-  "last_pending_count": 0,
+  "last_pending_count": 1,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "dd8f2bdae2fb7beac27aa79dcaf3f265": {
+    "86b819b9a8c56e7b0c9afff7f29d21bb": {
+      "status": "suppressed_stale"
+    },
+    "2c9d743fe3b611d5ace5c036ded6bf89": {
       "status": "historical_gap_review"
     },
-    "37259df4b002de23e9a477912764030e": {
-      "status": "suppressed_fuzzy_duplicate"
+    "c3d20db15409757d5578cd8b7d78c317": {
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.newspim.com/news/view/20261210000620",
+      "message_sha256": "e8836513a8c5c32d0285cf26977157daae1ecb0f8d8f916d478179ca2ad8b728",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -1840,9 +1867,20 @@
         "key": "dd8f2bdae2fb7beac27aa79dcaf3f265"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "2c9d743fe3b611d5ace5c036ded6bf89": {
+      "item": {
+        "title": "반도체 기대 품은 광주...분양시장 온기, 지역경제로 번질까 - M이코노미뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EeVl5aUJLZFRxakFPR3FicG5vYnFYQ1RNMEZlNjRlQnhROURGRkVDV3lNRThxVE42dUxQLUpxWjFNZ1BxQkMtdUdPekUtMlNLZ2F0ZFFsdmpwblJrSGYwYUhhTXRCalU?oc=5",
+        "source": "M이코노미뉴스",
+        "pub_kst": "2026-10-16T16:00+09:00",
+        "kind": "news",
+        "key": "2c9d743fe3b611d5ace5c036ded6bf89"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-10T01:14:16+09:00",
+  "last_successful_collection_kst": "2026-12-10T14:28:59+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
