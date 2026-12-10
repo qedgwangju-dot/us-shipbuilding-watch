@@ -607,6 +607,8 @@ class ImageReportTests(unittest.TestCase):
         self.assertTrue(any("20%" in x and "30조원" in x for x in model["details"]))
         self.assertTrue(any(x["value"]=="28.5%" for x in model["cards"]))
         self.assertFalse(any(c["label"]=="공실률" and c["trend"] for c in model["cards"]))
+        self.assertTrue(any(c["value"]=="2~3%" for c in model["cards"]))
+        self.assertFalse(any(c["value"]=="3%" for c in model["cards"]))
 
 
     def test_photo_multipart_requires_photo_and_matching_chat_receipt(self):

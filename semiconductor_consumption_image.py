@@ -288,7 +288,15 @@ def dashboard_model(sections, year=None):
             note=" · ".join(x for x in (period,status_note(fact)) if x)
             # The source statement remains visible to prevent a misleading
             # standalone figure (level vs change, estimate vs actual).
-            card(label,formatted(m[1],re.sub(r"\s+","",m[2])),note,direction(fact),fact,index=i)
+            unit=re.sub(r"\s+","",m[2])
+            # A range or compound amount must never become its last component.
+            prefix=re.search(r"([+-]?\d[\d,]*(?:\.\d+)?)\s*[~∼～–-]\s*$",fact[:m.start()])
+            if re.search(r"\d+\s*조\s*\d",fact) and unit in {"억원","원"}:
+                continue
+            value=formatted(m[1],unit)
+            if prefix:
+                value=formatted(prefix[1],"")+"~"+value
+            card(label,value,note,direction(fact),fact,index=i)
     for i,fact in enumerate(facts):
         if i not in used:
             details.append(fact)
