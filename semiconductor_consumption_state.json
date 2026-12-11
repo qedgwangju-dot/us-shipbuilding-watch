@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-11T06:15:43+09:00",
-  "last_new_count": 1,
+  "last_run_kst": "2026-12-11T19:57:55+09:00",
+  "last_new_count": 5,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -562,7 +562,12 @@
     "86b819b9a8c56e7b0c9afff7f29d21bb",
     "2c9d743fe3b611d5ace5c036ded6bf89",
     "c3d20db15409757d5578cd8b7d78c317",
-    "758f00e41ce043c699c95e1596bc1c91"
+    "758f00e41ce043c699c95e1596bc1c91",
+    "27f4167031a4ca79228241aee99570fa",
+    "f5f865115dabed0f1ac0ab2783ddc2a9",
+    "b370680e73fbd4e4f68bfc6c620de362",
+    "408e7d735ec13568efea662064122064",
+    "da591b9792f91fc388f937c4c5a6bc19"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1501,12 +1506,24 @@
       "checkpoint_commit": "8a5f337a09b2ef9a7b136632018ebd65ebb1746a"
     }
   },
-  "last_candidate_count": 1,
+  "last_candidate_count": 5,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "758f00e41ce043c699c95e1596bc1c91": {
+    "27f4167031a4ca79228241aee99570fa": {
+      "status": "suppressed_stale"
+    },
+    "f5f865115dabed0f1ac0ab2783ddc2a9": {
+      "status": "suppressed_stale"
+    },
+    "b370680e73fbd4e4f68bfc6c620de362": {
+      "status": "suppressed_stale"
+    },
+    "408e7d735ec13568efea662064122064": {
+      "status": "historical_gap_review"
+    },
+    "da591b9792f91fc388f937c4c5a6bc19": {
       "status": "historical_gap_review"
     }
   },
@@ -1877,9 +1894,31 @@
         "key": "758f00e41ce043c699c95e1596bc1c91"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "408e7d735ec13568efea662064122064": {
+      "item": {
+        "title": "반도체 호황에 초과 부가가치 576조원…가계 몫은 7% - MTN 머니투데이방송",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3QUItdFJ0WXJxUkQ4Zk1yQzlQUE9xN3lyYXRxbURET0NISHVxYndXNXBrNkdiNERHVnhVMnRudmxnT2dTTDI3TjZEQTl4dlVUWFB2Um5BNnpaSzNvRWEw?oc=5",
+        "source": "MTN 머니투데이방송",
+        "pub_kst": "2026-11-29T12:00+09:00",
+        "kind": "news",
+        "key": "408e7d735ec13568efea662064122064"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "da591b9792f91fc388f937c4c5a6bc19": {
+      "item": {
+        "title": "한은 \"반도체 호황에 소득 쑥…내년부터 민간소비 뒷받침\" - 뉴스웍스",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CMjlUckI4d2FJUTFWYlJENWJOLTlQRkx1d2x1ZWx6bVdpNW1nbzJyeEI2VFNFVTBCNEdOTTVWR2FNdjVfY254RXhxZmYzS29IS2pOd0M1NEhPMXV2RGVOUnA4YWw5dnlVOGoyVXBiQdIBc0FVX3lxTE1pdVFyUlM4RGxXSFlJNVZlSC14X3N1UGszMTdHb2FOdi1UMmExWl9lZGtSSVNwWmwxM0lTT0pBMkJ0Nk9ESjdKM2NwTDJXZWlmejZZQ1RleE1QdkZxM2hfZjdjSG8yWndqb1dMWUtjMnVXRVk?oc=5",
+        "source": "뉴스웍스",
+        "pub_kst": "2026-11-29T14:41+09:00",
+        "kind": "news",
+        "key": "da591b9792f91fc388f937c4c5a6bc19"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-11T06:15:43+09:00",
+  "last_successful_collection_kst": "2026-12-11T19:57:55+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
