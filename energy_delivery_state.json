@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "spr:news:spr_article_0f50bd84be7ccc3f53b71253": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_article_0f50bd84be7ccc3f53b71253",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "0f50bd84be7ccc3f53b71253",
+          "title": "Chevron to invest over $7 bn in Venezuela, targets twofold rise in oil output - ANI News",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPejVSQTZhV1pYaUJ1MUo4OWQ2ODE5c1dBcGIxbEwxWUx3VC1wenNIYl82YlJDX3d6cWNjVFBBQ1cwUmcybDYtNkRaM3BrRlJzWTdIXzdEeHFZZjZIbjZRQmtPSTAzZVVfWjczNXBZMjVTYU5tOXdseHJiUjZaaTZtT0NDNDNBQVhleWZJU1FiRTFkZWhZb212QWpwNEhMdDBxRlctZ01vMHJCRXBqZEZQbG1zRkROWV9XdHJDdmIzTFdyWUNYVlE?oc=5",
+          "source": "ANI News",
+          "source_url": "https://www.aninews.in",
+          "pub_kst": "2026-09-02T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-11T13:19:54+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
