@@ -1,6 +1,16 @@
 {
   "bootstrap_sent": true,
-  "delivery_queue": [],
+  "delivery_queue": [
+    {
+      "direct_url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
+      "key": "reported:33e403a9650b21c88a99327d",
+      "message": "<b>미국 우주통제·골든돔 중요 변화</b>\n\n<b>미 공군, 중국 자체 가속 속에서 우주 무기 시험 확인</b>\n• 단계: 언론 보도 · 정부 공식 확인 별도\n• 원문 게시일(한국시간): 2026-12-09 07:29 KST\n• 확인시각: 2026-12-11 19:29 KST\n• 계약·예산: 보도에 언급된 총사업비·계약 상한·확정 발주를 구분하며 미공개 금액을 추정하지 않음\n• <a href=\"https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/\">원문 · Defense News</a>",
+      "published_date": "2026-12-09 07:29 KST",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeDRNLThQb1lBSU9yM0lkMXN3UW1vMzFjUm9EMThWRzEwc2M0NTFXcm9GX2xJbFV6bEMyQTVsc1Yzd2VSRmVBU29YZGNKVmRZWUxwU1FMZk10RXZCbmFiYUVoLU5EZHJIdll5UnhnSVQtS2hVSjNVNl9PR0ZHSHZmTVBaYUZQNWRvSEpYLWxzcHpPa2NHMzE3LWlhakdrX2xyZVB3eEp4MTN0ZmlGVlFDdldQRFd6a0FoSXJ2VzhhekJlOGtoS0ZKTVNaVzU",
+      "stage": "보도",
+      "title": "US Air Force confirms space weapons testing amid China’s own acceleration"
+    }
+  ],
   "delivery_receipts": {
     "reported:0834dfc63cc293eb4f28ceab": {
       "bot_username": "khs88798879_bot",
@@ -42,7 +52,7 @@
     }
   },
   "initialized": true,
-  "last_checked_kst": "2026-12-11T05:21:57+09:00",
+  "last_checked_kst": "2026-12-11T19:29:55+09:00",
   "semantic_keys": [
     "2024-06-28|space_control||is there a path to counter russia s space weapons aerospace security",
     "2025-07-25|sbi||pentagon eyes industry collaboration to accelerate golden dome s space based interceptor development executivegov",
@@ -355,6 +365,7 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcXhIdF85ZDhYaDQyeV9QM0hnZmF4eGZDMlhENVd4d2pqY09yRjdvSEVmSGwwbFFFVVF4SkEtMlIzaUZSc2ZQUWd3ajF6REFVTzZMenJVdVFaVUl6dWJqVkxVcHJGbGs5UU1zd1l5Tm1yTEQwZlA5RUtaemFwSi1NbmduUmtocHE5ajNBR1dZcUFONm9Rdm8xa3c5S0Q4am9yMWJnMElwYW5peGNmalRkOWU0MHVFeW9VVXhPaXNzM0lHck1sbFl0YzNwc9IBywFBVV95cUxNcXhIdF85ZDhYaDQyeV9QM0hnZmF4eGZDMlhENVd4d2pqY09yRjdvSEVmSGwwbFFFVVF4SkEtMlIzaUZSc2ZQUWd3ajF6REFVTzZMenJVdVFaVUl6dWJqVkxVcHJGbGs5UU1zd1l5Tm1yTEQwZlA5RUtaemFwSi1NbmduUmtocHE5ajNBR1dZcUFONm9Rdm8xa3c5S0Q4am9yMWJnMElwYW5peGNmalRkOWU0MHVFeW9VVXhPaXNzM0lHck1sbFl0YzNwcw",
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWFqTnpMVmhJN0lLNC1JTkNkd3BxSGxlQzhJLVJuOG9la1VEX3NEREdQbFRuRDNmV0JVUm9jal9qY1RzWml6eFJIQWZXSG5oNXdYeVVuc2RPd0ItNjRDOGY1UW54blNkaGNGT3dId3BLRmtPSmlIQ1NqQUxzU2p4WU1uUWs4WXVBckZnV3RfMjVPTTA5RTQxZ0lsMl8xMzU3MFJ4TGd4NW45NGZ5TEpJNklDdzFVRVdScHUtX3pfRmpra0pMX0xyc0lWbw",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXNTZURfdF9PTkV0UFdzeEVUN2lfWk05NEZ0ZG1sQURoMkdjT1FfYzRZZnZmd2U2SEV5SUZCVDNsR1YtaDcwZzdIZk1Qcll6d05aajBxekU4SWNNQ0FTeGVOaHNDVGxBUFhieWFsLUlBMDd2c19kNlNWcmIwdmlTbWd4UlVfZGNTZUNJZkJYSFB4M1V5dXlUeE5FSnZZdHl3Z21GN0tNUUtkSGJnN1F3RUs1MDBfdFZLWlBDRnZ3Q1k0R0JpSlgtVWFCclM",
+      "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeDRNLThQb1lBSU9yM0lkMXN3UW1vMzFjUm9EMThWRzEwc2M0NTFXcm9GX2xJbFV6bEMyQTVsc1Yzd2VSRmVBU29YZGNKVmRZWUxwU1FMZk10RXZCbmFiYUVoLU5EZHJIdll5UnhnSVQtS2hVSjNVNl9PR0ZHSHZmTVBaYUZQNWRvSEpYLWxzcHpPa2NHMzE3LWlhakdrX2xyZVB3eEp4MTN0ZmlGVlFDdldQRFd6a0FoSXJ2VzhhekJlOGtoS0ZKTVNaVzU",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSG83NW5tbWRFV0Q0cW5CTml1b25Ydm5sbG9NNUdPb2hzcG1Xa2VfV1ZORnBfVWJYdVV3VlRoTVdXMUhFSmFWSDVSSkdfNm9MeUZYQ29Ma243RWF0bWJvX0p0ZndjNDhOMi1JOElGV1JFaVdsb1BVLXA4b2JERjFUeWl0REU2dW91UTN6RzNCeFQyRFROVFpJalNxMFphT0VoOEFTR0lZaDJDQXE2V0Z0UFIxZzBYUTdKUFhHZl9RREpKUTRoLXdXTXR2SjTSAcwBQVVfeXFMT3l0QU9uckF1cnZVOWRqdHZVZTYzSFItZmZxbjRkMC11ejUyNTB3R3RvTG5odE4xMFp2b3FwRFJKbXlOZERLNUc5QnB1a3NMTWRTS2tTS3ZkYm5UZ0FmU1RxSm0wNWxFUzdod1pZbjB5dW9LSGIyZWY5RVlnUjVWUG44UG00YXVNVEtXQlBvLUJDWTFQQUVBTVYwemFRS2JDQWVOYTVhWjI1WTJOWnJBZ0xMNmFKa3Q2bG9Edm43MVg5dkQyN21Rc3g5VG9P",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRDNBbzI5OWJoSEFWUzZ3SmRTbFE1MklTclNlMkM3YVgxM01NMkF2dW1aUlhxYURVOEZrOFY5YVNIdEQ1alI5d1prbmV1RFhMajJSS244bEpzYTAwclEyQy14bE1nc3o2S0ZCR1VoT3RYS3F4R2FGMHhlTm1iX2ZsY05CX3dkN3FOY243RmJxVG9GQWl1aUR4REJMMTdtaUd3bmZ3V1hyWktpT1BSQzhXbGNadzJwZXgyS0RMdlNSUTNxSVFUc1lvNzdHbDRfQ2PSAdQBQVVfeXFMTjRYZGVEZFlQb0N1NWQtTWg0d2Z4TmtKUUxLb200RkdQVTRKcXNPYWk2anlXb3M4akp1ZXdWcjVXYTlpaHFkMlJ6Q0w0eURtNzRIaDlVR1JzNUx0RlF0cm80NnV2aVpkcHNDZFRheFpBV19WQkNJZ2ZtNVBrRHV4Umhta2RDT2ZRcUJEZlNXX05URm93bEF3T3RrdU8tMGNrWU83LTBuUUF5Yklja05wbFRGcEp1R29kYTRiRDU5S0dfcTkxcndUSGprYVpXNUFFNExLOFI"
     ]
