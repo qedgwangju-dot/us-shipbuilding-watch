@@ -1,5 +1,5 @@
 {
-  "last_checked_kst": "2026-12-10T17:11:49+09:00",
+  "last_checked_kst": "2026-12-11T10:38:25+09:00",
   "schema": 1,
   "seen": {
     "doe-genesis-phase2-awards:2026-10-08": {
@@ -20,20 +20,24 @@
   },
   "source_health": {
     "baseline_verified": 2,
-    "decoded_official": 0,
+    "decoded_official": 12,
     "doe_listing_count": 4,
     "doe_verified": 1,
-    "feed_items": 0,
+    "feed_items": 12,
     "new_candidates": 0,
     "nvidia_rss_article_fallbacks": 2,
     "nvidia_rss_count": 20,
     "nvidia_source_mode": "공식 보도자료 RSS",
     "nvidia_verified": 1,
-    "official_new_docs_verified": 5,
-    "official_urls_considered": 9,
-    "search_coverage_gap": true,
+    "official_new_docs_verified": 12,
+    "official_urls_considered": 21,
+    "search_coverage_gap": false,
     "source_errors": [
-      "공식 뉴스 검색 실패 site:energy.gov/articles \"Genesis Mission\" (award OR se: HTTPError"
+      "원문검증 실패 https://www.energy.gov/articles/critical-minerals-and-materials: ReadTimeout",
+      "원문검증 실패 https://www.energy.gov/articles/energy-department-launches-genesis-mission-graduate-fellowship-advance-american-scientific: ReadTimeout",
+      "원문검증 실패 https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future: ReadTimeout",
+      "원문검증 실패 https://www.energy.gov/articles/fact-sheet-energy-department-ushering-golden-age-american-science: ReadTimeout",
+      "원문검증 실패 https://www.energy.gov/articles/five-fast-facts-about-rocket-scientist-annie-easley: ReadTimeout"
     ],
     "whitehouse_verified": 1
   },
