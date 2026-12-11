@@ -1,5 +1,5 @@
 {
-  "last_checked_kst": "2026-12-11T10:38:25+09:00",
+  "last_checked_kst": "2026-12-12T02:10:08+09:00",
   "schema": 1,
   "seen": {
     "doe-genesis-phase2-awards:2026-10-08": {
@@ -29,16 +29,10 @@
     "nvidia_rss_count": 20,
     "nvidia_source_mode": "공식 보도자료 RSS",
     "nvidia_verified": 1,
-    "official_new_docs_verified": 12,
+    "official_new_docs_verified": 17,
     "official_urls_considered": 21,
     "search_coverage_gap": false,
-    "source_errors": [
-      "원문검증 실패 https://www.energy.gov/articles/critical-minerals-and-materials: ReadTimeout",
-      "원문검증 실패 https://www.energy.gov/articles/energy-department-launches-genesis-mission-graduate-fellowship-advance-american-scientific: ReadTimeout",
-      "원문검증 실패 https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future: ReadTimeout",
-      "원문검증 실패 https://www.energy.gov/articles/fact-sheet-energy-department-ushering-golden-age-american-science: ReadTimeout",
-      "원문검증 실패 https://www.energy.gov/articles/five-fast-facts-about-rocket-scientist-annie-easley: ReadTimeout"
-    ],
+    "source_errors": [],
     "whitehouse_verified": 1
   },
   "uncertain": {}
