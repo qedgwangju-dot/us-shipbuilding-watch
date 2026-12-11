@@ -1,28 +1,6 @@
 {
   "bootstrap_sent": true,
-  "delivery_inflight": {
-    "direct_url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
-    "key": "reported:33e403a9650b21c88a99327d",
-    "message": "<b>미국 우주통제·골든돔 중요 변화</b>\n\n<b>미 공군, 중국 자체 가속 속에서 우주 무기 시험 확인</b>\n• 단계: 언론 보도 · 정부 공식 확인 별도\n• 원문 게시일(한국시간): 2026-12-09 07:29 KST\n• 확인시각: 2026-12-11 19:29 KST\n• 계약·예산: 보도에 언급된 총사업비·계약 상한·확정 발주를 구분하며 미공개 금액을 추정하지 않음\n• <a href=\"https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/\">원문 · Defense News</a>",
-    "prepared_kst": "2026-12-11T19:29:58+09:00",
-    "published_date": "2026-12-09 07:29 KST",
-    "run_id": "48764114241",
-    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeDRNLThQb1lBSU9yM0lkMXN3UW1vMzFjUm9EMThWRzEwc2M0NTFXcm9GX2xJbFV6bEMyQTVsc1Yzd2VSRmVBU29YZGNKVmRZWUxwU1FMZk10RXZCbmFiYUVoLU5EZHJIdll5UnhnSVQtS2hVSjNVNl9PR0ZHSHZmTVBaYUZQNWRvSEpYLWxzcHpPa2NHMzE3LWlhakdrX2xyZVB3eEp4MTN0ZmlGVlFDdldQRFd6a0FoSXJ2VzhhekJlOGtoS0ZKTVNaVzU",
-    "stage": "보도",
-    "status": "outcome_unconfirmed",
-    "title": "US Air Force confirms space weapons testing amid China’s own acceleration"
-  },
-  "delivery_queue": [
-    {
-      "direct_url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
-      "key": "reported:33e403a9650b21c88a99327d",
-      "message": "<b>미국 우주통제·골든돔 중요 변화</b>\n\n<b>미 공군, 중국 자체 가속 속에서 우주 무기 시험 확인</b>\n• 단계: 언론 보도 · 정부 공식 확인 별도\n• 원문 게시일(한국시간): 2026-12-09 07:29 KST\n• 확인시각: 2026-12-11 19:29 KST\n• 계약·예산: 보도에 언급된 총사업비·계약 상한·확정 발주를 구분하며 미공개 금액을 추정하지 않음\n• <a href=\"https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/\">원문 · Defense News</a>",
-      "published_date": "2026-12-09 07:29 KST",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeDRNLThQb1lBSU9yM0lkMXN3UW1vMzFjUm9EMThWRzEwc2M0NTFXcm9GX2xJbFV6bEMyQTVsc1Yzd2VSRmVBU29YZGNKVmRZWUxwU1FMZk10RXZCbmFiYUVoLU5EZHJIdll5UnhnSVQtS2hVSjNVNl9PR0ZHSHZmTVBaYUZQNWRvSEpYLWxzcHpPa2NHMzE3LWlhakdrX2xyZVB3eEp4MTN0ZmlGVlFDdldQRFd6a0FoSXJ2VzhhekJlOGtoS0ZKTVNaVzU",
-      "stage": "보도",
-      "title": "US Air Force confirms space weapons testing amid China’s own acceleration"
-    }
-  ],
+  "delivery_queue": [],
   "delivery_receipts": {
     "reported:0834dfc63cc293eb4f28ceab": {
       "bot_username": "khs88798879_bot",
@@ -43,6 +21,16 @@
       "run_id": "48474071192",
       "status": "confirmed",
       "title": "US targets 2027 for Golden Dome interceptor test in orbit"
+    },
+    "reported:33e403a9650b21c88a99327d": {
+      "bot_username": "khs88798879_bot",
+      "chat_id_match": true,
+      "confirmed_at_kst": "2026-12-11T19:30:01+09:00",
+      "direct_url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
+      "message_id": 735,
+      "run_id": "48764114241",
+      "status": "confirmed",
+      "title": "US Air Force confirms space weapons testing amid China’s own acceleration"
     },
     "reported:b39aad12f152f7e0c4fc075f": {
       "bot_username": "khs88798879_bot",
@@ -83,6 +71,7 @@
     "2026-09-16|space_defense||china warns us as america confirms space control weapons are in orbit raising arms",
     "reported:0834dfc63cc293eb4f28ceab",
     "reported:101a0309be76d0fa8f6df8b7",
+    "reported:33e403a9650b21c88a99327d",
     "reported:b39aad12f152f7e0c4fc075f",
     "sbi|budget|sector|unknown|na",
     "sbi|status|SpaceX|2026-12|185000000000",
