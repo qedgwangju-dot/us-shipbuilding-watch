@@ -52,7 +52,7 @@
     }
   },
   "initialized": true,
-  "last_checked_kst": "2026-12-11T19:29:55+09:00",
+  "last_checked_kst": "2026-12-12T12:40:37+09:00",
   "semantic_keys": [
     "2024-06-28|space_control||is there a path to counter russia s space weapons aerospace security",
     "2025-07-25|sbi||pentagon eyes industry collaboration to accelerate golden dome s space based interceptor development executivegov",
@@ -92,18 +92,6 @@
       },
       "reason": "article_unverified:ValueError"
     },
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnBiV1hZaDhmZURCWEh3cTVsODZuMWpfSTFIWHdia3NGOVMzekNHSmhENjlCSTl4eTVpazRpM1RKQVZEa3F2emZ0YVVkNnk5ajFqTGlLYlU2TlIzQVppa0NkTTZNcHJhRS1qdk9kekNyN2dzV2dQNDRJakFKOG5VeEpPMlY4LThPOWpIWkdXM28wRnpYcUhSSmwzRDhERmVpOW1HUXczWU9fWFdwd2FFUjFRMFlTeHlYNVRra0RZOU5kcnkxUEE": {
-      "item": {
-        "_source_group": "우주통제·대우주 감시::d6a8a393",
-        "published_date": "2026-12-08 06:37 KST",
-        "source": "Designboom",
-        "stage": "보도",
-        "summary": "counterspace founder sumayya vally becomes first architect to receive art basel awards gold medal Designboom",
-        "title": "counterspace founder sumayya vally becomes first architect to receive art basel awards gold medal - Designboom",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnBiV1hZaDhmZURCWEh3cTVsODZuMWpfSTFIWHdia3NGOVMzekNHSmhENjlCSTl4eTVpazRpM1RKQVZEa3F2emZ0YVVkNnk5ajFqTGlLYlU2TlIzQVppa0NkTTZNcHJhRS1qdk9kekNyN2dzV2dQNDRJakFKOG5VeEpPMlY4LThPOWpIWkdXM28wRnpYcUhSSmwzRDhERmVpOW1HUXczWU9fWFdwd2FFUjFRMFlTeHlYNVRra0RZOU5kcnkxUEE?oc=5"
-      },
-      "reason": "article_unverified:ValueError"
-    },
     "https://www.airandspaceforces.com/china-space-weapons-test-missile-defense-dual-purpose": {
       "item": {
         "_source_group": "Air & Space Forces",
@@ -119,15 +107,15 @@
   },
   "source_health": {
     "Air & Space Forces": {
-      "candidates": 2,
+      "candidates": 3,
       "status": "retrieved"
     },
     "Golden Dome·SBI 감시::31625a0c": {
-      "candidates": 66,
+      "candidates": 69,
       "status": "retrieved"
     },
     "Space-Based AMTI 감시::30b03428": {
-      "candidates": 7,
+      "candidates": 6,
       "status": "retrieved"
     },
     "미 공군 공식 뉴스": {
@@ -156,7 +144,8 @@
       "https://www.airandspaceforces.com/china-developing-more-on-orbit-space-weapons-new-report",
       "https://www.airandspaceforces.com/lawmakers-bipartisan-solution-golden-dome-funding-crunch",
       "https://www.airandspaceforces.com/meink-space-force-on-orbit-space-control-weapons",
-      "https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027"
+      "https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027",
+      "https://www.airandspaceforces.com/spacecom-developing-ops-plan-based-on-new-on-orbit-space-weapons"
     ],
     "Golden Dome·SBI 감시::31625a0c": [
       "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQXZ0M0FES3B3LVNWYnBMcmR0aTdYUzh6ajg0dXlKN1h3QXdUenpMRk5OYUI3UVlEWWIzUmFBRVo0a1ByWWlUTVU3NGtzdkRoS2NWQmlQQW81SHBTUG43Zi1aR1dHb3F3Q3VNYXp2MHNBdUhJbkxOVWpYeVdIV1JJdHdNY2tPdXJ6WXZKT0VoRWo5NUx6YTdlZGpmUXVHN1VHSW1fWEVvcDlpb0N5VEVTSmtIOEYtNFBENkZnb3hFLVA0c1BfaEhrTnc0TkNkT05Sb0wyTXJwbE84UVZGWU9oU0k3cHhxczlYM3JudGRVZmNYRzNGY2prQw",
@@ -360,6 +349,7 @@
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWlwLXlLRENkaWlEdkZVLUdSMzJrUG8ydDVLVW9mblEyZ0VtZHp6cWZXVGZJOHJzeWZRVTdfWmM2OTNSdm1rVkJyNmd0TW9nNkFYZ1lyQ0lsLU9Rblp1ajRYdUNHQVBtbjY5bHRhb3dLYzlLNUVRd0NIT1RyZ1hFZjlJTkFOT3B0dE9jTXZoNGRMQ0NQdGJHRW9Xd1FpWmxXQTIyLW9XNFZwTS1JVmREMEh1amJTR01mLTUzb3U5VXI",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0lnZEtEM1ctMjlhQUtQQlVhaHVhMUpTOFpFLVlMbHI5SFQzS3lyd1pVSzNsbTY1bGc2OGtiNmFqWGlDVy1tcUZPY3ZpR2hBZEVCVldhUGpZSjJUVlhkcFVVaW5QTFhuT3BtTEJwdjJwdFVwS1NqbTJ6YWVXcEh2UGdjZW9Ic0ozMDRMWlhqdXhVQTZraGFJYlJTYWcxQ0dVUXZlOTRBckFLMXBSa0ZqSEFxV2NvcTZncFl6YWlzUWk",
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVZ6emNEMnZDR3BUcEg0S0o0VmcxVFlGNkZMWWlna05WTmZpWHpWZ3E5QkRXeWlFSGNrRk1YZXFBdDI3MjZlYVI3cEpXSEFDVmMwd3A4ZjNnM3lnYTc3SXdnZ3hwblpJVkRDUU1UVmhBdjJrSTM2R3FXUGRhQ053NzlhS0htZWo4ZlFidDZUc1c2dlJWRnJ4TTlKc2JvOHJpLVVHaklJT2ZSY0tfWTc1dEZQcU95N2ZTWjdZM2o4a1RCMlF3V3fSAcsBQVVfeXFMTXF4SHRfOWQ4WGg0MnlfUDNIZ2ZheHhmQzJYRDVXeHdqamNPckY3b0hFZkhsMGxRRVVReEpBLTJSM2lGUnNmUFFnd2oxekRBVU82THpyVXVRWlVJenVialZMVXByRmxrOVFNc3dZeU5tckxEMGZQOUVLWnphcEotTW5nblJraHBxOWozQUdXWXFBTjZvUXZvMWt3OUtEOGpvcjFiZzBJcGFuaXhjZmpUZDllNDB1RXlvVVV4T2lzczNJR3JNbGxZdGMzcHM",
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnBiV1hZaDhmZURCWEh3cTVsODZuMWpfSTFIWHdia3NGOVMzekNHSmhENjlCSTl4eTVpazRpM1RKQVZEa3F2emZ0YVVkNnk5ajFqTGlLYlU2TlIzQVppa0NkTTZNcHJhRS1qdk9kekNyN2dzV2dQNDRJakFKOG5VeEpPMlY4LThPOWpIWkdXM28wRnpYcUhSSmwzRDhERmVpOW1HUXczWU9fWFdwd2FFUjFRMFlTeHlYNVRra0RZOU5kcnkxUEE",
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRTlaanFOV3pzVDk3UjVVUjh5cnItM0tUSmhyeXcybFpFRUp2bEJFRjQydlJpOWJqdGdYeTY0ZVFMOTJ2blJMamE2V2l2amxsYWhWTGJVUGhIbml4dWxlX05IRy1IZFpxUWtvSkl0Y21EZDZRR0hhX0tmQlJjcnFya01ER2xzaHJCalIzNDctRXQxX2o4Wl81bTN4ZURTZXpWTkRDamI1RFZLaFY2VnBzd3pUOWJrd0VncHh1UnJFUld5QnpKOEJN",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNXJHajNtMzdUd2hpTEo3TkNQVnkwZU5XZVZ0eFZ2LXhpSnY4c2tkM1lHZUM3YnlzSElXWHdXUy1ENGt0SGxpQmlPUTN2bHgyQUg2Y2pUQWVGQmJtMXgyc0NranZXSnBpNkI4MnJrYzhvZzhhdW9DV2tnODZfbTMxbVFReEhYblNQN2IzdXJta0t0WnVMMUpYOXVQRjlsTTJiTWkxZFphUGVvVGNNa0o3c3NQN2sxYk9iM3VEYVRDRVRUdmtLRC1iQQ",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSTl3eFRydWhRNFNRc0M2YS10ZXU1cGJEOFNuSVcyLTdTYmlrSzJveWZGVEdCOUdsRHE0RFhnWGdvbHpkNlo1VTZuUk44WmlXZzBvclR2RmdSOXF3Xy0wNWMyQU9jTnAzTFk3Z2lGSzB0RWp5SWQ3OXl2OE1nNGZKaHVHTHVld2N5UzdCSFVpSWFpTGNCaFhYVklneldkcmZjaFhUaHRHZDM0dkVMN2xic1Bia0lTSExfVmxGWkVhYTRtSW1JT0o0TVNB",
