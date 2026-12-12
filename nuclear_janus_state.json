@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "initialized_at": "2026-08-28T03:59:39+00:00",
-  "last_checked_at": "2026-12-11T21:29:03+00:00",
+  "last_checked_at": "2026-12-12T11:25:34+00:00",
   "seen": [
     "0249bb5d136ff8b38e08f030d8c54a879ebef62948e8a7446153e8f0a241b247",
     "0cbdeb97e5f6a0643f5061d952ef45c7ab4c8d5a6e008885db6ef9ecf3b75413",
@@ -368,21 +368,6 @@
     "d4cadd7610a1189db0c005be676d805b01533b2c34520a2d4714a97e302d10da"
   ],
   "facts": {
-    "미 육군 Janus 계약 발표": {
-      "금액": [
-        "$2.2 billion"
-      ],
-      "물량": [
-        "more than 20 total nuclear microreactors"
-      ],
-      "선정 당사자": [
-        "Antares Nuclear - Fort Bragg",
-        "BWXT Advanced Technologies - Fort Campbell",
-        "General Atomics Electromagnetic Systems - Fort Hood",
-        "Radiant Industries - Fort Benning",
-        "Westinghouse Government Services - Fort Drum"
-      ]
-    },
     "General Atomics Janus 발표": {
       "선정 당사자": [
         "General Atomics Electromagnetic Systems - Fort Hood"
@@ -390,5 +375,5 @@
     }
   },
   "source_count": 53,
-  "sources_ok": 49
+  "sources_ok": 44
 }
