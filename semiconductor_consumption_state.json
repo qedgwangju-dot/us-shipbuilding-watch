@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-11T19:57:55+09:00",
-  "last_new_count": 5,
+  "last_run_kst": "2026-12-12T13:06:15+09:00",
+  "last_new_count": 1,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -567,7 +567,8 @@
     "f5f865115dabed0f1ac0ab2783ddc2a9",
     "b370680e73fbd4e4f68bfc6c620de362",
     "408e7d735ec13568efea662064122064",
-    "da591b9792f91fc388f937c4c5a6bc19"
+    "da591b9792f91fc388f937c4c5a6bc19",
+    "443b1e34869af745d3bc36fb36926bf5"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1506,24 +1507,12 @@
       "checkpoint_commit": "8a5f337a09b2ef9a7b136632018ebd65ebb1746a"
     }
   },
-  "last_candidate_count": 5,
+  "last_candidate_count": 1,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "27f4167031a4ca79228241aee99570fa": {
-      "status": "suppressed_stale"
-    },
-    "f5f865115dabed0f1ac0ab2783ddc2a9": {
-      "status": "suppressed_stale"
-    },
-    "b370680e73fbd4e4f68bfc6c620de362": {
-      "status": "suppressed_stale"
-    },
-    "408e7d735ec13568efea662064122064": {
-      "status": "historical_gap_review"
-    },
-    "da591b9792f91fc388f937c4c5a6bc19": {
+    "443b1e34869af745d3bc36fb36926bf5": {
       "status": "historical_gap_review"
     }
   },
@@ -1916,9 +1905,20 @@
         "key": "da591b9792f91fc388f937c4c5a6bc19"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "443b1e34869af745d3bc36fb36926bf5": {
+      "item": {
+        "title": "반도체 호황이 더한 576조원…445조원 쌓이고 소비엔 5조원 - 미주중앙일보",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTRVdUUTdOX25SNDc1aU91TXR0MUpORHAtRDBueU5Tcm1jNWRUNmtId2lOaDAteUxndVZzb1NRV0QxcmtNbHp0ZEhQQ1B3ZV9Tb3F4WS1sWHJaOFFBaEJHUjZR?oc=5",
+        "source": "미주중앙일보",
+        "pub_kst": "2026-11-28T17:00+09:00",
+        "kind": "news",
+        "key": "443b1e34869af745d3bc36fb36926bf5"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-11T19:57:55+09:00",
+  "last_successful_collection_kst": "2026-12-12T13:06:15+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
