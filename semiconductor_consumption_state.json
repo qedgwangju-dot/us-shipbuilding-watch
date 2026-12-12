@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-12T13:06:15+09:00",
-  "last_new_count": 1,
+  "last_run_kst": "2026-12-13T04:40:12+09:00",
+  "last_new_count": 5,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -568,7 +568,12 @@
     "b370680e73fbd4e4f68bfc6c620de362",
     "408e7d735ec13568efea662064122064",
     "da591b9792f91fc388f937c4c5a6bc19",
-    "443b1e34869af745d3bc36fb36926bf5"
+    "443b1e34869af745d3bc36fb36926bf5",
+    "55d4c96c0eb8bf358680fac44590004e",
+    "aaf3b3fb88d58d7f679f0a9bd51455dc",
+    "f39f4dbe5d608f16e0c96434f4889b17",
+    "9320de069b8e7f7365105a627d4b2e8b",
+    "6d4b07d9542324be1cc475face487cb4"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1507,12 +1512,24 @@
       "checkpoint_commit": "8a5f337a09b2ef9a7b136632018ebd65ebb1746a"
     }
   },
-  "last_candidate_count": 1,
+  "last_candidate_count": 5,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "443b1e34869af745d3bc36fb36926bf5": {
+    "55d4c96c0eb8bf358680fac44590004e": {
+      "status": "suppressed_stale"
+    },
+    "aaf3b3fb88d58d7f679f0a9bd51455dc": {
+      "status": "suppressed_stale"
+    },
+    "f39f4dbe5d608f16e0c96434f4889b17": {
+      "status": "historical_gap_review"
+    },
+    "9320de069b8e7f7365105a627d4b2e8b": {
+      "status": "historical_gap_review"
+    },
+    "6d4b07d9542324be1cc475face487cb4": {
       "status": "historical_gap_review"
     }
   },
@@ -1916,9 +1933,42 @@
         "key": "443b1e34869af745d3bc36fb36926bf5"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "f39f4dbe5d608f16e0c96434f4889b17": {
+      "item": {
+        "title": "한은 \"반도체 초과 부가가치 576조..기업이 57%, 가계 몫은 7%\" - 부산파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ITnY4QXBwVFUyeVFwYWpWSFNvU1dQaWc5N1I3cVA5dW5ubnpQVEpXcGdiZVFKa29tTUtXaDRfUFU4Z0ZyUDRvX3dWcW9fNEt5S0FJMTJteTV4R2ZC?oc=5",
+        "source": "부산파이낸셜뉴스",
+        "pub_kst": "2026-11-29T12:00+09:00",
+        "kind": "news",
+        "key": "f39f4dbe5d608f16e0c96434f4889b17"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "9320de069b8e7f7365105a627d4b2e8b": {
+      "item": {
+        "title": "한은 “반도체발 초과 부가가치 576조원 중 가계 몫은 41조원···대규모 기업 저축, 투자로 이어져야” - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GeWE5cWNzT2EtWjRUalN4OGp2RS1BaFp5OXpOdmZqU0RVTHdqQk5iQ2lLZWFWNU1oTGRHYnJTVFFySFNNZ3V6Nm5CUng4QldpRWpDc2VBZ1ZBZw?oc=5",
+        "source": "경향신문",
+        "pub_kst": "2026-11-29T17:00+09:00",
+        "kind": "news",
+        "key": "9320de069b8e7f7365105a627d4b2e8b"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "6d4b07d9542324be1cc475face487cb4": {
+      "item": {
+        "title": "AI가 끌어올린 한국 경제…반도체 호황에도 소비·상권 회복은 더뎌 - 한국AI부동산신문",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03VHQ2Y2Q3emNRZU9XWm8wS051ZHA2VzBJQ1RCUlN4ay1GdnNJRlVUMHFuT2hialhLT0FabzhreEhaTS1yZWhRZWZvbkE?oc=5",
+        "source": "한국AI부동산신문",
+        "pub_kst": "2026-12-09T12:58+09:00",
+        "kind": "news",
+        "key": "6d4b07d9542324be1cc475face487cb4"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-12T13:06:15+09:00",
+  "last_successful_collection_kst": "2026-12-13T04:40:12+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
