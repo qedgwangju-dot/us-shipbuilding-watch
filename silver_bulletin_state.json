@@ -1,45 +1,45 @@
 {
-  "checked_at_utc": "2026-12-11T21:29:18.158608+00:00",
+  "checked_at_utc": "2026-12-12T03:40:58.332977+00:00",
   "data_date": "2026-12-11",
-  "datawrapper_revision": 8907,
-  "issue_chart": "https://datawrapper.dwcdn.net/RFXsV/8907/",
-  "last_alert_data_date": "2026-11-18",
+  "datawrapper_revision": 8913,
+  "issue_chart": "https://datawrapper.dwcdn.net/RFXsV/8913/",
+  "last_alert_data_date": "2026-12-11",
   "last_alert_values": {
     "cost_of_living": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8521/",
-      "value": -49.87899
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8913/",
+      "value": -47.97601
     },
     "economy": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8521/",
-      "value": -33.96237
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8913/",
+      "value": -31.56411
     },
     "immigration": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8521/",
-      "value": -14.41016
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8913/",
+      "value": -12.01713
     },
     "trade": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8521/",
-      "value": -31.53847
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8913/",
+      "value": -27.52597
     }
   },
   "parser_version": 4,
   "source": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin",
   "values": {
     "cost_of_living": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8907/",
-      "value": -48.16538
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8913/",
+      "value": -47.97601
     },
     "economy": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8907/",
-      "value": -33.12228
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8913/",
+      "value": -31.56411
     },
     "immigration": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8907/",
-      "value": -12.88205
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8913/",
+      "value": -12.01713
     },
     "trade": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8907/",
-      "value": -30.30416
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8913/",
+      "value": -27.52597
     }
   }
 }
