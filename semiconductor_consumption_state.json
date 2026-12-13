@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-13T04:40:12+09:00",
-  "last_new_count": 5,
+  "last_run_kst": "2026-12-13T17:12:49+09:00",
+  "last_new_count": 2,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -573,7 +573,9 @@
     "aaf3b3fb88d58d7f679f0a9bd51455dc",
     "f39f4dbe5d608f16e0c96434f4889b17",
     "9320de069b8e7f7365105a627d4b2e8b",
-    "6d4b07d9542324be1cc475face487cb4"
+    "6d4b07d9542324be1cc475face487cb4",
+    "ffb2160e008b6a6d4089c5f597af552a",
+    "a6b040d49575e6a8b5ee36ec913e457b"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1512,24 +1514,15 @@
       "checkpoint_commit": "8a5f337a09b2ef9a7b136632018ebd65ebb1746a"
     }
   },
-  "last_candidate_count": 5,
+  "last_candidate_count": 2,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "55d4c96c0eb8bf358680fac44590004e": {
+    "ffb2160e008b6a6d4089c5f597af552a": {
       "status": "suppressed_stale"
     },
-    "aaf3b3fb88d58d7f679f0a9bd51455dc": {
-      "status": "suppressed_stale"
-    },
-    "f39f4dbe5d608f16e0c96434f4889b17": {
-      "status": "historical_gap_review"
-    },
-    "9320de069b8e7f7365105a627d4b2e8b": {
-      "status": "historical_gap_review"
-    },
-    "6d4b07d9542324be1cc475face487cb4": {
+    "a6b040d49575e6a8b5ee36ec913e457b": {
       "status": "historical_gap_review"
     }
   },
@@ -1966,9 +1959,20 @@
         "key": "6d4b07d9542324be1cc475face487cb4"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "a6b040d49575e6a8b5ee36ec913e457b": {
+      "item": {
+        "title": "한은 “올해 반도체 초과 부가가치 576조원 기대” - 스트레이트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ka3lXVFAtTWhFbFVRekJDbkJKZFBnaFlhSlU5SVhWeVZGcl9xS3lxU1JyM2Z1eVdDc3M0aVpubm9udXZoLWdCQ21xQ19paUtrTFduemhOazhvZVFPd0U4OXhxb2VaYjVPZFh5Z2c2V1lQa2_SAXdBVV95cUxNMVhlTzRVYlJLcXVQOGYzQ2VHb0llTU9xX2JMLWJjUmItNlBNQzlIejNtZ2JhYnEydEZOSlllcjRKOGsxMEozSlR0VEZlSEg0R2R2Rk90YS1IMW1UbUQ0V1kwM1lIODBrRDI3Sk55eXVRbzhkTlJOTQ?oc=5",
+        "source": "스트레이트뉴스",
+        "pub_kst": "2026-11-29T12:50+09:00",
+        "kind": "news",
+        "key": "a6b040d49575e6a8b5ee36ec913e457b"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-13T04:40:12+09:00",
+  "last_successful_collection_kst": "2026-12-13T17:12:49+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
