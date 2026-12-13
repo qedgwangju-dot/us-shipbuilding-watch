@@ -151,7 +151,7 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-13T17:12:49+09:00",
+  "last_run_kst": "2026-12-14T08:53:26+09:00",
   "last_new_count": 2,
   "last_sent_count": 0,
   "last_errors": [],
@@ -575,7 +575,9 @@
     "9320de069b8e7f7365105a627d4b2e8b",
     "6d4b07d9542324be1cc475face487cb4",
     "ffb2160e008b6a6d4089c5f597af552a",
-    "a6b040d49575e6a8b5ee36ec913e457b"
+    "a6b040d49575e6a8b5ee36ec913e457b",
+    "6673792d927871dea57e12c185a939d8",
+    "97b576c6e33b2673c0d955639ff26428"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1519,10 +1521,10 @@
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "ffb2160e008b6a6d4089c5f597af552a": {
-      "status": "suppressed_stale"
+    "6673792d927871dea57e12c185a939d8": {
+      "status": "historical_gap_review"
     },
-    "a6b040d49575e6a8b5ee36ec913e457b": {
+    "97b576c6e33b2673c0d955639ff26428": {
       "status": "historical_gap_review"
     }
   },
@@ -1970,9 +1972,31 @@
         "key": "a6b040d49575e6a8b5ee36ec913e457b"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "6673792d927871dea57e12c185a939d8": {
+      "item": {
+        "title": "한은 \"반도체發 초과 부가가치 576조…가계 41조 귀속\" - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mdnJBeGZZbW16cjd2ZFFTa1Z1SW0wOTZ5c25RMkozcE9Makl1d0dwa1V5eFZBdHZ6Y3N6cU9qUGEyT3VWbVhjNWF5V3dKc09WM2oxeVA3WG44U25kM2dkOUVmT1dnRF9mSzZpR2RNNUU?oc=5",
+        "source": "연합인포맥스",
+        "pub_kst": "2026-11-29T17:00+09:00",
+        "kind": "news",
+        "key": "6673792d927871dea57e12c185a939d8"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "97b576c6e33b2673c0d955639ff26428": {
+      "item": {
+        "title": "AI가 끌어올린 한국 경제…반도체 호황에도 소비·상권 회복은 더뎌 - 한국공공정책신문",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE13YndROXFVNHVpNkN3WUJaVEV5UzcxOF9NcGYwN2E5TXl5a0xVdXp0Ni0zd1JSQm1HcUlrR1E3OFhvbjQ?oc=5",
+        "source": "한국공공정책신문",
+        "pub_kst": "2026-12-09T12:58+09:00",
+        "kind": "news",
+        "key": "97b576c6e33b2673c0d955639ff26428"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-13T17:12:49+09:00",
+  "last_successful_collection_kst": "2026-12-14T08:53:26+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
