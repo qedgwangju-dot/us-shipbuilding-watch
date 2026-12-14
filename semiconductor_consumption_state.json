@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-14T08:53:26+09:00",
-  "last_new_count": 2,
+  "last_run_kst": "2026-12-14T21:48:33+09:00",
+  "last_new_count": 4,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -577,7 +577,9 @@
     "ffb2160e008b6a6d4089c5f597af552a",
     "a6b040d49575e6a8b5ee36ec913e457b",
     "6673792d927871dea57e12c185a939d8",
-    "97b576c6e33b2673c0d955639ff26428"
+    "97b576c6e33b2673c0d955639ff26428",
+    "53bc513fa5ca234c2011fce9108b36b6",
+    "3f527e1f3364186b4e0782ee4c340099"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1468,8 +1470,40 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
-  "pending_items": {},
+  "last_outcome": "in_progress",
+  "pending_items": {
+    "e9af82dc7497201f93ff4d593201b5ac": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "충북경제, 반도체가 ‘생산’ 이끌고 의약품·식품이 ‘일자리’ 늘렸다 - 동양일보",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ERHZXVXQ5aUR0UjFsZHQ1d0pYcjBkZWlha2NiSllhdVFiVVBBOVZiVllHRVFHZU9wdWpiVlc0cm9rUW50enRQdHFJOXBwVlJ0RVpyTllzeDVxUjlFam5TdWVNSG52SDlkZ2d3?oc=5",
+        "source": "동양일보",
+        "pub_kst": "2026-12-14T15:05+09:00",
+        "kind": "news",
+        "key": "e9af82dc7497201f93ff4d593201b5ac"
+      },
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-14T21:48:33+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.dynews.co.kr/news/articleView.html?idxno=878431",
+      "message_sha256": "e7e74a880de1a2ec6dad385cebb91d68a5ce1e22676eb20f7e72023fc39d6ebe",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    },
+    "6aaba117c0bbec12d889c0b3d8719a68": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "반도체가 키운 충북 제조업⋯ 일자리는 의약품·금속가공·식품이 늘렸다 - 충북일보",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vblRQckNzQ1pMYlFtM0hISjdmaEZQVDlITjQ3c0VHcVZVZ2lSYVhKeDUzOExYc0tiTW9uNVBRX0JIOHl2c3VEVU1ocXBhTzNUQ0pOaFlnTTBiR0o1T0k3VFdB?oc=5",
+        "source": "충북일보",
+        "pub_kst": "2026-12-14T17:33+09:00",
+        "kind": "news",
+        "key": "6aaba117c0bbec12d889c0b3d8719a68"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-14T21:48:31+09:00",
+      "stage": "queued"
+    }
+  },
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1516,16 +1550,27 @@
       "checkpoint_commit": "8a5f337a09b2ef9a7b136632018ebd65ebb1746a"
     }
   },
-  "last_candidate_count": 2,
+  "last_candidate_count": 4,
   "last_send_attempt_count": 0,
-  "last_pending_count": 0,
+  "last_pending_count": 2,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "6673792d927871dea57e12c185a939d8": {
+    "53bc513fa5ca234c2011fce9108b36b6": {
+      "status": "suppressed_stale"
+    },
+    "3f527e1f3364186b4e0782ee4c340099": {
       "status": "historical_gap_review"
     },
-    "97b576c6e33b2673c0d955639ff26428": {
-      "status": "historical_gap_review"
+    "e9af82dc7497201f93ff4d593201b5ac": {
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.dynews.co.kr/news/articleView.html?idxno=878431",
+      "message_sha256": "e7e74a880de1a2ec6dad385cebb91d68a5ce1e22676eb20f7e72023fc39d6ebe",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    },
+    "6aaba117c0bbec12d889c0b3d8719a68": {
+      "status": "pending_pre_send",
+      "stage": "queued"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -1994,9 +2039,20 @@
         "key": "97b576c6e33b2673c0d955639ff26428"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "3f527e1f3364186b4e0782ee4c340099": {
+      "item": {
+        "title": "한은 “반도체 호황에 초과 부가가치 576조 원…소비·투자 뒷받침” - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoSWFraEhyZ0tJTHVzNkxhZmJuZExXYlN6TzdKOE5uMWZfbUk5eFBERWlQZ3NkbXEzaXMwMUs4T2tZVUI3QVM1YU4yNXZJY0FVOVBYZ2lDYW44U3M?oc=5",
+        "source": "KBS 뉴스",
+        "pub_kst": "2026-11-29T12:01+09:00",
+        "kind": "news",
+        "key": "3f527e1f3364186b4e0782ee4c340099"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-14T08:53:26+09:00",
+  "last_successful_collection_kst": "2026-12-14T21:48:31+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
