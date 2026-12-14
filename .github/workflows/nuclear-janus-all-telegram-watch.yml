@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/nuclear-janus-all-telegram-watch.yml'
+      - 'scripts/janus_antares_guard.py'
   schedule:
     - cron: '2,17,32,47 * * * *'
   workflow_dispatch:
@@ -164,9 +165,21 @@ jobs:
           print('canary_constellation_google_v13_end_to_end=passed')
           PY
 
+      - name: Validate Antares publication-date and delivery guards
+        run: |
+          python -m py_compile scripts/janus_antares_guard.py
+          python scripts/janus_antares_guard.py --mode self-test
+
+      - name: Collect Antares official newsroom (independent Janus lane)
+        id: antares_collect
+        continue-on-error: true
+        run: |
+          python scripts/janus_antares_guard.py --mode collect
+          cat upstream/out/janus_antares_status.json >> "$GITHUB_STEP_SUMMARY"
+
       - name: Run all nuclear Janus SMR and gas turbine web watch v13
         run: |
-          python upstream/scripts/janus_watch_v13.py --mode check
+          python scripts/janus_antares_guard.py --mode legacy-check
           cat upstream/out/janus_status_v2.md >> "$GITHUB_STEP_SUMMARY"
           if [ -s upstream/out/janus_errors_v2.log ]; then
             echo '' >> "$GITHUB_STEP_SUMMARY"
@@ -452,3 +465,7 @@ jobs:
             done
             exit 1
           fi
+
+      - name: Send verified Antares events through existing Janus route
+        if: ${{ !cancelled() && github.event_name != 'push' && steps.antares_collect.outcome == 'success' }}
+        run: python scripts/janus_antares_guard.py --mode deliver
