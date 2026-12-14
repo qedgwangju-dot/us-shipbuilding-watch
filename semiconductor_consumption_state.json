@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-14T21:48:39+09:00",
+  "last_run_kst": "2026-12-14T21:48:43+09:00",
   "last_new_count": 4,
-  "last_sent_count": 1,
+  "last_sent_count": 2,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -580,7 +580,8 @@
     "97b576c6e33b2673c0d955639ff26428",
     "53bc513fa5ca234c2011fce9108b36b6",
     "3f527e1f3364186b4e0782ee4c340099",
-    "e9af82dc7497201f93ff4d593201b5ac"
+    "e9af82dc7497201f93ff4d593201b5ac",
+    "6aaba117c0bbec12d889c0b3d8719a68"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -594,7 +595,8 @@
     "https://www.mk.co.kr/news/economy/12229745",
     "https://www.didimkorea.net/news/616184",
     "https://www.newspim.com/news/view/20261210000620",
-    "https://www.dynews.co.kr/news/articleView.html?idxno=878431"
+    "https://www.dynews.co.kr/news/articleView.html?idxno=878431",
+    "https://www.inews365.com/news/article.html?no=947986"
   ],
   "recent_titles": [
     {
@@ -1474,29 +1476,16 @@
       "title_norm": "충북경제 반도체가 생산 이끌고 의약품 식품이 일자리 늘렸다",
       "numbers": [],
       "seen_at": "2026-12-14T21:48:37+09:00"
+    },
+    {
+      "title_norm": "반도체가 키운 충북 제조업 일자리는 의약품 금속가공 식품이 늘렸다",
+      "numbers": [],
+      "seen_at": "2026-12-14T21:48:43+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
-  "pending_items": {
-    "6aaba117c0bbec12d889c0b3d8719a68": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "반도체가 키운 충북 제조업⋯ 일자리는 의약품·금속가공·식품이 늘렸다 - 충북일보",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vblRQckNzQ1pMYlFtM0hISjdmaEZQVDlITjQ3c0VHcVZVZ2lSYVhKeDUzOExYc0tiTW9uNVBRX0JIOHl2c3VEVU1ocXBhTzNUQ0pOaFlnTTBiR0o1T0k3VFdB?oc=5",
-        "source": "충북일보",
-        "pub_kst": "2026-12-14T17:33+09:00",
-        "kind": "news",
-        "key": "6aaba117c0bbec12d889c0b3d8719a68"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-14T21:48:39+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.inews365.com/news/article.html?no=947986",
-      "message_sha256": "d325833e6275ebe42cea68bab41a06a0051d59923b74a3fa9f635adb84fe1315",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    }
-  },
+  "last_outcome": "complete",
+  "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1549,11 +1538,19 @@
       "delivery_format": "image",
       "payload_sha256": "e7e74a880de1a2ec6dad385cebb91d68a5ce1e22676eb20f7e72023fc39d6ebe",
       "checkpoint_commit": "e0039a635864a72419f1c7128a93b77d7dea9355"
+    },
+    "6aaba117c0bbec12d889c0b3d8719a68": {
+      "message_id": 320,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-14T21:48:43+09:00",
+      "delivery_format": "image",
+      "payload_sha256": "d325833e6275ebe42cea68bab41a06a0051d59923b74a3fa9f635adb84fe1315",
+      "checkpoint_commit": "6b51a7ba93c02474041a50bee38c3b280e6e92e7"
     }
   },
   "last_candidate_count": 4,
-  "last_send_attempt_count": 1,
-  "last_pending_count": 1,
+  "last_send_attempt_count": 2,
+  "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
     "53bc513fa5ca234c2011fce9108b36b6": {
@@ -1567,11 +1564,8 @@
       "message_id": 319
     },
     "6aaba117c0bbec12d889c0b3d8719a68": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.inews365.com/news/article.html?no=947986",
-      "message_sha256": "d325833e6275ebe42cea68bab41a06a0051d59923b74a3fa9f635adb84fe1315",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 320
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
