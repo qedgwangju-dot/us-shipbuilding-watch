@@ -27,6 +27,7 @@ CANDIDATES = OUT / "janus_antares_candidates.json"
 STATUS = OUT / "janus_antares_status.json"
 LEDGER = ROOT / "nuclear_janus_antares_delivery.json"
 NEWSROOM = "https://www.antaresindustries.com/newsroom"
+NEWSROOM_FALLBACKS = ("https://antaresindustries.com/updates", "https://www.antaresindustries.com/updates", "https://antaresindustries.com/newsroom")
 HOSTS = {"antaresindustries.com", "www.antaresindustries.com"}
 UTC = dt.timezone.utc
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -129,12 +130,13 @@ def published_date(soup, listing_date=None):
     return day or listing_date
 
 
-def listing_items(raw):
+def listing_items(raw, source_url=NEWSROOM):
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(raw, "html.parser")
     rows = {}
     for a in soup.find_all("a", href=True):
-        slug = slug_for(urllib.parse.urljoin(NEWSROOM + "/", a["href"]))
+        target = urllib.parse.urljoin(source_url.rstrip("/") + "/", a["href"])
+        slug = slug_for(target)
         if not slug:
             continue
         day = None
@@ -153,7 +155,7 @@ def listing_items(raw):
         existing = rows.get(slug)
         if existing and day and existing["day"] and existing["day"] != day:
             raise ValueError("conflicting duplicate publication cards")
-        rows[slug] = {"url": canonical(slug), "day": day or (existing or {}).get("day"),
+        rows[slug] = {"url": target, "day": day or (existing or {}).get("day"),
                       "title": a.get_text(" ", strip=True)}
     if not rows:
         raise ValueError("official newsroom contains no article links")
@@ -168,6 +170,31 @@ def fetch(url):
     if final.hostname not in HOSTS or not r.text.strip():
         raise ValueError("unexpected official source response")
     return r.text
+
+
+def fetch_listing():
+    errors=[]
+    for url in (NEWSROOM, *NEWSROOM_FALLBACKS):
+        try:
+            rows=listing_items(fetch(url),url)
+            print("antares_official_listing_verified="+url+" articles="+str(len(rows)))
+            return rows
+        except Exception as exc:
+            errors.append(f"{url}: {type(exc).__name__}: {str(exc)[:160]}")
+    raise RuntimeError(" | ".join(errors))
+
+
+def fetch_detail(slug,row):
+    errors=[]
+    for url in dict.fromkeys((canonical(slug), row["url"], "https://antaresindustries.com/updates/"+slug,
+                              "https://www.antaresindustries.com/updates/"+slug)):
+        try:
+            value=detail(slug,row,fetch(url))
+            value["url"]=url
+            return value
+        except Exception as exc:
+            errors.append(f"{url}: {type(exc).__name__}: {str(exc)[:120]}")
+    raise RuntimeError(" | ".join(errors))
 
 
 def detail(slug, row, raw):
@@ -298,7 +325,7 @@ def collect():
     st = state()
     result = {"candidates":[], "historical":{}, "errors":[], "source_status":"unknown"}
     try:
-        rows = listing_items(fetch(NEWSROOM))
+        rows = fetch_listing()
         result["source_status"] = "checked"
         for slug, row in rows.items():
             if slug in st["events"] or slug in st["pending"]:
@@ -312,7 +339,7 @@ def collect():
                 result["historical"][slug] = {"published":row["day"].isoformat(),"status":"historical_baseline_not_delivery"}
                 continue
             try:
-                article = detail(slug,row,fetch(row["url"]))
+                article = fetch_detail(slug,row)
                 if dt.date.fromisoformat(article["day"]) <= BASELINE:
                     result["historical"][slug] = {"published":article["day"],"status":"historical_baseline_not_delivery"}
                     continue
@@ -327,6 +354,8 @@ def collect():
             result["source_status"]="partial"
     except Exception as exc:
         result["errors"].append({"source":"Antares official newsroom","reason":str(exc)[:200]})
+    for error in result["errors"]:
+        print("antares_source_error="+json.dumps(error,ensure_ascii=False))
     result["candidates"].sort(key=lambda x:(x["published"],x["slug"]))
     save(CANDIDATES,result)
     save(STATUS,{"source_status":result["source_status"],"historical":len(result["historical"]),
@@ -343,7 +372,9 @@ def legacy_check():
     base=j13.j2.base
     for src in base.SOURCES:
         if src.get("name")=="Antares Nuclear 업데이트":
-            src["url"]=NEWSROOM
+            # Retain the previously operational legacy listing URL for base
+            # health counts. Antares-only collection tries current and legacy URLs.
+            pass
     prev=base.extract_items
     def extract(source, page):
         # The dedicated Antares branch owns official Antares URLs only.
