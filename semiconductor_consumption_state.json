@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-14T21:48:43+09:00",
+  "last_run_kst": "2026-12-15T19:22:42+09:00",
   "last_new_count": 4,
-  "last_sent_count": 2,
+  "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -581,7 +581,10 @@
     "53bc513fa5ca234c2011fce9108b36b6",
     "3f527e1f3364186b4e0782ee4c340099",
     "e9af82dc7497201f93ff4d593201b5ac",
-    "6aaba117c0bbec12d889c0b3d8719a68"
+    "6aaba117c0bbec12d889c0b3d8719a68",
+    "743df83e0f13ce66f74d3be7eb969e64",
+    "685384a6f739572eeeffc52eea3b0247",
+    "d44aff404c0edd1de952665ccd255d9e"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1484,8 +1487,26 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
-  "pending_items": {},
+  "last_outcome": "in_progress",
+  "pending_items": {
+    "3b77da5216bbf6496a6ee9c217a7498f": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "[AMRO 진단 ③소비] 반도체 호황에도 내수 부진…가계소비 왜 더딘가 - 파이낸셜투데이",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0QUlHR0k4cWVqbDd1VFVLNUxTVjI5MEY3SjF0dndpbXVWMzd0eXk0NjBqU0hQU19UY010Ni1XY3h0Tng3NF9BUW1iRGVLZERQQ0czdV91OU9BMlBOcDk2cVB2NnFYdGpVenBr0gFuQVVfeXFMUDU1bEMtYS1FVk9RallSdEYwZjh3NEVGS2ROdXR6S0tLamttY3FkODdtc05teXZDenNYaGNBRmdleTR4RkNUenpoOVFDU2IwZGdIWkZpQk5BVVUzT1Zib3p5MEt4MEgtNGY5U2xaVnc?oc=5",
+        "source": "파이낸셜투데이",
+        "pub_kst": "2026-12-15T10:05+09:00",
+        "kind": "news",
+        "key": "3b77da5216bbf6496a6ee9c217a7498f"
+      },
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-15T19:22:42+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.ftoday.co.kr/news/articleView.html?idxno=372049",
+      "message_sha256": "1d32432227bbafda07ffb77102a15ded34d8d3f9282a4a0ae9d6f284d6a41f82",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    }
+  },
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1549,23 +1570,25 @@
     }
   },
   "last_candidate_count": 4,
-  "last_send_attempt_count": 2,
-  "last_pending_count": 0,
+  "last_send_attempt_count": 0,
+  "last_pending_count": 1,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "53bc513fa5ca234c2011fce9108b36b6": {
+    "743df83e0f13ce66f74d3be7eb969e64": {
       "status": "suppressed_stale"
     },
-    "3f527e1f3364186b4e0782ee4c340099": {
+    "685384a6f739572eeeffc52eea3b0247": {
       "status": "historical_gap_review"
     },
-    "e9af82dc7497201f93ff4d593201b5ac": {
-      "status": "delivery_confirmed",
-      "message_id": 319
+    "d44aff404c0edd1de952665ccd255d9e": {
+      "status": "historical_gap_review"
     },
-    "6aaba117c0bbec12d889c0b3d8719a68": {
-      "status": "delivery_confirmed",
-      "message_id": 320
+    "3b77da5216bbf6496a6ee9c217a7498f": {
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.ftoday.co.kr/news/articleView.html?idxno=372049",
+      "message_sha256": "1d32432227bbafda07ffb77102a15ded34d8d3f9282a4a0ae9d6f284d6a41f82",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -2045,9 +2068,31 @@
         "key": "3f527e1f3364186b4e0782ee4c340099"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "685384a6f739572eeeffc52eea3b0247": {
+      "item": {
+        "title": "한국은행 이슈노트 \"반도체 호황 시차 두고 내수 뒷받침할 것\" - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxNGc1NzVVamJZOXNub3pqX1FZUFhJQ0I1U0NhalE2UTE1Q3NiU2NTUzl6dEx3LWlEVlRrM1lNMFU0dUtiWFBfcHZQVjc0LU5VcURSTnJIX3RZVkdhT0kyMTR3c0d6VkJZWHpDbGN0bHlXT0xJ0gF0QVVfeXFMTjZDT3AzSmJBWlE3dnIyTlhOVl9Id3Z4TE9lM0VQVTktOWRfMmtDbzRFbzRPWWJ1VThmT0g2Z2lDc0QzMUpxTmpzTk5kTV9JaGJJcFJ4N3d3VVVGTXdmUmd0eDZUZXlIUllnSFdveUl5aDBpUS0?oc=5",
+        "source": "MBC 뉴스",
+        "pub_kst": "2026-11-29T17:00+09:00",
+        "kind": "news",
+        "key": "685384a6f739572eeeffc52eea3b0247"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "d44aff404c0edd1de952665ccd255d9e": {
+      "item": {
+        "title": "AI가 끌어올린 한국 경제…반도체 호황에도 소비·상권 회복은 더뎌 - 유스연합",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rZkFIYWNlN0w1dlJIc0FUZlp4Z1ZCWFk2cjlrcTZydHNMeVViN0FhdFJGMHFYdUl4STVmS2xsWkdXQUhDbDJubzhULTlqUm8tQzNR?oc=5",
+        "source": "유스연합",
+        "pub_kst": "2026-12-09T12:58+09:00",
+        "kind": "news",
+        "key": "d44aff404c0edd1de952665ccd255d9e"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-14T21:48:31+09:00",
+  "last_successful_collection_kst": "2026-12-15T19:22:40+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
