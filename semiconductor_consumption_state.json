@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-15T19:22:42+09:00",
+  "last_run_kst": "2026-12-15T19:22:47+09:00",
   "last_new_count": 4,
-  "last_sent_count": 0,
+  "last_sent_count": 1,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -584,7 +584,8 @@
     "6aaba117c0bbec12d889c0b3d8719a68",
     "743df83e0f13ce66f74d3be7eb969e64",
     "685384a6f739572eeeffc52eea3b0247",
-    "d44aff404c0edd1de952665ccd255d9e"
+    "d44aff404c0edd1de952665ccd255d9e",
+    "3b77da5216bbf6496a6ee9c217a7498f"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -599,7 +600,8 @@
     "https://www.didimkorea.net/news/616184",
     "https://www.newspim.com/news/view/20261210000620",
     "https://www.dynews.co.kr/news/articleView.html?idxno=878431",
-    "https://www.inews365.com/news/article.html?no=947986"
+    "https://www.inews365.com/news/article.html?no=947986",
+    "https://www.ftoday.co.kr/news/articleView.html?idxno=372049"
   ],
   "recent_titles": [
     {
@@ -1484,29 +1486,16 @@
       "title_norm": "반도체가 키운 충북 제조업 일자리는 의약품 금속가공 식품이 늘렸다",
       "numbers": [],
       "seen_at": "2026-12-14T21:48:43+09:00"
+    },
+    {
+      "title_norm": "반도체 호황에도 내수 부진 가계소비 왜 더딘가",
+      "numbers": [],
+      "seen_at": "2026-12-15T19:22:47+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
-  "pending_items": {
-    "3b77da5216bbf6496a6ee9c217a7498f": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "[AMRO 진단 ③소비] 반도체 호황에도 내수 부진…가계소비 왜 더딘가 - 파이낸셜투데이",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0QUlHR0k4cWVqbDd1VFVLNUxTVjI5MEY3SjF0dndpbXVWMzd0eXk0NjBqU0hQU19UY010Ni1XY3h0Tng3NF9BUW1iRGVLZERQQ0czdV91OU9BMlBOcDk2cVB2NnFYdGpVenBr0gFuQVVfeXFMUDU1bEMtYS1FVk9RallSdEYwZjh3NEVGS2ROdXR6S0tLamttY3FkODdtc05teXZDenNYaGNBRmdleTR4RkNUenpoOVFDU2IwZGdIWkZpQk5BVVUzT1Zib3p5MEt4MEgtNGY5U2xaVnc?oc=5",
-        "source": "파이낸셜투데이",
-        "pub_kst": "2026-12-15T10:05+09:00",
-        "kind": "news",
-        "key": "3b77da5216bbf6496a6ee9c217a7498f"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-15T19:22:42+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.ftoday.co.kr/news/articleView.html?idxno=372049",
-      "message_sha256": "1d32432227bbafda07ffb77102a15ded34d8d3f9282a4a0ae9d6f284d6a41f82",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    }
-  },
+  "last_outcome": "complete",
+  "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1567,11 +1556,19 @@
       "delivery_format": "image",
       "payload_sha256": "d325833e6275ebe42cea68bab41a06a0051d59923b74a3fa9f635adb84fe1315",
       "checkpoint_commit": "6b51a7ba93c02474041a50bee38c3b280e6e92e7"
+    },
+    "3b77da5216bbf6496a6ee9c217a7498f": {
+      "message_id": 321,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-15T19:22:47+09:00",
+      "delivery_format": "image",
+      "payload_sha256": "1d32432227bbafda07ffb77102a15ded34d8d3f9282a4a0ae9d6f284d6a41f82",
+      "checkpoint_commit": "d161e8ac58d130b96edea113661a6d55895ed538"
     }
   },
   "last_candidate_count": 4,
-  "last_send_attempt_count": 0,
-  "last_pending_count": 1,
+  "last_send_attempt_count": 1,
+  "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
     "743df83e0f13ce66f74d3be7eb969e64": {
@@ -1584,11 +1581,8 @@
       "status": "historical_gap_review"
     },
     "3b77da5216bbf6496a6ee9c217a7498f": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.ftoday.co.kr/news/articleView.html?idxno=372049",
-      "message_sha256": "1d32432227bbafda07ffb77102a15ded34d8d3f9282a4a0ae9d6f284d6a41f82",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 321
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
