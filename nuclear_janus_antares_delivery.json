@@ -1,0 +1,58 @@
+{
+  "events": {
+    "antares-and-centrus-sign-multi-year-haleu-supply-contract": {
+      "prior_user_reported_batch": true,
+      "published": "2026-09-17",
+      "status": "historical_baseline_not_delivery"
+    },
+    "antares-announces-multi-year-triso-fuel-supply-agreement-with-standard-nuclear": {
+      "prior_user_reported_batch": true,
+      "published": "2026-08-27",
+      "status": "historical_baseline_not_delivery"
+    },
+    "antares-awarded-army-janus-agreement-at-fort-bragg": {
+      "prior_user_reported_batch": true,
+      "published": "2026-08-26",
+      "status": "historical_baseline_not_delivery"
+    },
+    "antares-puts-race-proven-power-electronics-inside-nuclear-reactor": {
+      "published": "2026-09-01",
+      "status": "historical_baseline_not_delivery"
+    },
+    "antares-raises-470m-series-c-to-deploy-nuclear-microreactors-for-critical-missions": {
+      "prior_user_reported_batch": true,
+      "published": "2026-07-27",
+      "status": "historical_baseline_not_delivery"
+    },
+    "antares-selected-for-161m-strategic-breakthrough-award-to-demonstrate-space-reactor": {
+      "published": "2026-09-11",
+      "status": "historical_baseline_not_delivery"
+    },
+    "antares-selected-for-nuclear-energy-launch-pad": {
+      "published": "2026-08-28",
+      "status": "historical_baseline_not_delivery"
+    },
+    "bwxt-fuel-agreement": {
+      "prior_user_reported_batch": true,
+      "published": "2026-10-27",
+      "status": "historical_baseline_not_delivery"
+    },
+    "converdyn-agreement": {
+      "prior_user_reported_batch": true,
+      "published": "2026-12-02",
+      "status": "historical_baseline_not_delivery"
+    },
+    "dr-rian-bahran-joins-antares-as-chief-nuclear-officer": {
+      "published": "2026-07-28",
+      "status": "historical_baseline_not_delivery"
+    },
+    "roadmap-update-jordan": {
+      "prior_user_reported_batch": false,
+      "published": "2026-11-06",
+      "status": "historical_baseline_not_delivery"
+    }
+  },
+  "last_source_success": null,
+  "pending": {},
+  "version": 1
+}
