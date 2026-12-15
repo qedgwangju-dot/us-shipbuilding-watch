@@ -1,61 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "spr:news:spr_article_2bf2d9ada21af7476e83552d": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_2bf2d9ada21af7476e83552d",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "2bf2d9ada21af7476e83552d",
-          "title": "Eni and Repsol will invest $2 billion in Venezuela - Inspenet",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkaFRQUndVYXp0YWJjLU53Q0tVTkgxMjVhc2xXLVlNbFRnNmc0bEhDc2xGRWJfeGlPQ1Jjc2JaMTJ5VDlUMXBRcXNVMklULTFEczZKUUhBektxdzc1MGVObGRlVi1VNkdaVGU5QkQ5b3Z6SVJqUmt6V0FEYw?oc=5",
-          "source": "Inspenet",
-          "source_url": "https://inspenet.com",
-          "pub_kst": "2026-11-26T17:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-16T07:04:49+09:00",
-      "attempts": 0
-    },
-    "spr:news:spr_article_d26bbfd2cf1251bda65d014f": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_d26bbfd2cf1251bda65d014f",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "d26bbfd2cf1251bda65d014f",
-          "title": "Chevron to invest over $7 bn in Venezuela, targets twofold rise in oil output - The Tribune",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVkVEQ2VQVElyZFJrMU85azdEOVlmYjVEanRRdlJKRzI1QThoQWdKZEpOMVBMVGdMVVVzV2M2MXBKVldoT1hQSzJMQ0dyWUp3Z1VHVmlyMUZMZVJJckV0enluQW9jSU9CRV9Ialc4M1JPZmNyOHhWem9yVllwS3R5bFU3TWw0dmlkcFRXZ3JET2lZdmpVeFpDMjZPNkY5Q25QNHpNZThrOEc4bGFtbUs2MFkxUkwxLW55bkhZ0gG_AUFVX3lxTE5hYi1ibUVhYmhhQmMyNUZ3SHdTdm9yYVRtVWo3NzJvUHY0U3oxdXVHT2dLVHVSTGVNb1hieWp2MkdGN0J2OWZKOTNJS255RzY5TjN2LTdqQkpseG1DQmswMTdXV3Z3Z1RuZHFiTktnWXlWZlBKLTVLY09qRUxtY1lRTEdXeFZRMm1ZWkhIaEJuWEQ5Sm51WURqVzVWR3hUMk5LTmJpODVLX0dtbFpzRDlOVE1oMTdGbC1YZjc3SlBF?oc=5",
-          "source": "The Tribune",
-          "source_url": "https://www.tribuneindia.com",
-          "pub_kst": "2026-09-02T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-16T07:04:49+09:00",
-      "attempts": 0
-    },
-    "spr:news:spr_article_31fe2eb02b4e28ebfc63c417": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_31fe2eb02b4e28ebfc63c417",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "31fe2eb02b4e28ebfc63c417",
-          "title": "Agreement between the Department of Energy of the United States of America and the Ministry of Energy and Mines of the Republic of Venezuela in the Field of Energy Research and Development - Department of Energy (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jS2N5VDJlcmIxVHhNSVI3ekw2OTZEc3gwSWtpMGV6RldUVlJVeHcyb0E4ckQ2NDN1UlEwSV91RlB0NFpBLUE0a3dWZw?oc=5",
-          "source": "Department of Energy (.gov)",
-          "source_url": "https://www.energy.gov",
-          "pub_kst": "2022-04-18T13:02+09:00"
-        }
-      ],
-      "queued_at": "2026-12-16T07:04:49+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3728,6 +3673,30 @@
       "at": "2026-12-16T07:04:43+09:00",
       "ids": [
         "3e0298056a550ce0afec0434"
+      ]
+    },
+    {
+      "key": "spr:news:spr_article_2bf2d9ada21af7476e83552d",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-16T07:04:51+09:00",
+      "ids": [
+        "2bf2d9ada21af7476e83552d"
+      ]
+    },
+    {
+      "key": "spr:news:spr_article_d26bbfd2cf1251bda65d014f",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-16T07:04:51+09:00",
+      "ids": [
+        "d26bbfd2cf1251bda65d014f"
+      ]
+    },
+    {
+      "key": "spr:news:spr_article_31fe2eb02b4e28ebfc63c417",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-16T07:04:51+09:00",
+      "ids": [
+        "31fe2eb02b4e28ebfc63c417"
       ]
     }
   ],
