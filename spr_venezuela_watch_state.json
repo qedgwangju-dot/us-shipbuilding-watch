@@ -529,9 +529,9 @@
     "f78011ea0a21211711db4d68"
   ],
   "spr": {
-    "date": "2026-12-04",
-    "value_kbbl": 267072,
-    "prev_kbbl": 270458,
+    "date": "2026-12-11",
+    "value_kbbl": 263108,
+    "prev_kbbl": 267072,
     "source": "https://www.eia.gov/dnav/pet/PET_STOC_WSTK_A_EPC0_SAS_MBBL_W.htm"
   },
   "venezuela_imports": {
