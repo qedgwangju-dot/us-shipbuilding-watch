@@ -1,6 +1,6 @@
 {
   "bootstrap_sent": true,
-  "energy_checked_kst": "2026-12-16T16:42:20+09:00",
+  "energy_checked_kst": "2026-12-17T03:25:54+09:00",
   "energy_source_health": {
     "Jij": {
       "coverage": "candidates_found",
@@ -27,10 +27,8 @@
       "unverified_articles": 0
     },
     "Quantinuum": {
-      "coverage": "zero_candidate_coverage_unverified",
-      "index": "ok",
-      "links": 0,
-      "unverified_articles": 0
+      "error": "HTTPError",
+      "index": "failed"
     }
   },
   "events": [
@@ -43,7 +41,7 @@
     "IonQ|정부 기술검증·계약|darpa|qbi-stage-c-2026-10-07"
   ],
   "initialized": true,
-  "last_checked_kst": "2026-12-16T16:42:08+09:00",
+  "last_checked_kst": "2026-12-17T03:25:48+09:00",
   "retry_candidates": [
     {
       "origin": "official",
@@ -68,6 +66,14 @@
       "summary": "",
       "title": "Manufacturing & Logistics Optimize operations across production and supply chains",
       "url": "https://www.dwavequantum.com/solutions/industry/manufacturing-logistics"
+    },
+    {
+      "origin": "official",
+      "published": "",
+      "source": "D-Wave 공식 뉴스",
+      "summary": "",
+      "title": "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer December 16, 2026",
+      "url": "https://www.dwavequantum.com/news/quantumct-enters-15m-purchase-agreement-d-wave-gate-model-quantum-computer"
     }
   ],
   "sources": {
@@ -77,6 +83,7 @@
       "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-partners-with-university-of-arkansas-to-establish-quantum-supply-chain-initiative",
       "https://www.dwavequantum.com/get-started-with-d-wave",
       "https://www.dwavequantum.com/news/d-wave-delivers-italy-s-first-annealing-quantum-computer",
+      "https://www.dwavequantum.com/news/quantumct-enters-15m-purchase-agreement-d-wave-gate-model-quantum-computer",
       "https://www.dwavequantum.com/solutions/industry/manufacturing-logistics"
     ],
     "IBM 연구·혁신 공식 뉴스": [
