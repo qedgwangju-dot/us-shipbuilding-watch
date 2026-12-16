@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "initialized_at": "2026-08-28T03:59:39+00:00",
-  "last_checked_at": "2026-12-16T11:18:21+00:00",
+  "last_checked_at": "2026-12-16T20:20:47+00:00",
   "seen": [
     "0249bb5d136ff8b38e08f030d8c54a879ebef62948e8a7446153e8f0a241b247",
     "0cbdeb97e5f6a0643f5061d952ef45c7ab4c8d5a6e008885db6ef9ecf3b75413",
@@ -373,13 +373,15 @@
     "d42ab292fc571598b7f2351e1a621053e1dd9588aa6dea7266cc3f6be604be55",
     "fe1ddea8993ca44592f1d119a541e9a995589a254a6903f9c4b7c8e152439fa8",
     "2f43454015af1c867d6f075e3ac0862bc4133a0ba199ad301d9af04c87a040e4",
-    "a396d4c8fc0194b5ed6039683fe3cb48233620d48bffca1e88ed47bdcdb630a8"
+    "a396d4c8fc0194b5ed6039683fe3cb48233620d48bffca1e88ed47bdcdb630a8",
+    "81f988dc5d2ff0d81525bca05ad88167016e20ba674c4be0c83d2f21a4769868",
+    "c841ff9325594f4afca756cd3c4574895d0be2fb2f7369206a465e0c9096d535",
+    "ea6b77ee22c627abf0e4e40f9f34be4a433a0d1c4d4d9001cb7dc041e2096a93"
   ],
   "facts": {
     "미 육군 Janus 계약 발표": {
       "금액": [
-        "$2.2 billion",
-        "$3.1 Million"
+        "$2.2 billion"
       ],
       "물량": [
         "more than 20 total nuclear microreactors"
@@ -399,5 +401,5 @@
     }
   },
   "source_count": 53,
-  "sources_ok": 45
+  "sources_ok": 49
 }
