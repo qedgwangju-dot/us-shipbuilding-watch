@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-17T00:43:32+09:00",
-  "last_new_count": 0,
+  "last_run_kst": "2026-12-17T07:47:47+09:00",
+  "last_new_count": 2,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -587,7 +587,9 @@
     "d44aff404c0edd1de952665ccd255d9e",
     "3b77da5216bbf6496a6ee9c217a7498f",
     "1b5bff3a3993ffd2bb8a5a7a16dc7014",
-    "e40618b6761b9dc02888a74de8e3f495"
+    "e40618b6761b9dc02888a74de8e3f495",
+    "0eebe2625054cff031c67d00093b2cb5",
+    "98564fe7550ea4d9797f5f8809cf0d18"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1568,11 +1570,18 @@
       "checkpoint_commit": "d161e8ac58d130b96edea113661a6d55895ed538"
     }
   },
-  "last_candidate_count": 0,
+  "last_candidate_count": 2,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
-  "last_item_outcomes": {},
+  "last_item_outcomes": {
+    "0eebe2625054cff031c67d00093b2cb5": {
+      "status": "historical_gap_review"
+    },
+    "98564fe7550ea4d9797f5f8809cf0d18": {
+      "status": "historical_gap_review"
+    }
+  },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
   "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
@@ -2083,9 +2092,31 @@
         "key": "e40618b6761b9dc02888a74de8e3f495"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "0eebe2625054cff031c67d00093b2cb5": {
+      "item": {
+        "title": "반도체 호황이 만든 초과 부가가치 576조… 가계 몫은 7% - IT조선",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xVldxZTRwZ1o2NVpEeGxmVjRHUHZReHJ0VHJBdzlpcUVfWWlSaVYxVUhUUFprSlF6ektpa3hfSFl2S3lNbUhVN25US0s4NE94UURkU3VtNUlUUWpkSzFMVWZxSkM5bXd0SDFubTdQU0HSAXRBVV95cUxPQ0xrUGx1bVkxd1UxajV0dEN3S01vUHZxal9RdndtRUR0ejlRbGhVZUxMU25kMy1Td0lnNzhQdVRTdUVhY0l4UzFBektISUdHX0FoOGprZndlSWFEQmFITkd2aC1GWUNrcTU0eGhOLXVFNGRvMw?oc=5",
+        "source": "IT조선",
+        "pub_kst": "2026-11-29T17:00+09:00",
+        "kind": "news",
+        "key": "0eebe2625054cff031c67d00093b2cb5"
+      },
+      "reason": "historical_gap_delivery_unverified"
+    },
+    "98564fe7550ea4d9797f5f8809cf0d18": {
+      "item": {
+        "title": "한은, 반도체 초과이익 576조원 분석…가계 몫 7% 그쳐 - 한국소비자경제",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3NW5CdWRPb1lhdmdlalVjWFNDU2VRZF9ENmVuOHdfU0pkYXQ5VGVncHhBb25wOG9IQjFQS2lkZF9GTXFVS3daVHRmLUdFYVBJQmxKRHBib3BoME1tNUVpTTQxLWt0a2N1YUl30gFvQVVfeXFMUEdwR2pROFBRaDNPN3lVNDNIQ2pSb20tMlVUVnNMbEQwVW9zXzJpcU15ZTN4eHJxM29VX2ZlTGVjSmJpbDI0bEtjdUFJRGdEOWhmcUk3MERFVVlvMFhmNVg5clZWQUJuZTgtbDdQbkRZ?oc=5",
+        "source": "한국소비자경제",
+        "pub_kst": "2026-12-01T19:00+09:00",
+        "kind": "news",
+        "key": "98564fe7550ea4d9797f5f8809cf0d18"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-17T00:43:32+09:00",
+  "last_successful_collection_kst": "2026-12-17T07:47:47+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
