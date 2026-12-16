@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-15T19:22:47+09:00",
-  "last_new_count": 4,
-  "last_sent_count": 1,
+  "last_run_kst": "2026-12-16T13:49:26+09:00",
+  "last_new_count": 2,
+  "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -585,7 +585,9 @@
     "743df83e0f13ce66f74d3be7eb969e64",
     "685384a6f739572eeeffc52eea3b0247",
     "d44aff404c0edd1de952665ccd255d9e",
-    "3b77da5216bbf6496a6ee9c217a7498f"
+    "3b77da5216bbf6496a6ee9c217a7498f",
+    "1b5bff3a3993ffd2bb8a5a7a16dc7014",
+    "e40618b6761b9dc02888a74de8e3f495"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1566,23 +1568,16 @@
       "checkpoint_commit": "d161e8ac58d130b96edea113661a6d55895ed538"
     }
   },
-  "last_candidate_count": 4,
-  "last_send_attempt_count": 1,
+  "last_candidate_count": 2,
+  "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "743df83e0f13ce66f74d3be7eb969e64": {
+    "1b5bff3a3993ffd2bb8a5a7a16dc7014": {
       "status": "suppressed_stale"
     },
-    "685384a6f739572eeeffc52eea3b0247": {
+    "e40618b6761b9dc02888a74de8e3f495": {
       "status": "historical_gap_review"
-    },
-    "d44aff404c0edd1de952665ccd255d9e": {
-      "status": "historical_gap_review"
-    },
-    "3b77da5216bbf6496a6ee9c217a7498f": {
-      "status": "delivery_confirmed",
-      "message_id": 321
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -2084,9 +2079,20 @@
         "key": "d44aff404c0edd1de952665ccd255d9e"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "e40618b6761b9dc02888a74de8e3f495": {
+      "item": {
+        "title": "한은 \"반도체 호황, 내년 소비로 확산\"…삼성·하이닉스 성과급 60조원 전망 - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ET3FRTGNJR0FES2pJWncwVXk4NU5Md29pZmVGUGRhSk84cjZQU09TRVo0R25CX21ITWRxeFJEX05GdGxlNFM5cGFoN0pab212TllUbTBJSk1DRlc3?oc=5",
+        "source": "뉴스핌",
+        "pub_kst": "2026-10-22T16:00+09:00",
+        "kind": "news",
+        "key": "e40618b6761b9dc02888a74de8e3f495"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-15T19:22:40+09:00",
+  "last_successful_collection_kst": "2026-12-16T13:49:26+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
