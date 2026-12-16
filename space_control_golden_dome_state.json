@@ -52,7 +52,7 @@
     }
   },
   "initialized": true,
-  "last_checked_kst": "2026-12-17T00:17:04+09:00",
+  "last_checked_kst": "2026-12-17T07:41:53+09:00",
   "semantic_keys": [
     "2024-06-28|space_control||is there a path to counter russia s space weapons aerospace security",
     "2025-07-25|sbi||pentagon eyes industry collaboration to accelerate golden dome s space based interceptor development executivegov",
@@ -115,12 +115,12 @@
       "status": "retrieved"
     },
     "Space-Based AMTI 감시::30b03428": {
-      "candidates": 8,
+      "candidates": 7,
       "status": "retrieved"
     },
     "미 공군 공식 뉴스": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 0,
+      "status": "zero_extraction_unverified"
     },
     "미 우주개발청": {
       "candidates": 1,
@@ -135,7 +135,7 @@
       "status": "zero_extraction_unverified"
     },
     "우주통제·대우주 감시::d6a8a393": {
-      "candidates": 48,
+      "candidates": 45,
       "status": "retrieved"
     }
   },
@@ -225,6 +225,7 @@
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUxnT29MdHJpN3RKUzhkbjIybTFHNUdGQllQaGpxWWtOd09wWTZZN1laYkszcjZndHlxMjJKRG5BZHFuVWhJXzU4dzBXXzRYRGlZYldoaU9yZGdfYzBXMjdMbXBoeWVlcXNYbzhfbnU3RHF0SHlzVHFma3ZHVHZMb0RteUw5aVJ6UDBkZE5aVVBxTG5uQ1BEOV9XSS1zeS01X2pqZGdDeHpUdw",
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORk9qTHJJUk00Nm5HZ0ktOVd5RlQxdHFWZmM5empwRWRKYnkzWldnc01qUUNmdXJ1d04ySlVLYW8wN25ZN2RkcWRQQ3BOTS1hbzNuZHBjeUxTemM1T21vbHlqcENwbzQtX2MxaFNZb2RtZjBDSm5ZcC1teTZLcHJGc0RVVWYydXlablFZWmp1XzdHSjI0YkNWUEhTMDZzSUdvWlBsTmhQUmREdw",
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3N3QzZ5M2EtV3VZZC1lcks4LTNkOGhLaTctc2xuZXkwMm1nM1kyXzlzM19KU1AzaG9MdXNRTUF4TTBGcVIxVXJFcGdtbDNHVk9tTkV2ejB3Uy1mSEF4TFBqcDJUWm84dmdCRk4zMHZpdUFPUWRZZTVjTWhuMzAwQWdUZWRjcTA3bmlTVHlqM3cxRS00U0NIY2NKU2VBRVdvSXpZRVRzSW9MQQ",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHQ0c2VhNDdrbnJwcDN3VHBSUzZIYkNSY0FwSzlkU0V4eDdGYmVTRUhYQW5CbVpvUU1EeTBlMDE0aERNdEY0RHoxbG1SM1ZmRjd1UWZTOVFCeXVTcW5VYW5BSXJ1X25CZ0RNSGdGV0lJRkdWUWNWRjVwV2oxRXRRWm1udzdHM2JIVXZ3dzZ0Z0V5eHE4eEw0d08xdlN1UnJPdUNKXzhsd2tWZ9IBrwFBVV95cUxPaEFUVC1Kam1sWjZMSjMzYjVfdXd5OW9DMF9IR0JHNFVldUtYY0FlY2duUVdaUmJCM2dRM3RMOTJ4TWEzTHdXWXRUU0NNaVA2aFZxdEtGaXNzYjBRV2M4c2xCc3d4Qm1mLTN0M3Q5RFEwNl9OOXM2bkZpaU11TmpvbEVDTEljVzBGWXRoRGJaSnRmTUU3Si1HNTBlMkt0dHcwWUlvN3RsaUl0bW43Wk1z",
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHQ0c2VhNDdrbnJwcDN3VHBSUzZIYkNSY0FwSzlkU0V4eDdGYmVTRUhYQW5CbVpvUU1EeTBlMDE0aERNdEY0RHoxbG1SM1ZmRjd1UWZTOVFCeXVTcW5VYW5BSXJ1X25CZ0RNSGdGV0lJRkdWUWNWRjVwV2oxRXRRWm1udzdHM2JIVXZ3dzZ0Z0V5eHE4eEw0d08xdlN1UnJPdUNKXzhsd2tWZw",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFBYZnFEbXI0blZROHl1dzN3N2k4OEM3MmFNNVF0WjNCZ2VRR2lRdTZMaExnanZ5U3hWM0dYTWNPZ2pMUG05MzBOdHp2amY0SzQydUs3a05PbzRwLUNSRUpzblUzSG9LTXVHMWdWRUtVa3hCajhQbFcwR3lZWF9HWkdQcHRpQlhoalZFRzhRSEoxaFNiZUNfS0xOSG5KWVoxS1BweXJPLU9wbE0",
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXB4ZXdTSHlDdm9EbXZyZWJwd3Zyemo0MUVrdVJFLXBMeEtoVm1CYkw3d1RLWHdRbDNuNkduRWEwbThLY081VnpXR0V3ejlmX1FyYm1fbWl5UmdHWXl1QmIydUNNalVfWERHaVZ0SGJ1OE1nSFdvUDdENUNpUVNLMDRlOTVLSjBudjBuU20xTkhTaklIRDFNaGxrSlA4S0pwOFM5ZnVNVi11Z05N",
