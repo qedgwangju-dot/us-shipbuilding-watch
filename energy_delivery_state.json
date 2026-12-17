@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:refinery_article_0b649a071f6469ba355911d4": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_0b649a071f6469ba355911d4",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "0b649a071f6469ba355911d4",
+          "title": "Biden's EPA denies 31 small refinery waivers - Farm Progress",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNG9nOUQ2M2syTlJDNmtwNHZiXzFjWnpsZ3JYWmh2M1B2SVFFWTY1bVVLdjA1eHEtUkVQSXF5Z29EZjF3UW5SbHE0dGRDd2NSSFRYTkhXSnh1YTZMbEtEdnJSaER2aW16NnZrbVhhWDQ2aVgyME9MR3lKTUZRS3Vhb2FHVWd1UVdHOWpLNk91UGtSa1k?oc=5",
+          "source": "Farm Progress",
+          "source_url": "https://www.farmprogress.com",
+          "pub_kst": "2023-01-26T09:39+09:00"
+        }
+      ],
+      "queued_at": "2026-12-17T15:57:43+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
