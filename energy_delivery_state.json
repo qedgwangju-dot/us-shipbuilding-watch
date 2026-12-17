@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:refinery_article_3e388e7e8c6cc716a0ded841": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_3e388e7e8c6cc716a0ded841",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "3e388e7e8c6cc716a0ded841",
+          "title": "Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027, Partial Waiver of 2025 Cellulosic Biofuel Volume Requirement - U.S. Environmental Protection Agency (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJN0xaYU9qM2pWV2pMa2Fiek8yZjVMNHE5Y3FiNzdjVmNHTHV1OUMzLUhjSlZWSlItVTY3aGZxdmF1cXplaHlSYWE2OVlCbnNnNUl2MG9OWEd5aGxFeFpSWmZhRHY5X2xlVWZKcFBuQUp6QQ?oc=5",
+          "source": "U.S. Environmental Protection Agency (.gov)",
+          "source_url": "https://www.epa.gov",
+          "pub_kst": "2026-03-13T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-18T03:48:02+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
