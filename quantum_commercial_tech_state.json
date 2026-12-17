@@ -1,11 +1,11 @@
 {
   "bootstrap_sent": true,
-  "energy_checked_kst": "2026-12-17T09:34:09+09:00",
+  "energy_checked_kst": "2026-12-17T15:33:56+09:00",
   "energy_source_health": {
     "Jij": {
       "coverage": "candidates_found",
       "index": "ok",
-      "links": 3,
+      "links": 4,
       "unverified_articles": 0
     },
     "ORCA Computing": {
@@ -18,7 +18,7 @@
       "coverage": "candidates_found",
       "index": "ok",
       "links": 2,
-      "unverified_articles": 1
+      "unverified_articles": 0
     },
     "QuEra": {
       "coverage": "zero_candidate_coverage_unverified",
@@ -43,7 +43,7 @@
     "IonQ|정부 기술검증·계약|darpa|qbi-stage-c-2026-10-07"
   ],
   "initialized": true,
-  "last_checked_kst": "2026-12-17T09:33:59+09:00",
+  "last_checked_kst": "2026-12-17T15:33:42+09:00",
   "retry_candidates": [
     {
       "origin": "official",
