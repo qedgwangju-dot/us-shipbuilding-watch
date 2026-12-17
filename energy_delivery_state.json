@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "spr:news:spr_article_5145c621307ce20ae2e09f2f": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_article_5145c621307ce20ae2e09f2f",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "5145c621307ce20ae2e09f2f",
+          "title": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks - Crude Oil Prices Today | OilPrice.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnhHeDdxdldUNE5Ma1ViWWRJejJLYUVjRVlrem1SMW1kT2pFdnhBMnJvbW0xbDJ0blpxZEhtZmlQMTQ1bVhyYzFLb3Q0eXVma0w1OXZTY3RGTUtiaFlVZHN2bnBsM1ZPWm9YTDNzOUMwV3RZZjAtdUZKWGVvcUM0YjBWS0Y2aGllM1R6WEdBZEZrNjNpVk41T2NLSC11V3lxM0JfaWN2Q0VsTUFwal8w?oc=5",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "source_url": "https://oilprice.com",
+          "pub_kst": "2026-12-01T17:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-18T03:48:12+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
