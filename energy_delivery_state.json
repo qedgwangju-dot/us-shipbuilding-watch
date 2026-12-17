@@ -3753,13 +3753,13 @@
     }
   },
   "last_result": {
-    "ok": false,
-    "errors": 2,
+    "ok": true,
+    "errors": 0,
     "pending": 0,
     "refinery_sent": 0,
     "spr_sent": 1,
     "unverified_archived": 91,
-    "at": "2026-12-17T04:41:21+09:00"
+    "at": "2026-12-17T10:02:08+09:00"
   },
   "archived_unverified": {
     "refinery:news:refinery_article_3732d92a79dc14aedccf4fe8": {
