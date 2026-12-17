@@ -1,43 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "refinery:news:refinery_article_47a70fe25e22203d7ac6b918": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_47a70fe25e22203d7ac6b918",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "47a70fe25e22203d7ac6b918",
-          "title": "RFA Urges EPA to Fully Reallocate Newly Waived RFS Volumes - Renewable Fuels Association",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ0ZJQWJOZWZHbDN2MC1ZNFdjQXBXT25pNGxkc3pFXzlxVWNsZHBFRkpmUDFucFh0U3JFVFo2bmNzVWktVFN3QXlGVGNFcGVDT084SzVaVmZfTWYzT0V1WnNGd245V0lndXVmeUhGakk1aGxzVFl5c3NzbVNWX05ubDlrQUNhTk5BdVpub1NXaGlVVldoNHlCbXhBV1lOY3VaVTVERUltQmJSSXltVDhoQjJBTmNYc2JtUEFwV0tBRU9QNmJ2WjQ3ZTJROHM3RS16?oc=5",
-          "source": "Renewable Fuels Association",
-          "source_url": "https://ethanolrfa.org",
-          "pub_kst": "2026-12-04T17:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-17T10:01:49+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_231d892d463542b393ecfbd1": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_231d892d463542b393ecfbd1",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "231d892d463542b393ecfbd1",
-          "title": "White House Weighs Defense Production Act as U.S. Refineries Maxed Out - Crude Oil Prices Today | OilPrice.com",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGdGOTVFTk9zdWdLVWYtWWgtd0d4Q2tld0c5LXY3cnI0YVBpZVpKUXExN1ZNcThFdFVtVXZjeWwxRVExVUxDNVlTWjBTZlcxeHhSaW9nbXRyT1d2Rl90dXRpbUp2ZVFsbjlJQ29USVlFTHA0UlE0a1Jja0ZqUmx2TWt5S1BTVlRWV1JPM05oNkplU01XQmozbVpRWGNTZVZLYk5DN3lOcFN2QkdGbW5aUzV0b1ZtSXZNRDFZX0tHMjZwUQ?oc=5",
-          "source": "Crude Oil Prices Today | OilPrice.com",
-          "source_url": "https://oilprice.com",
-          "pub_kst": "2026-09-11T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-17T10:01:49+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3745,6 +3708,22 @@
       "at": "2026-12-16T07:04:51+09:00",
       "ids": [
         "31fe2eb02b4e28ebfc63c417"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_47a70fe25e22203d7ac6b918",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-17T10:01:51+09:00",
+      "ids": [
+        "47a70fe25e22203d7ac6b918"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_231d892d463542b393ecfbd1",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-17T10:01:51+09:00",
+      "ids": [
+        "231d892d463542b393ecfbd1"
       ]
     }
   ],

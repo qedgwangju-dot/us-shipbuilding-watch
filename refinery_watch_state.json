@@ -1,6 +1,8 @@
 {
   "initialized": true,
   "seen": [
+    "231d892d463542b393ecfbd1",
+    "47a70fe25e22203d7ac6b918",
     "3e0298056a550ce0afec0434",
     "73e3e6c7b1d0b5fc86e0a711",
     "6b37571cdccc8759363d4cea",
@@ -476,8 +478,8 @@
     "c99a2657478daa3c4a8a896e",
     "a8e7de25f5234e183c67fd9e"
   ],
-  "last_run_kst": "2026-12-17T04:41:07+09:00",
-  "last_source_error_count": 1,
+  "last_run_kst": "2026-12-17T10:01:51+09:00",
+  "last_source_error_count": 0,
   "last_translation_error_count": 0,
   "events": {
     "rfs_sre_2025_decision": {
