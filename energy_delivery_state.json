@@ -1,25 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "spr:news:spr_article_b97bb1c00ab996870fbf7231": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_b97bb1c00ab996870fbf7231",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "b97bb1c00ab996870fbf7231",
-          "title": "Trump administration seeks stake in Venezuelan fields holding 90 billion barrels - The New Voice of Ukraine",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZEhHZlRQOUVTZVlrMjhqa0lLeXM3bGEwLTBGS3VKNEZHOEljeU44MEU5cW5oNDFhX2lJN2ROOE5ubXBWa3JSUWI5a2tBNVRSeFlkWjRudW4yTURKaTVWN3ZMSEVVR1IyaHpDVTBfVnV5TVJwUlc4ZGZQVmNqQ09iaDVTc3dWa040REhnRjAtNWFpcUhLQWFMbGRPZjlwVVN4SlczM2FzYVdDSEE5QU9uenc0WDQyaldXc2fSAbMBQVVfeXFMUFRTd0VQUFNKb1phbVRZOHpBZUxmdkw4LVB3aWdnNXNDOUl0c050OW5CYjh1cWlIRU03UDNCbUtFRGozbldRV1d2bm1ZcTR6dVpVN196U2FRbV93SEpGSEQwdDFNS0lBRGVUS0s4VkRSckJCQWstRmEtVUhUVFozQ200aGlOYnFkQjk2bWFrRWhrMUM2eUo1a0lITUQ2bkJqWEhJb0ZvaXZtcjRnYUpVRTdMS3M?oc=5",
-          "source": "The New Voice of Ukraine",
-          "source_url": "https://english.nv.ua",
-          "pub_kst": "2026-08-28T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-19T03:26:21+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3778,6 +3759,14 @@
       "at": "2026-12-18T03:48:15+09:00",
       "ids": [
         "5145c621307ce20ae2e09f2f"
+      ]
+    },
+    {
+      "key": "spr:news:spr_article_b97bb1c00ab996870fbf7231",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-19T03:26:23+09:00",
+      "ids": [
+        "b97bb1c00ab996870fbf7231"
       ]
     }
   ],
