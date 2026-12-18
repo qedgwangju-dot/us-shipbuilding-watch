@@ -151,12 +151,10 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-19T01:51:17+09:00",
+  "last_run_kst": "2026-12-19T05:55:14+09:00",
   "last_new_count": 2,
   "last_sent_count": 0,
-  "last_errors": [
-    "04a537402b130cbbe8616aee56f0ade3: article_extraction:RuntimeError"
-  ],
+  "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
     "8969b95cf43257a249807159bc4cd0fa",
@@ -594,7 +592,8 @@
     "98564fe7550ea4d9797f5f8809cf0d18",
     "9e31ba79a3f58152311c5700a167ba8f",
     "9ec41ddc05d854800157722c00bc0563",
-    "58024dc88970304db6e4bea69562d8ff"
+    "58024dc88970304db6e4bea69562d8ff",
+    "f2fa5cfc79cebfac2c84682253405025"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1509,22 +1508,24 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "degraded",
+  "last_outcome": "in_progress",
   "pending_items": {
     "04a537402b130cbbe8616aee56f0ade3": {
       "eligible_at_discovery": true,
       "item": {
         "title": "\"테슬라는 기본, 수입차 한 대 더\"… 동탄百 명품매출은 35% 껑충 - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBUaEphUDF3UDN6LXA2RDIwWTU2TWowSURUOW5NSnZybjgxWkJ1MG5ZdWc5REhQZW8zS1N2OWFzeDE5QmhCVHc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yUzhOT21tZ1V0N21ZOG9NWEhXMk9fbnhYaG9QLVd4TE16SnpwbVdSd2IzTVBfSVJoalpUQ0JBSVpfbG5wVExOcldndUlGLU5vNmlsRQ?oc=5",
         "source": "매일경제",
         "pub_kst": "2026-12-18T17:35+09:00",
         "kind": "news",
         "key": "04a537402b130cbbe8616aee56f0ade3"
       },
-      "status": "pending_pre_send",
-      "updated_at_kst": "2026-12-19T01:51:17+09:00",
-      "stage": "article_extraction",
-      "error_type": "RuntimeError"
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-19T05:55:14+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.mk.co.kr/news/economy/12238007",
+      "message_sha256": "24d37ed0135fe2b0f2c6fdae67078c81e1be0275f6574e1a23150c7771776f43",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     }
   },
   "delivery_receipts": {
@@ -1608,15 +1609,17 @@
   "last_candidate_count": 2,
   "last_send_attempt_count": 0,
   "last_pending_count": 1,
-  "last_error_count": 1,
+  "last_error_count": 0,
   "last_item_outcomes": {
-    "58024dc88970304db6e4bea69562d8ff": {
-      "status": "historical_gap_review"
+    "f2fa5cfc79cebfac2c84682253405025": {
+      "status": "suppressed_stale"
     },
     "04a537402b130cbbe8616aee56f0ade3": {
-      "status": "pending_pre_send",
-      "stage": "article_extraction",
-      "error_type": "RuntimeError"
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.mk.co.kr/news/economy/12238007",
+      "message_sha256": "24d37ed0135fe2b0f2c6fdae67078c81e1be0275f6574e1a23150c7771776f43",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -2175,7 +2178,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-19T01:51:14+09:00",
+  "last_successful_collection_kst": "2026-12-19T05:55:10+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
