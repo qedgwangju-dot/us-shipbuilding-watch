@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-18T08:54:27+09:00",
-  "last_new_count": 0,
+  "last_run_kst": "2026-12-18T14:03:23+09:00",
+  "last_new_count": 1,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -1498,8 +1498,26 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
-  "pending_items": {},
+  "last_outcome": "in_progress",
+  "pending_items": {
+    "9e31ba79a3f58152311c5700a167ba8f": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "반도체 성과급이 바꾼 소비지도 … ‘반세권’ 백화점·은행 지점 특수 - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVWRSUW1SWE9fa19UVFA3SUM5VHRSeUhWcHVqSEMzUm9tRUJHaHE0SVVsbkJMTTREWDN6Si1fTWhSSXBtYzBZbTVJdnMtX2xYRl92MXhR?oc=5",
+        "source": "매일경제",
+        "pub_kst": "2026-12-18T11:23+09:00",
+        "kind": "news",
+        "key": "9e31ba79a3f58152311c5700a167ba8f"
+      },
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-18T14:03:23+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.mk.co.kr/news/business/12237653",
+      "message_sha256": "350e8593d1d66472d2a18fd969c0b41c2574d80aeffbad29c81de793cce1028a",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    }
+  },
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1570,11 +1588,19 @@
       "checkpoint_commit": "d161e8ac58d130b96edea113661a6d55895ed538"
     }
   },
-  "last_candidate_count": 0,
+  "last_candidate_count": 1,
   "last_send_attempt_count": 0,
-  "last_pending_count": 0,
+  "last_pending_count": 1,
   "last_error_count": 0,
-  "last_item_outcomes": {},
+  "last_item_outcomes": {
+    "9e31ba79a3f58152311c5700a167ba8f": {
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.mk.co.kr/news/business/12237653",
+      "message_sha256": "350e8593d1d66472d2a18fd969c0b41c2574d80aeffbad29c81de793cce1028a",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    }
+  },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
   "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
@@ -2109,7 +2135,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-18T08:54:27+09:00",
+  "last_successful_collection_kst": "2026-12-18T14:03:22+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
