@@ -151,7 +151,7 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-18T20:13:45+09:00",
+  "last_run_kst": "2026-12-19T01:51:17+09:00",
   "last_new_count": 2,
   "last_sent_count": 0,
   "last_errors": [
@@ -593,7 +593,8 @@
     "0eebe2625054cff031c67d00093b2cb5",
     "98564fe7550ea4d9797f5f8809cf0d18",
     "9e31ba79a3f58152311c5700a167ba8f",
-    "9ec41ddc05d854800157722c00bc0563"
+    "9ec41ddc05d854800157722c00bc0563",
+    "58024dc88970304db6e4bea69562d8ff"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1521,7 +1522,7 @@
         "key": "04a537402b130cbbe8616aee56f0ade3"
       },
       "status": "pending_pre_send",
-      "updated_at_kst": "2026-12-18T20:13:45+09:00",
+      "updated_at_kst": "2026-12-19T01:51:17+09:00",
       "stage": "article_extraction",
       "error_type": "RuntimeError"
     }
@@ -1609,7 +1610,7 @@
   "last_pending_count": 1,
   "last_error_count": 1,
   "last_item_outcomes": {
-    "9ec41ddc05d854800157722c00bc0563": {
+    "58024dc88970304db6e4bea69562d8ff": {
       "status": "historical_gap_review"
     },
     "04a537402b130cbbe8616aee56f0ade3": {
@@ -2161,9 +2162,20 @@
         "key": "9ec41ddc05d854800157722c00bc0563"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "58024dc88970304db6e4bea69562d8ff": {
+      "item": {
+        "title": "반도체發 초과 부가가치 576조…내수 파급은 내년 이후 본격화 - 메트로신문",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4VTRNeFR0WUotQ1RXV21GUmVqTHZ4TzJfNkZPNEVSV2RBa3VDMHVDbnpLMmJ5Rk9lSnpYSXpuNVdGeFNNd1VGZWZ5UkN5a3ZwSGg5Ql9McV90dWJiNHozWQ?oc=5",
+        "source": "메트로신문",
+        "pub_kst": "2026-11-29T17:00+09:00",
+        "kind": "news",
+        "key": "58024dc88970304db6e4bea69562d8ff"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-18T20:13:41+09:00",
+  "last_successful_collection_kst": "2026-12-19T01:51:14+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
