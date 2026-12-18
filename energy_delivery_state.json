@@ -1,25 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "spr:news:spr_article_bffbf535bb6f3205389b88dc": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_bffbf535bb6f3205389b88dc",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "bffbf535bb6f3205389b88dc",
-          "title": "What we know about Trump's deal giving U.S. access to vast oil reserves in Venezuela - PBS",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTXJUY0dZQ3oyWnpyZXh1Tm56Ul9XdUJLRlJhWVVnX2xBQTJGMXRINjg5a1pJcTJfd09lakZINVBzeXBZRXZtS0NlSFJ0WG5NbjBaUWJ0UnVNXzZBRVYyalhZbnowQ05wLVQ3RzNid2tvZW1DRlpld3JWd282WFFlYldRVjJGMk9XeEY5d0U3Z0dNS1N3T1Zaa0JIOXRoWVlTUUJ0ZXU0Z2VaUExVeFZjZ2RHUm50R2lfRTQtWQ?oc=5",
-          "source": "PBS",
-          "source_url": "https://www.pbs.org",
-          "pub_kst": "2026-08-29T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-19T07:17:14+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3794,6 +3775,14 @@
       "at": "2026-12-19T07:17:09+09:00",
       "ids": [
         "f88adf6fc81639b7c6f26d54"
+      ]
+    },
+    {
+      "key": "spr:news:spr_article_bffbf535bb6f3205389b88dc",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-19T07:17:16+09:00",
+      "ids": [
+        "bffbf535bb6f3205389b88dc"
       ]
     }
   ],
