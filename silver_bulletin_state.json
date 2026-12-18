@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-18T13:47:07.234616+00:00",
+  "checked_at_utc": "2026-12-18T14:51:51.122274+00:00",
   "data_date": "2026-12-18",
-  "datawrapper_revision": 8998,
-  "issue_chart": "https://datawrapper.dwcdn.net/RFXsV/8998/",
+  "datawrapper_revision": 8999,
+  "issue_chart": "https://datawrapper.dwcdn.net/RFXsV/8999/",
   "last_alert_data_date": "2026-12-17",
   "last_alert_values": {
     "cost_of_living": {
@@ -26,19 +26,19 @@
   "source": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin",
   "values": {
     "cost_of_living": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8998/",
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8999/",
       "value": -45.88372
     },
     "economy": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8998/",
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8999/",
       "value": -30.3269
     },
     "immigration": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8998/",
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8999/",
       "value": -12.13682
     },
     "trade": {
-      "chart": "https://datawrapper.dwcdn.net/RFXsV/8998/",
+      "chart": "https://datawrapper.dwcdn.net/RFXsV/8999/",
       "value": -29.14057
     }
   }
