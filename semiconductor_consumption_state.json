@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-18T14:03:23+09:00",
+  "last_run_kst": "2026-12-18T14:03:27+09:00",
   "last_new_count": 1,
-  "last_sent_count": 0,
+  "last_sent_count": 1,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -589,7 +589,8 @@
     "1b5bff3a3993ffd2bb8a5a7a16dc7014",
     "e40618b6761b9dc02888a74de8e3f495",
     "0eebe2625054cff031c67d00093b2cb5",
-    "98564fe7550ea4d9797f5f8809cf0d18"
+    "98564fe7550ea4d9797f5f8809cf0d18",
+    "9e31ba79a3f58152311c5700a167ba8f"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -605,7 +606,8 @@
     "https://www.newspim.com/news/view/20261210000620",
     "https://www.dynews.co.kr/news/articleView.html?idxno=878431",
     "https://www.inews365.com/news/article.html?no=947986",
-    "https://www.ftoday.co.kr/news/articleView.html?idxno=372049"
+    "https://www.ftoday.co.kr/news/articleView.html?idxno=372049",
+    "https://www.mk.co.kr/news/business/12237653"
   ],
   "recent_titles": [
     {
@@ -1495,29 +1497,16 @@
       "title_norm": "반도체 호황에도 내수 부진 가계소비 왜 더딘가",
       "numbers": [],
       "seen_at": "2026-12-15T19:22:47+09:00"
+    },
+    {
+      "title_norm": "반도체 성과급이 바꾼 소비지도 반세권 백화점 은행 지점 특수",
+      "numbers": [],
+      "seen_at": "2026-12-18T14:03:27+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
-  "pending_items": {
-    "9e31ba79a3f58152311c5700a167ba8f": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "반도체 성과급이 바꾼 소비지도 … ‘반세권’ 백화점·은행 지점 특수 - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVWRSUW1SWE9fa19UVFA3SUM5VHRSeUhWcHVqSEMzUm9tRUJHaHE0SVVsbkJMTTREWDN6Si1fTWhSSXBtYzBZbTVJdnMtX2xYRl92MXhR?oc=5",
-        "source": "매일경제",
-        "pub_kst": "2026-12-18T11:23+09:00",
-        "kind": "news",
-        "key": "9e31ba79a3f58152311c5700a167ba8f"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-18T14:03:23+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.mk.co.kr/news/business/12237653",
-      "message_sha256": "350e8593d1d66472d2a18fd969c0b41c2574d80aeffbad29c81de793cce1028a",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    }
-  },
+  "last_outcome": "complete",
+  "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1586,19 +1575,24 @@
       "delivery_format": "image",
       "payload_sha256": "1d32432227bbafda07ffb77102a15ded34d8d3f9282a4a0ae9d6f284d6a41f82",
       "checkpoint_commit": "d161e8ac58d130b96edea113661a6d55895ed538"
+    },
+    "9e31ba79a3f58152311c5700a167ba8f": {
+      "message_id": 328,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-18T14:03:27+09:00",
+      "delivery_format": "image",
+      "payload_sha256": "350e8593d1d66472d2a18fd969c0b41c2574d80aeffbad29c81de793cce1028a",
+      "checkpoint_commit": "53198efcf1621ec93a0826a48f5add480d0f9a29"
     }
   },
   "last_candidate_count": 1,
-  "last_send_attempt_count": 0,
-  "last_pending_count": 1,
+  "last_send_attempt_count": 1,
+  "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
     "9e31ba79a3f58152311c5700a167ba8f": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.mk.co.kr/news/business/12237653",
-      "message_sha256": "350e8593d1d66472d2a18fd969c0b41c2574d80aeffbad29c81de793cce1028a",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 328
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
