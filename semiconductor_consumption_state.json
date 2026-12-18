@@ -151,10 +151,12 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-18T14:03:27+09:00",
-  "last_new_count": 1,
-  "last_sent_count": 1,
-  "last_errors": [],
+  "last_run_kst": "2026-12-18T20:13:45+09:00",
+  "last_new_count": 2,
+  "last_sent_count": 0,
+  "last_errors": [
+    "04a537402b130cbbe8616aee56f0ade3: article_extraction:RuntimeError"
+  ],
   "schema_version": 2,
   "seen_keys": [
     "8969b95cf43257a249807159bc4cd0fa",
@@ -590,7 +592,8 @@
     "e40618b6761b9dc02888a74de8e3f495",
     "0eebe2625054cff031c67d00093b2cb5",
     "98564fe7550ea4d9797f5f8809cf0d18",
-    "9e31ba79a3f58152311c5700a167ba8f"
+    "9e31ba79a3f58152311c5700a167ba8f",
+    "9ec41ddc05d854800157722c00bc0563"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1505,8 +1508,24 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
-  "pending_items": {},
+  "last_outcome": "degraded",
+  "pending_items": {
+    "04a537402b130cbbe8616aee56f0ade3": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "\"테슬라는 기본, 수입차 한 대 더\"… 동탄百 명품매출은 35% 껑충 - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBUaEphUDF3UDN6LXA2RDIwWTU2TWowSURUOW5NSnZybjgxWkJ1MG5ZdWc5REhQZW8zS1N2OWFzeDE5QmhCVHc?oc=5",
+        "source": "매일경제",
+        "pub_kst": "2026-12-18T17:35+09:00",
+        "kind": "news",
+        "key": "04a537402b130cbbe8616aee56f0ade3"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-18T20:13:45+09:00",
+      "stage": "article_extraction",
+      "error_type": "RuntimeError"
+    }
+  },
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1585,14 +1604,18 @@
       "checkpoint_commit": "53198efcf1621ec93a0826a48f5add480d0f9a29"
     }
   },
-  "last_candidate_count": 1,
-  "last_send_attempt_count": 1,
-  "last_pending_count": 0,
-  "last_error_count": 0,
+  "last_candidate_count": 2,
+  "last_send_attempt_count": 0,
+  "last_pending_count": 1,
+  "last_error_count": 1,
   "last_item_outcomes": {
-    "9e31ba79a3f58152311c5700a167ba8f": {
-      "status": "delivery_confirmed",
-      "message_id": 328
+    "9ec41ddc05d854800157722c00bc0563": {
+      "status": "historical_gap_review"
+    },
+    "04a537402b130cbbe8616aee56f0ade3": {
+      "status": "pending_pre_send",
+      "stage": "article_extraction",
+      "error_type": "RuntimeError"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -2127,9 +2150,20 @@
         "key": "98564fe7550ea4d9797f5f8809cf0d18"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "9ec41ddc05d854800157722c00bc0563": {
+      "item": {
+        "title": "한은 \"반도체 초과 부가가치 576조..기업이 57%, 가계 몫은 7%\" - 파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XbGJjcXhPQ056WS1LSXRoMVdyZWl5YURGV3VUdXdTaUotWmdtbjFJajJ1NGliTTBRWURYaVRfT242cDJNaTdyZjJTbzY4WEdINWZZUjNLM2JWdw?oc=5",
+        "source": "파이낸셜뉴스",
+        "pub_kst": "2026-11-29T17:00+09:00",
+        "kind": "news",
+        "key": "9ec41ddc05d854800157722c00bc0563"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-18T14:03:22+09:00",
+  "last_successful_collection_kst": "2026-12-18T20:13:41+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
