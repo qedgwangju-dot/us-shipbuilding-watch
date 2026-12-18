@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-19T05:55:14+09:00",
+  "last_run_kst": "2026-12-19T05:55:18+09:00",
   "last_new_count": 2,
-  "last_sent_count": 0,
+  "last_sent_count": 1,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -593,7 +593,8 @@
     "9e31ba79a3f58152311c5700a167ba8f",
     "9ec41ddc05d854800157722c00bc0563",
     "58024dc88970304db6e4bea69562d8ff",
-    "f2fa5cfc79cebfac2c84682253405025"
+    "f2fa5cfc79cebfac2c84682253405025",
+    "04a537402b130cbbe8616aee56f0ade3"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -610,7 +611,8 @@
     "https://www.dynews.co.kr/news/articleView.html?idxno=878431",
     "https://www.inews365.com/news/article.html?no=947986",
     "https://www.ftoday.co.kr/news/articleView.html?idxno=372049",
-    "https://www.mk.co.kr/news/business/12237653"
+    "https://www.mk.co.kr/news/business/12237653",
+    "https://www.mk.co.kr/news/economy/12238007"
   ],
   "recent_titles": [
     {
@@ -1505,29 +1507,18 @@
       "title_norm": "반도체 성과급이 바꾼 소비지도 반세권 백화점 은행 지점 특수",
       "numbers": [],
       "seen_at": "2026-12-18T14:03:27+09:00"
+    },
+    {
+      "title_norm": "테슬라는 기본 수입차 한 대 더 동탄 명품매출은 35 껑충",
+      "numbers": [
+        "35%"
+      ],
+      "seen_at": "2026-12-19T05:55:18+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
-  "pending_items": {
-    "04a537402b130cbbe8616aee56f0ade3": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "\"테슬라는 기본, 수입차 한 대 더\"… 동탄百 명품매출은 35% 껑충 - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yUzhOT21tZ1V0N21ZOG9NWEhXMk9fbnhYaG9QLVd4TE16SnpwbVdSd2IzTVBfSVJoalpUQ0JBSVpfbG5wVExOcldndUlGLU5vNmlsRQ?oc=5",
-        "source": "매일경제",
-        "pub_kst": "2026-12-18T17:35+09:00",
-        "kind": "news",
-        "key": "04a537402b130cbbe8616aee56f0ade3"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-19T05:55:14+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.mk.co.kr/news/economy/12238007",
-      "message_sha256": "24d37ed0135fe2b0f2c6fdae67078c81e1be0275f6574e1a23150c7771776f43",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    }
-  },
+  "last_outcome": "complete",
+  "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1604,22 +1595,27 @@
       "delivery_format": "image",
       "payload_sha256": "350e8593d1d66472d2a18fd969c0b41c2574d80aeffbad29c81de793cce1028a",
       "checkpoint_commit": "53198efcf1621ec93a0826a48f5add480d0f9a29"
+    },
+    "04a537402b130cbbe8616aee56f0ade3": {
+      "message_id": 330,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-19T05:55:18+09:00",
+      "delivery_format": "image",
+      "payload_sha256": "24d37ed0135fe2b0f2c6fdae67078c81e1be0275f6574e1a23150c7771776f43",
+      "checkpoint_commit": "b25f253412b538c0f4781217e8b7d0d2f9dcc9a5"
     }
   },
   "last_candidate_count": 2,
-  "last_send_attempt_count": 0,
-  "last_pending_count": 1,
+  "last_send_attempt_count": 1,
+  "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
     "f2fa5cfc79cebfac2c84682253405025": {
       "status": "suppressed_stale"
     },
     "04a537402b130cbbe8616aee56f0ade3": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.mk.co.kr/news/economy/12238007",
-      "message_sha256": "24d37ed0135fe2b0f2c6fdae67078c81e1be0275f6574e1a23150c7771776f43",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 330
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
