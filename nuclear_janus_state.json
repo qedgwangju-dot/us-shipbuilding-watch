@@ -2,7 +2,7 @@
   "version": 1,
   "initialized": true,
   "initialized_at": "2026-08-28T03:59:39+00:00",
-  "last_checked_at": "2026-12-18T23:07:03+00:00",
+  "last_checked_at": "2026-12-19T02:18:04+00:00",
   "seen": [
     "0249bb5d136ff8b38e08f030d8c54a879ebef62948e8a7446153e8f0a241b247",
     "0cbdeb97e5f6a0643f5061d952ef45c7ab4c8d5a6e008885db6ef9ecf3b75413",
@@ -379,7 +379,9 @@
     "ea6b77ee22c627abf0e4e40f9f34be4a433a0d1c4d4d9001cb7dc041e2096a93",
     "6d603f4a298448d89ddcb4e1d5aaff5338a71ff8411371eab1e9551470904f02",
     "a201e3f5c0cf37ed501f5306022f5a5132642c0f4a08f5f88147cbaada051250",
-    "d2f0455b391a65436c339606e89fc0a2fd311d2c5c0b8d1d760bde9d6ff444a4"
+    "d2f0455b391a65436c339606e89fc0a2fd311d2c5c0b8d1d760bde9d6ff444a4",
+    "44653d59e6ab89b9427963fc55257157400ff541cc067e6498da4cfe482de71c",
+    "9a21543be095d11c5277071b6ab544d9cfab0e48e9c93d1bc225279c26fcf2f6"
   ],
   "facts": {
     "미 육군 Janus 계약 발표": {
@@ -405,5 +407,5 @@
     }
   },
   "source_count": 53,
-  "sources_ok": 50
+  "sources_ok": 17
 }
