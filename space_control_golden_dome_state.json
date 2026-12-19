@@ -52,7 +52,7 @@
     }
   },
   "initialized": true,
-  "last_checked_kst": "2026-12-19T05:27:26+09:00",
+  "last_checked_kst": "2026-12-19T12:31:45+09:00",
   "semantic_keys": [
     "2024-06-28|space_control||is there a path to counter russia s space weapons aerospace security",
     "2025-07-25|sbi||pentagon eyes industry collaboration to accelerate golden dome s space based interceptor development executivegov",
@@ -80,18 +80,6 @@
     "space_control|status|sector|unknown|na"
   ],
   "source_deferred": {
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3lCZG9mWkk3RTBzcFFuNGRPU3dqcTlnNTdDQm9FV1dUakxiWUE2Z29LN05QWm0xYjdLODNUVGVTU1ZDT2xUWUpqaDl0MlljRkU1ejlSNXFRd2w0Rm5hSHE3MXFjb29fWUNHSGJaQVNjOHhCS2YxVThmOUVFMzRTdzdKNHM3YXp5MFFqOA": {
-      "item": {
-        "_source_group": "Golden Dome·SBI 감시::31625a0c",
-        "published_date": "2026-12-15 07:30 KST",
-        "source": "Interesting Engineering",
-        "stage": "보도",
-        "summary": "Golden Dome’s 7,800 space-based interceptor shield could cost $33 million per unit Interesting Engineering",
-        "title": "Golden Dome’s 7,800 space-based interceptor shield could cost $33 million per unit - Interesting Engineering",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3lCZG9mWkk3RTBzcFFuNGRPU3dqcTlnNTdDQm9FV1dUakxiWUE2Z29LN05QWm0xYjdLODNUVGVTU1ZDT2xUWUpqaDl0MlljRkU1ejlSNXFRd2w0Rm5hSHE3MXFjb29fWUNHSGJaQVNjOHhCS2YxVThmOUVFMzRTdzdKNHM3YXp5MFFqOA?oc=5"
-      },
-      "reason": "article_unverified:ValueError"
-    },
     "https://www.airandspaceforces.com/china-space-weapons-test-missile-defense-dual-purpose": {
       "item": {
         "_source_group": "Air & Space Forces",
@@ -135,8 +123,8 @@
       "status": "zero_extraction_unverified"
     },
     "우주통제·대우주 감시::d6a8a393": {
-      "candidates": 49,
-      "status": "retrieved"
+      "error_type": "HTTPError",
+      "status": "fetch_failed"
     }
   },
   "sources": {
@@ -187,6 +175,7 @@
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX01tRGFSOERxVmZOTHFIengxRmpadmtBQVFqTHNidnpMY2RjZUFHVUhUVy1ad0NMZGw0akttclhHQWV3aUtxR3Y2VGlaNGJYZHBhWHpfWlFhSE4xeUI3WXo0cmZRLWdJWVdjZ1dYcGVxOUFEZnhXVFRnUHFfQ1dadVlRUGJ2d0xabHc",
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdjViTWZWU0Rwd3dtN2tOUHJvd0ROZnpfODUyQVJacXJqNkdMQkhVUThoclZjby1xZ0lzNjV3a0ZGdmc1Q3JYeDlyNWFmX3JlS1Z3RmJlUUF5WjFsdUE5MHA3Nkw0RlU2OXhNdU10WUZFTGt0bUVja2IyWWI2elcyc0R4ZE5jaDliZGpB",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHlyVGMtWGJuR0Mza1BiWk9VWnc2dER3MmtWMTdWei1CYWt2M0Z6YWtla0c0OHRIUENvX2huVkROQ3h5Z2I5TDZTbG1VSDVGUmdHZHR4MThoUFA5Z3BEcUlnXzJlUHhFT0lMcWpSWXE2WTNtWnpEZ1lYcVROYURZdTIzbS1haHVIZzFzUA",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3lCZG9mWkk3RTBzcFFuNGRPU3dqcTlnNTdDQm9FV1dUakxiWUE2Z29LN05QWm0xYjdLODNUVGVTU1ZDT2xUWUpqaDl0MlljRkU1ejlSNXFRd2w0Rm5hSHE3MXFjb29fWUNHSGJaQVNjOHhCS2YxVThmOUVFMzRTdzdKNHM3YXp5MFFqOA",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUNCa04xbEN5TUVUYkw1STlYVlptd3NXalpUVlc0YjRLZm5SWFVld3JuZHVkeDJ4VmlQbk04VGtnR3E3ZmRrN1J6RkxLRWpPazloclJBVmdOUHFnbVljSXVDNTFESnFjVjJBbnhYeU9ZQmVhVVd4WTVnSmJTYmIxUktLdndiRWNmMm1wUA",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRU5GZDdhZG5nN3UtN01ZNHM1ckdGWExpMEFpY0VGRFRHWFc3dWdOSzVKd3FIUEJHOFM3V0tESDktd1hCZU0zUE1UeXFoamdjQ29VOVg5b2ZldXJwTnM5NFdMUjJJVlRraXdDck41NWN6Nnc2di1fU3pUNGU3S3phd2s0WW9nMTQtSkpUV3hn",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdjFNMDg1cU9sdUJPXzJ4X0Q2QThwYVFEc2RQMWNCRFNxeDBxa2hVRVQydXpubGFrSzJoQi1YWndhQmF0aXpHQUxBVGxIdlBjWTZmOTZPMXdLVUZLZVUtbWJRWDBZY1NDRHVXVy1qSzlPS29Jb0t2TjVSSk8wYlhMLW9TLUNyTWF3TVBNLTZ3",
