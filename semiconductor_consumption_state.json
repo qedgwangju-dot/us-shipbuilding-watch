@@ -151,13 +151,10 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-19T19:59:49+09:00",
-  "last_new_count": 0,
+  "last_run_kst": "2026-12-20T00:48:56+09:00",
+  "last_new_count": 1,
   "last_sent_count": 0,
-  "last_errors": [
-    "한국은행: HTTPSConnectionPool(host='www.bok.or.kr', port=443): Read timed out. (read timeout=25)",
-    "한국은행 지역경제보고서: ReadTimeout"
-  ],
+  "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
     "8969b95cf43257a249807159bc4cd0fa",
@@ -598,7 +595,8 @@
     "58024dc88970304db6e4bea69562d8ff",
     "f2fa5cfc79cebfac2c84682253405025",
     "04a537402b130cbbe8616aee56f0ade3",
-    "74a63ad7a8135d14300901093c24e47e"
+    "74a63ad7a8135d14300901093c24e47e",
+    "5c5da692e5bb4b3b94d8abbf999ca11d"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1521,7 +1519,7 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "degraded",
+  "last_outcome": "complete",
   "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
@@ -1609,13 +1607,17 @@
       "checkpoint_commit": "b25f253412b538c0f4781217e8b7d0d2f9dcc9a5"
     }
   },
-  "last_candidate_count": 0,
+  "last_candidate_count": 1,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
-  "last_error_count": 2,
-  "last_item_outcomes": {},
+  "last_error_count": 0,
+  "last_item_outcomes": {
+    "5c5da692e5bb4b3b94d8abbf999ca11d": {
+      "status": "suppressed_stale"
+    }
+  },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
-  "last_source_outcome": "incomplete",
+  "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
   "last_delivery_preflight_error": null,
   "recovery_review": {
@@ -2181,7 +2183,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-19T09:19:48+09:00",
+  "last_successful_collection_kst": "2026-12-20T00:48:56+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
