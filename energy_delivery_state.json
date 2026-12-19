@@ -1,25 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "refinery:news:refinery_article_f8dd96826eb5109d4c2cbde7": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_f8dd96826eb5109d4c2cbde7",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "f8dd96826eb5109d4c2cbde7",
-          "title": "Trump-Putin Diesel Deal Unlikely To Reduce Prices - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYjNGY0d0S0VrUHh2Vm1fWDgybzQ1dW13SzdmZkI5V2UxNXdweFlCQVRObHhQdy1yZWJnamRqSEJLdTc0ZDdLWGQxelJDUG1GLWVfaW1UazhCVjRRNGFaRXRkblBXTmxIbHJLRlpJMFRpdE5RQzg4cUNaT00tV0hGUE1UaVdOeHExWEc4Q2s3eS1reE1PM3BfV1BUeFo0WUktT2lj?oc=5",
-          "source": "Forbes",
-          "source_url": "https://www.forbes.com",
-          "pub_kst": "2026-10-12T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-19T10:22:19+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -3802,6 +3783,14 @@
       "at": "2026-12-19T07:17:16+09:00",
       "ids": [
         "bffbf535bb6f3205389b88dc"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_f8dd96826eb5109d4c2cbde7",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-19T10:22:21+09:00",
+      "ids": [
+        "f8dd96826eb5109d4c2cbde7"
       ]
     }
   ],
