@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-20T00:48:56+09:00",
-  "last_new_count": 1,
+  "last_run_kst": "2026-12-20T04:24:06+09:00",
+  "last_new_count": 2,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -596,7 +596,9 @@
     "f2fa5cfc79cebfac2c84682253405025",
     "04a537402b130cbbe8616aee56f0ade3",
     "74a63ad7a8135d14300901093c24e47e",
-    "5c5da692e5bb4b3b94d8abbf999ca11d"
+    "5c5da692e5bb4b3b94d8abbf999ca11d",
+    "12df3d1a912a1a0cefb4829cd49ea3f8",
+    "3db9acc9df49f1abd77fd79764f74222"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1607,13 +1609,16 @@
       "checkpoint_commit": "b25f253412b538c0f4781217e8b7d0d2f9dcc9a5"
     }
   },
-  "last_candidate_count": 1,
+  "last_candidate_count": 2,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "5c5da692e5bb4b3b94d8abbf999ca11d": {
+    "12df3d1a912a1a0cefb4829cd49ea3f8": {
       "status": "suppressed_stale"
+    },
+    "3db9acc9df49f1abd77fd79764f74222": {
+      "status": "historical_gap_review"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -2181,9 +2186,20 @@
         "key": "74a63ad7a8135d14300901093c24e47e"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "3db9acc9df49f1abd77fd79764f74222": {
+      "item": {
+        "title": "한국은행, 올해 반도체 호황에 소득 개선 효과가 내년부터 내수 뒷받침 - 중앙뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jLUROSm9RbDctR04zcUpZclpDcGxCaVZjM2ttUTFDVjYzQVA3VVo0S2pXcmd3SlVWdThNQUxyS2VKYXU3aDRHVlJrRVRCaDBjREU5Z1dXaFcxMkZoV0Fhb0pUTWVQTTBXUTJ3QtIBcEFVX3lxTE1hMllVUkZSLVNLdFNGVDhrZFlGQW1hcU52TVZOZ2dCQzVYdDNKRjVueEdwMnZ3a0w1X2xxLTZCQUFUMGp0bmtxejR3ajNuc1B3QnBxZXR4ZUpFUE5hUFZQc0hwZWFxUERXMTlyN1VZQ0k?oc=5",
+        "source": "중앙뉴스",
+        "pub_kst": "2026-11-30T17:00+09:00",
+        "kind": "news",
+        "key": "3db9acc9df49f1abd77fd79764f74222"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-20T00:48:56+09:00",
+  "last_successful_collection_kst": "2026-12-20T04:24:06+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
