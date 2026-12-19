@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-19T05:55:18+09:00",
-  "last_new_count": 2,
-  "last_sent_count": 1,
+  "last_run_kst": "2026-12-19T09:19:48+09:00",
+  "last_new_count": 1,
+  "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -594,7 +594,8 @@
     "9ec41ddc05d854800157722c00bc0563",
     "58024dc88970304db6e4bea69562d8ff",
     "f2fa5cfc79cebfac2c84682253405025",
-    "04a537402b130cbbe8616aee56f0ade3"
+    "04a537402b130cbbe8616aee56f0ade3",
+    "74a63ad7a8135d14300901093c24e47e"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1605,17 +1606,13 @@
       "checkpoint_commit": "b25f253412b538c0f4781217e8b7d0d2f9dcc9a5"
     }
   },
-  "last_candidate_count": 2,
-  "last_send_attempt_count": 1,
+  "last_candidate_count": 1,
+  "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "f2fa5cfc79cebfac2c84682253405025": {
-      "status": "suppressed_stale"
-    },
-    "04a537402b130cbbe8616aee56f0ade3": {
-      "status": "delivery_confirmed",
-      "message_id": 330
+    "74a63ad7a8135d14300901093c24e47e": {
+      "status": "historical_gap_review"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -2172,9 +2169,20 @@
         "key": "58024dc88970304db6e4bea69562d8ff"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "74a63ad7a8135d14300901093c24e47e": {
+      "item": {
+        "title": "[제2026-31호] 반도체發 소득개선의 분배 및 지출 파급경로 | BOK 이슈노트(상세) | 주요조사연구 | 조사연구 - bok.or.kr",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGJiUDhiYmJKeUhISUlQVklhclNQalNKcVh6R1MxaUdYdHRIMXlLTzhJMWxmb1haNGxEWGMzeUxCRHhZdm5vMVFRaW9MSDdUdjRQVTZWX0FfemtXbmcwNlZxTFd6V2FsaUNnbkw5QVpYZnI5Tk00ampCVmI5Tm84S1dDMkQ?oc=5",
+        "source": "bok.or.kr",
+        "pub_kst": "2026-11-29T17:00+09:00",
+        "kind": "news",
+        "key": "74a63ad7a8135d14300901093c24e47e"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-19T05:55:10+09:00",
+  "last_successful_collection_kst": "2026-12-19T09:19:48+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
