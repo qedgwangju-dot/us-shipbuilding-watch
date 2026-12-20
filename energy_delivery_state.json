@@ -1,6 +1,43 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "spr:news:spr_article_ad455e4a32ae6d7b10cdaea0": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_article_ad455e4a32ae6d7b10cdaea0",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "ad455e4a32ae6d7b10cdaea0",
+          "title": "Trump to meet with oil execs about cutting gas prices, as his Venezuelan SPR plan faces skepticism - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeUdMaHZEeHJxRFpNRWhnVG9wYWJsUVJNTEJQXzRqUWsycG13OWIwam1ETW1GWlRFYmRoRjkyZi1sSGJaSi1IeVU0eno5Nk9POVd5dFp5d0NNWnVUZElwV0xZNTJ5MUpwNHc4d21lSmpCREdyb0JBVzhWN1NDSDliODVvcjdiSUxyV2d0dlBEODB1N1ZBdXhBLUh2ZWFoVElwWnBSNkluWC1PNTdMRGlvZWdHdXlnamlZaGJQUHVwbE5KTWpkS1VOWXQyOEdkcUw4ZVVycUpuaw?oc=5",
+          "source": "MarketWatch",
+          "source_url": "https://www.marketwatch.com",
+          "pub_kst": "2026-08-31T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-20T10:50:48+09:00",
+      "attempts": 0
+    },
+    "spr:news:spr_article_e2ff82ec88fd296336b9d4f3": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_article_e2ff82ec88fd296336b9d4f3",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "e2ff82ec88fd296336b9d4f3",
+          "title": "Trump Hosts White House Dinner to Pressure Refiners on Prices as 25-Year U.S.-Venezuela Crude Deal Becomes Bargaining Chip - finance.biggo.com",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6WHUzN21uNmJQeU96Sl9CWGFjRXlabm45WXNWQmRzOW90Z0ZWVDcyWXVtZFNORHBocmhVaWtybDNianQwOVFkSmxMVzczWnZ6T21tb2RNR3owTWk5QXgzSU5lYUtTc2tyNXc5U3JTdlhYWjUxaHc?oc=5",
+          "source": "finance.biggo.com",
+          "source_url": "https://finance.biggo.com",
+          "pub_kst": "2026-08-31T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-20T10:50:48+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
