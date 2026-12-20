@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "spr:news:spr_article_eb88db0ba89851a47715105a": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_article_eb88db0ba89851a47715105a",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "eb88db0ba89851a47715105a",
+          "title": "Chevron expands Venezuela presence with $7 billion plan to double output in five years - Brazil Energy Insight",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdVpXaUI1V09hZjE4cGY0LTBLcks0dzhfaEVHQllDc0xtOU1sNW52QW03ZXloUWo3cC1BN3JQWEFPOG1icmNJQ1JWSlJxS0JTcFk2OTBJWXpFVjBkWU0zdVZvYzZISTlTbzZVU051Vmc1ay1fXy05ajJEWUJxejBVTW5aQzJtVGlOOUpiaDV4eEluVFRNY0FBUGw4akFEeWpYMFVaZGtZUFRkb2F6NlFEUi1ZeVE4dVRuM0RXYjVJeHZlZEtjY0dIeA?oc=5",
+          "source": "Brazil Energy Insight",
+          "source_url": "https://brazilenergyinsight.com",
+          "pub_kst": "2026-09-02T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-21T08:56:31+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
