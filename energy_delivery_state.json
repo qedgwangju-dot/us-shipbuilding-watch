@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:refinery_article_75fad98a15c1e0149ada027a": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_75fad98a15c1e0149ada027a",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "75fad98a15c1e0149ada027a",
+          "title": "If Trump bans U.S. diesel exports, global prices will go even higher, experts say - CBC",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oZWEtaUg1azluMXRBQ2NpbG9qOHFBWWFXVHlfN1BVZjdlZHlNell4SDJMelVWM293cXNLeXMta2x5MDdyRjAtV2tBYi1CQzRhMjFwWlloMzBfc0o1akdLUFA0WFVrTDVDUC1WMW9tZlE?oc=5",
+          "source": "CBC",
+          "source_url": "https://www.cbc.ca",
+          "pub_kst": "2026-09-24T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-20T16:09:43+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
