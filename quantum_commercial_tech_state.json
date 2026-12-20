@@ -1,6 +1,6 @@
 {
   "bootstrap_sent": true,
-  "energy_checked_kst": "2026-12-20T11:16:55+09:00",
+  "energy_checked_kst": "2026-12-20T17:28:41+09:00",
   "energy_source_health": {
     "Jij": {
       "coverage": "candidates_found",
@@ -21,12 +21,16 @@
       "unverified_articles": 1
     },
     "QuEra": {
-      "error": "HTTPError",
-      "index": "failed"
+      "coverage": "zero_candidate_coverage_unverified",
+      "index": "ok",
+      "links": 0,
+      "unverified_articles": 0
     },
     "Quantinuum": {
-      "error": "HTTPError",
-      "index": "failed"
+      "coverage": "zero_candidate_coverage_unverified",
+      "index": "ok",
+      "links": 0,
+      "unverified_articles": 0
     }
   },
   "events": [
@@ -39,7 +43,7 @@
     "IonQ|정부 기술검증·계약|darpa|qbi-stage-c-2026-10-07"
   ],
   "initialized": true,
-  "last_checked_kst": "2026-12-20T11:16:51+09:00",
+  "last_checked_kst": "2026-12-20T17:28:28+09:00",
   "retry_candidates": [
     {
       "origin": "official",
