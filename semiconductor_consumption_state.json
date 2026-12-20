@@ -151,10 +151,14 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-20T10:23:49+09:00",
+  "last_run_kst": "2026-12-20T16:01:17+09:00",
   "last_new_count": 0,
   "last_sent_count": 0,
-  "last_errors": [],
+  "last_errors": [
+    "반도체 호황 소비 자동차 백화점 테슬라: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%ED%98%B8%ED%99%A9+%EC%86%8C%EB%B9%84+%EC%9E%90%EB%8F%99%EC%B0%A8+%EB%B0%B1%ED%99%94%EC%A0%90+%ED%85%8C%EC%8A%AC%EB%9D%BC&hl=ko&gl=KR&ceid=KR%3Ako",
+    "반도체 수혜지역 주택 소비: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%88%98%ED%98%9C%EC%A7%80%EC%97%AD+%EC%A3%BC%ED%83%9D+%EC%86%8C%EB%B9%84&hl=ko&gl=KR&ceid=KR%3Ako",
+    "site:bok.or.kr 반도체 소득 분배 내수: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abok.or.kr+%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%93%9D+%EB%B6%84%EB%B0%B0+%EB%82%B4%EC%88%98&hl=ko&gl=KR&ceid=KR%3Ako"
+  ],
   "schema_version": 2,
   "seen_keys": [
     "8969b95cf43257a249807159bc4cd0fa",
@@ -1521,7 +1525,7 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
+  "last_outcome": "degraded",
   "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
@@ -1612,10 +1616,10 @@
   "last_candidate_count": 0,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
-  "last_error_count": 0,
+  "last_error_count": 3,
   "last_item_outcomes": {},
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
-  "last_source_outcome": "queried",
+  "last_source_outcome": "incomplete",
   "last_delivery_preflight": "verified",
   "last_delivery_preflight_error": null,
   "recovery_review": {
