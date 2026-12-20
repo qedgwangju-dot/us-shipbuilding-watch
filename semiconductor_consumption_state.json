@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-21T02:49:45+09:00",
-  "last_new_count": 1,
+  "last_run_kst": "2026-12-21T05:55:06+09:00",
+  "last_new_count": 0,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -1611,15 +1611,11 @@
       "checkpoint_commit": "b25f253412b538c0f4781217e8b7d0d2f9dcc9a5"
     }
   },
-  "last_candidate_count": 1,
+  "last_candidate_count": 0,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
   "last_error_count": 0,
-  "last_item_outcomes": {
-    "7dd9a6946dc052c62e472e49a3c9a5be": {
-      "status": "suppressed_stale"
-    }
-  },
+  "last_item_outcomes": {},
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
   "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
@@ -2209,7 +2205,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-21T02:49:45+09:00",
+  "last_successful_collection_kst": "2026-12-21T05:55:06+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
