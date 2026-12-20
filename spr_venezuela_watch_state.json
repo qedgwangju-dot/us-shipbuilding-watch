@@ -1,6 +1,8 @@
 {
   "initialized": true,
   "seen_news": [
+    "e2ff82ec88fd296336b9d4f3",
+    "ad455e4a32ae6d7b10cdaea0",
     "bffbf535bb6f3205389b88dc",
     "b97bb1c00ab996870fbf7231",
     "5145c621307ce20ae2e09f2f",
@@ -543,7 +545,7 @@
     "prev_kbd": 387,
     "source": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=W_EPC0_IM0_NUS-NVE_MBBLD"
   },
-  "last_run_kst": "2026-12-20T08:07:12+09:00",
+  "last_run_kst": "2026-12-20T10:50:50+09:00",
   "events": {
     "spr_venezuela_oil_agreement_20260831": {
       "priority": 5,
