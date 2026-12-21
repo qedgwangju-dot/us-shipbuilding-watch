@@ -151,11 +151,11 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-21T14:59:59+09:00",
+  "last_run_kst": "2026-12-21T23:56:22+09:00",
   "last_new_count": 0,
   "last_sent_count": 0,
   "last_errors": [
-    "site:bok.or.kr 반도체 소비 성과급: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abok.or.kr+%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B9%84+%EC%84%B1%EA%B3%BC%EA%B8%89&hl=ko&gl=KR&ceid=KR%3Ako"
+    "반도체 수혜지역 생활소비 서비스 소비: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%88%98%ED%98%9C%EC%A7%80%EC%97%AD+%EC%83%9D%ED%99%9C%EC%86%8C%EB%B9%84+%EC%84%9C%EB%B9%84%EC%8A%A4+%EC%86%8C%EB%B9%84&hl=ko&gl=KR&ceid=KR%3Ako"
   ],
   "schema_version": 2,
   "seen_keys": [
