@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:refinery_article_b1f48e84329edde89a1ffb23": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_b1f48e84329edde89a1ffb23",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "b1f48e84329edde89a1ffb23",
+          "title": "Product Shift, Not More Crude: Delek’s Tyler Reality Check - Energy News Beat",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmloZHlRSWxFYkJnMjJndWxYVk9TeU54eko2YXNOM0RpSV93eENjdFFQSGRzYkZzTlVRVjJCS3laZFBLZnR5dEFEcFdXNEVxUzFsNWlxVGxZSEVqNGh3bDVzQ1A2eTBjWjRWdV9ubE1UOGtCUWVjNTFQYWd1T29QZ3M2cHdfOWxqMFpMQ1U1T3hKN3gyR0ZUeQ?oc=5",
+          "source": "Energy News Beat",
+          "source_url": "https://energynewsbeat.co",
+          "pub_kst": "2026-11-08T00:30+09:00"
+        }
+      ],
+      "queued_at": "2026-12-22T05:12:19+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
