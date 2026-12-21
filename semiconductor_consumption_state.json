@@ -151,13 +151,11 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-21T09:20:59+09:00",
+  "last_run_kst": "2026-12-21T14:59:59+09:00",
   "last_new_count": 0,
   "last_sent_count": 0,
   "last_errors": [
-    "삼성전자 SK하이닉스 성과급 소비 지역: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4+%EC%84%B1%EA%B3%BC%EA%B8%89+%EC%86%8C%EB%B9%84+%EC%A7%80%EC%97%AD&hl=ko&gl=KR&ceid=KR%3Ako",
-    "반도체 낙수효과 내수 양극화 자영업: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EB%82%99%EC%88%98%ED%9A%A8%EA%B3%BC+%EB%82%B4%EC%88%98+%EC%96%91%EA%B7%B9%ED%99%94+%EC%9E%90%EC%98%81%EC%97%85&hl=ko&gl=KR&ceid=KR%3Ako",
-    "하닉 하이닉스 청주 원도심 상권 공실률: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%ED%95%98%EB%8B%89+%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4+%EC%B2%AD%EC%A3%BC+%EC%9B%90%EB%8F%84%EC%8B%AC+%EC%83%81%EA%B6%8C+%EA%B3%B5%EC%8B%A4%EB%A5%A0&hl=ko&gl=KR&ceid=KR%3Ako"
+    "site:bok.or.kr 반도체 소비 성과급: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abok.or.kr+%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%86%8C%EB%B9%84+%EC%84%B1%EA%B3%BC%EA%B8%89&hl=ko&gl=KR&ceid=KR%3Ako"
   ],
   "schema_version": 2,
   "seen_keys": [
@@ -1618,7 +1616,7 @@
   "last_candidate_count": 0,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
-  "last_error_count": 3,
+  "last_error_count": 1,
   "last_item_outcomes": {},
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
   "last_source_outcome": "incomplete",
