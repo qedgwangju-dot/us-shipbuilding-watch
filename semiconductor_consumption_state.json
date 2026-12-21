@@ -151,12 +151,10 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-21T23:56:22+09:00",
-  "last_new_count": 0,
+  "last_run_kst": "2026-12-22T07:30:41+09:00",
+  "last_new_count": 1,
   "last_sent_count": 0,
-  "last_errors": [
-    "반도체 수혜지역 생활소비 서비스 소비: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%88%98%ED%98%9C%EC%A7%80%EC%97%AD+%EC%83%9D%ED%99%9C%EC%86%8C%EB%B9%84+%EC%84%9C%EB%B9%84%EC%8A%A4+%EC%86%8C%EB%B9%84&hl=ko&gl=KR&ceid=KR%3Ako"
-  ],
+  "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
     "8969b95cf43257a249807159bc4cd0fa",
@@ -602,7 +600,8 @@
     "12df3d1a912a1a0cefb4829cd49ea3f8",
     "3db9acc9df49f1abd77fd79764f74222",
     "13f6118eb9d2538b175ef3b36f4e9a6f",
-    "7dd9a6946dc052c62e472e49a3c9a5be"
+    "7dd9a6946dc052c62e472e49a3c9a5be",
+    "efdcd5185b0761cfddf5ebe27bd4064f"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1525,7 +1524,7 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "degraded",
+  "last_outcome": "complete",
   "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
@@ -1613,13 +1612,17 @@
       "checkpoint_commit": "b25f253412b538c0f4781217e8b7d0d2f9dcc9a5"
     }
   },
-  "last_candidate_count": 0,
+  "last_candidate_count": 1,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
-  "last_error_count": 1,
-  "last_item_outcomes": {},
+  "last_error_count": 0,
+  "last_item_outcomes": {
+    "efdcd5185b0761cfddf5ebe27bd4064f": {
+      "status": "historical_gap_review"
+    }
+  },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
-  "last_source_outcome": "incomplete",
+  "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
   "last_delivery_preflight_error": null,
   "recovery_review": {
@@ -2205,9 +2208,20 @@
         "key": "13f6118eb9d2538b175ef3b36f4e9a6f"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "efdcd5185b0761cfddf5ebe27bd4064f": {
+      "item": {
+        "title": "반도체벨트 소비 훈풍 … 서울보다 2배 뛰어 - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHam00ZGRENGVqZ1pSaGN2YzBmNi0yRmZPeXFOTDY5RUFXck9xY2xTZnRfeDhTM3poQ2ktRC0zaThYUldCTFZsckJEXzV3QUR6cHJjYQ?oc=5",
+        "source": "매일경제",
+        "pub_kst": "2026-12-18T17:57+09:00",
+        "kind": "news",
+        "key": "efdcd5185b0761cfddf5ebe27bd4064f"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-21T05:55:06+09:00",
+  "last_successful_collection_kst": "2026-12-22T07:30:41+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
