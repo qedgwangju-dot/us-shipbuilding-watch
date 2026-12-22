@@ -3887,12 +3887,12 @@
   },
   "last_result": {
     "ok": false,
-    "errors": 2,
-    "pending": 0,
+    "errors": 3,
+    "pending": 1,
     "refinery_sent": 0,
     "spr_sent": 0,
     "unverified_archived": 91,
-    "at": "2026-12-22T05:12:29+09:00"
+    "at": "2026-12-22T11:06:26+09:00"
   },
   "archived_unverified": {
     "refinery:news:refinery_article_3732d92a79dc14aedccf4fe8": {
