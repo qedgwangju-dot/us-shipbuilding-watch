@@ -28,24 +28,6 @@
       "queued_at": "2026-12-22T11:06:12+09:00",
       "attempts": 1,
       "invalid_items": []
-    },
-    "spr:news:venezuela_output_double_deals_20260902": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "venezuela_output_double_deals_20260902",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "67166d50cd553bad6feb291e",
-          "title": "Venezuela oil output to more than double in next few years: US - Kuwait Times",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFhpZ1RsTFdiX2JsdWRWeUdwSk85bmtKeFQ1dDhrWmcybHRDT1VaMlN4X1pnaEpqVUVoOWpCVzY5aVU2eXBUQWZkLXEyd1Q1NXJmT1BnaDljYnJoYTNZdk8xSXNCamctSnlxUndMZXpPSUVycHpXUHpScGJ1anA4OTZ1Vi1kUmdOTlZvR2t4QjJJRDM4VldjdFFsbkNmNlc1Y3dobWZGdFUwWWtET1HSAbIBQVVfeXFMTm83eWlTaTlsdTZNZVdyOTBsR0NSVEdGd2FzSjRheGN1WjBwV2tGbHZLOEpMTGhKa0pTZzFmR3pnU2dVNGhUT2JUMkJOQXU1ZjJfZzJmM21oamh3by01V181M0hVVHhyNEtWWHVFQzFoSE1KOWRJVHBtWTNJeDBUWVNkVDFHcVY3emNfMmpoQ19oamhXWlhaeEFpVDNpblNGWHRGZk52eUJvcGpLY3F3TWRsQQ?oc=5",
-          "source": "Kuwait Times",
-          "source_url": "https://kuwaittimes.com",
-          "pub_kst": "2026-09-02T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-22T11:06:22+09:00",
-      "attempts": 0
     }
   },
   "receipts": [
@@ -3878,6 +3860,14 @@
       "at": "2026-12-22T05:12:21+09:00",
       "ids": [
         "b1f48e84329edde89a1ffb23"
+      ]
+    },
+    {
+      "key": "spr:news:venezuela_output_double_deals_20260902",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-22T11:06:24+09:00",
+      "ids": [
+        "67166d50cd553bad6feb291e"
       ]
     }
   ],
