@@ -29,24 +29,6 @@
       "attempts": 1,
       "invalid_items": [],
       "held_items": []
-    },
-    "refinery:news:rfs_sre_2025_package_20260831": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "rfs_sre_2025_package_20260831",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "eb452fa53c7f573e30f5f1c0",
-          "title": "EPA: 3 new SRE petitions filed, 16 SRE petitions now pending - Biodiesel Magazine",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWG5UcDlzaUVIQ1RoVG9xdUNmZy0tV2N4V2FwOENuSmltckxUR20teVZkX3ItR2xMZ09ZaDVET21fci1ULWdkbVFRV3kxR3U5dFR2dXFCSVZrZ1B1THlRaTVIeHRLSk1IbzdfWF9zbHZVd2RlSkxGTnVvMVlydkNCaFp6OWxjSEJLc003VjRRU1haWm90VXBfRHk2R2ZaQQ?oc=5",
-          "source": "Biodiesel Magazine",
-          "source_url": "https://biodieselmagazine.com",
-          "pub_kst": "2026-12-22T17:11+09:00"
-        }
-      ],
-      "queued_at": "2026-12-23T01:14:02+09:00",
-      "attempts": 0
     }
   },
   "receipts": [
@@ -3887,6 +3869,14 @@
       "at": "2026-12-22T11:06:24+09:00",
       "ids": [
         "67166d50cd553bad6feb291e"
+      ]
+    },
+    {
+      "key": "refinery:news:rfs_sre_2025_package_20260831",
+      "reason": "existing_event_priority",
+      "at": "2026-12-23T01:14:05+09:00",
+      "ids": [
+        "eb452fa53c7f573e30f5f1c0"
       ]
     }
   ],
