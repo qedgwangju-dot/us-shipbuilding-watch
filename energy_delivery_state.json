@@ -5,7 +5,7 @@
       "topic": "refinery",
       "kind": "news",
       "event_key": "refinery_article_3fdc3205385405a04ec0c31b",
-      "status": "enrichment_pending",
+      "status": "source_blocked",
       "items": [
         {
           "id": "3fdc3205385405a04ec0c31b",
@@ -13,11 +13,21 @@
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdkhabHVBZTlPdXBsWVVOTElJUFc2RlUtZ2lDM0kxYjd3bEZqZ1M0WUlwcXY4MjQ2ZzcxNHFHRGw5M3RQMEtnZWNoUmZ1ZXFpOU16R01IRmZHMzBqY2Y0REJDQ2FRVnlKNGJfUHkzdGJRbHJGOFE?oc=5",
           "source": "finance.biggo.com",
           "source_url": "https://finance.biggo.com",
-          "pub_kst": "2026-12-22T10:25+09:00"
+          "pub_kst": "2026-12-22T10:25+09:00",
+          "_source_blocked": true,
+          "_source_failure": {
+            "stage": "translation_google",
+            "reason": "http_rate_limit",
+            "blocked_before_request": false,
+            "provider": "www.google.com",
+            "request_url_sha256": "295d44f0ff0ebcdc30c4ed43ab47c903da267a1a7e919224f16ccf0bbbf9e231",
+            "http_status": 429
+          }
         }
       ],
       "queued_at": "2026-12-22T11:06:12+09:00",
-      "attempts": 0
+      "attempts": 1,
+      "invalid_items": []
     }
   },
   "receipts": [
