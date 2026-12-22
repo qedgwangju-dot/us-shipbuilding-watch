@@ -151,10 +151,13 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-22T07:30:41+09:00",
-  "last_new_count": 1,
+  "last_run_kst": "2026-12-22T12:29:06+09:00",
+  "last_new_count": 2,
   "last_sent_count": 0,
-  "last_errors": [],
+  "last_errors": [
+    "반도체 수혜지역 생활소비 서비스 소비: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%88%98%ED%98%9C%EC%A7%80%EC%97%AD+%EC%83%9D%ED%99%9C%EC%86%8C%EB%B9%84+%EC%84%9C%EB%B9%84%EC%8A%A4+%EC%86%8C%EB%B9%84&hl=ko&gl=KR&ceid=KR%3Ako",
+    "하닉 월세 가게 텅텅 상가: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%ED%95%98%EB%8B%89+%EC%9B%94%EC%84%B8+%EA%B0%80%EA%B2%8C+%ED%85%85%ED%85%85+%EC%83%81%EA%B0%80&hl=ko&gl=KR&ceid=KR%3Ako"
+  ],
   "schema_version": 2,
   "seen_keys": [
     "8969b95cf43257a249807159bc4cd0fa",
@@ -601,7 +604,8 @@
     "3db9acc9df49f1abd77fd79764f74222",
     "13f6118eb9d2538b175ef3b36f4e9a6f",
     "7dd9a6946dc052c62e472e49a3c9a5be",
-    "efdcd5185b0761cfddf5ebe27bd4064f"
+    "efdcd5185b0761cfddf5ebe27bd4064f",
+    "1cc8d2227834c887907f07e802877504"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1524,8 +1528,26 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
-  "pending_items": {},
+  "last_outcome": "in_progress",
+  "pending_items": {
+    "a381a3dc89e8a6e5e5972eec114591a7": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "[2027 경제정책] 반도체 호황에도 깊어진 '양극화'…자산 쏠림에 경제성장 '발목' - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aN1lRQS1YamswbTdIcVFWeVVvM3ZIdG9XY25RN1dnX0xxS3ZzclZpS015UnNGZnVHbXY0RGlobWwtN01xdVRpczVqQ0lnQWVTdFF3VTR2QUdieUda?oc=5",
+        "source": "뉴스핌",
+        "pub_kst": "2026-12-22T10:28+09:00",
+        "kind": "news",
+        "key": "a381a3dc89e8a6e5e5972eec114591a7"
+      },
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-22T12:29:06+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.newspim.com/news/view/20261221000704",
+      "message_sha256": "2a798e82dc5a21994c7eec9d90aad9cd38918d0ce07fe9c70a28fcb769a33b5a",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    }
+  },
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1612,17 +1634,24 @@
       "checkpoint_commit": "b25f253412b538c0f4781217e8b7d0d2f9dcc9a5"
     }
   },
-  "last_candidate_count": 1,
+  "last_candidate_count": 2,
   "last_send_attempt_count": 0,
-  "last_pending_count": 0,
-  "last_error_count": 0,
+  "last_pending_count": 1,
+  "last_error_count": 2,
   "last_item_outcomes": {
-    "efdcd5185b0761cfddf5ebe27bd4064f": {
-      "status": "historical_gap_review"
+    "1cc8d2227834c887907f07e802877504": {
+      "status": "suppressed_stale"
+    },
+    "a381a3dc89e8a6e5e5972eec114591a7": {
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.newspim.com/news/view/20261221000704",
+      "message_sha256": "2a798e82dc5a21994c7eec9d90aad9cd38918d0ce07fe9c70a28fcb769a33b5a",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
-  "last_source_outcome": "queried",
+  "last_source_outcome": "incomplete",
   "last_delivery_preflight": "verified",
   "last_delivery_preflight_error": null,
   "recovery_review": {
