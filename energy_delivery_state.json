@@ -29,6 +29,24 @@
       "attempts": 1,
       "invalid_items": [],
       "held_items": []
+    },
+    "refinery:news:rfs_sre_2025_package_20260831": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "rfs_sre_2025_package_20260831",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "5161e5c060b8b81c5f36a286",
+          "title": "EPA’s small refinery exemptions draw mixed reviews - agrinews-pubs.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlo0djl5amg5MWJkaG9Ga1dPblRDclpZeDFGckh0Q3hmbnFMcmpZZ1M0UWtBT0F2YzBvaWREQUNYMjBQZW5yb0ZsTko3cllxLVNZYnRncHhzUkxwMHc5aDRuM3ZLUThYNFQxMjZ3WHFNQnFXYlJ0YjJNYjV4MGZINEdwQWdsYWFQdE15elFPeFpYc1Y0cWFFeXloRkc5aUl3UGc?oc=5",
+          "source": "agrinews-pubs.com",
+          "source_url": "https://www.agrinews-pubs.com",
+          "pub_kst": "2026-09-12T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-24T00:15:01+09:00",
+      "attempts": 0
     }
   },
   "receipts": [
