@@ -593,7 +593,17 @@ class ImageReportTests(unittest.TestCase):
         with Image.open(io.BytesIO(report.image)) as img:
             self.assertEqual(img.width,1080)
             self.assertLess(img.width+img.height,9900)
-            self.assertGreater(img.height,1200)
+            self.assertGreater(img.height,900)
+        # This fixture now spans pages. The complete report, not its first
+        # image alone, must contain the data and meet Telegram's limits.
+        self.assertGreaterEqual(len(report.images),2)
+        heights=[]
+        for page in report.images:
+            with Image.open(io.BytesIO(page)) as img:
+                self.assertEqual(img.width,1080)
+                self.assertLess(img.width+img.height,9900)
+                heights.append(img.height)
+        self.assertGreater(sum(heights),1200)
 
     def test_dashboard_no_comparison_for_unrelated_units_or_ranges(self):
         import semiconductor_consumption_image as im
