@@ -1,6 +1,9 @@
 {
   "initialized": true,
   "seen": [
+    "efab2ab09700b09414d52e65",
+    "be1e2985d05a1f946c196cb3",
+    "4fec940f8bc75ee92fdc9340",
     "eb452fa53c7f573e30f5f1c0",
     "b1f48e84329edde89a1ffb23",
     "75fad98a15c1e0149ada027a",
@@ -485,7 +488,7 @@
     "c99a2657478daa3c4a8a896e",
     "a8e7de25f5234e183c67fd9e"
   ],
-  "last_run_kst": "2026-12-23T06:30:44+09:00",
+  "last_run_kst": "2026-12-23T10:34:49+09:00",
   "last_source_error_count": 0,
   "last_translation_error_count": 0,
   "events": {
