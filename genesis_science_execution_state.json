@@ -1,5 +1,5 @@
 {
-  "last_checked_kst": "2026-12-24T02:51:22+09:00",
+  "last_checked_kst": "2026-12-24T07:26:06+09:00",
   "schema": 1,
   "seen": {
     "doe-genesis-phase2-awards:2026-10-08": {
@@ -32,7 +32,9 @@
     "official_new_docs_verified": 5,
     "official_urls_considered": 9,
     "search_coverage_gap": false,
-    "source_errors": [],
+    "source_errors": [
+      "공식 뉴스 검색 실패 site:whitehouse.gov/fact-sheets \"Genesis Mission\" (awar: HTTPError"
+    ],
     "whitehouse_verified": 1
   },
   "uncertain": {}
