@@ -151,8 +151,8 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-23T11:52:50+09:00",
-  "last_new_count": 0,
+  "last_run_kst": "2026-12-23T18:35:48+09:00",
+  "last_new_count": 2,
   "last_sent_count": 0,
   "last_errors": [],
   "schema_version": 2,
@@ -603,7 +603,8 @@
     "7dd9a6946dc052c62e472e49a3c9a5be",
     "efdcd5185b0761cfddf5ebe27bd4064f",
     "1cc8d2227834c887907f07e802877504",
-    "a381a3dc89e8a6e5e5972eec114591a7"
+    "a381a3dc89e8a6e5e5972eec114591a7",
+    "4dae7bf883007cfeff54947ff2608361"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1534,8 +1535,26 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
-  "pending_items": {},
+  "last_outcome": "in_progress",
+  "pending_items": {
+    "8ed4cecc0a7b7069bfe20fce8ea548e1": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "반도체 거대 이익에도 민생은 되레 '팍팍'…해법은 양극화 극복 - 논객닷컴",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pcVVVY3FaUWVwSThuck5iUkNsaXBwVlhWNWFRUVF4cWdwRHl0NWJVRElWemZGMHV3RVljUndvNFpHS1JTTThtTEVFZnJ3aDQ4UkhNWExURGFsdlJVb1dmWEt0M1ZsdkVX0gFrQVVfeXFMTlhjOE9FQW9FcEJIaXI2RUxKSHMtYU9xVlJBS1lzelVqd2hvU1BDWVdJSmx6SnY1cXVSYy1oU3V6dTZVSjk1dGNHUS1VaFRhUTFIbnA1eno2elhIaFdLSUZKOTI3OFY2YU55Tzg?oc=5",
+        "source": "논객닷컴",
+        "pub_kst": "2026-12-23T15:42+09:00",
+        "kind": "news",
+        "key": "8ed4cecc0a7b7069bfe20fce8ea548e1"
+      },
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-23T18:35:48+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.nongaek.com/news/articleView.html?idxno=97998",
+      "message_sha256": "90203c3b78017a5598678107c7b49d88cbfbb978cbfe259ef19eac23616c1e4b",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    }
+  },
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1630,11 +1649,22 @@
       "checkpoint_commit": "ae4268728f27179b74b84f1b7cd213fd2a8f3835"
     }
   },
-  "last_candidate_count": 0,
+  "last_candidate_count": 2,
   "last_send_attempt_count": 0,
-  "last_pending_count": 0,
+  "last_pending_count": 1,
   "last_error_count": 0,
-  "last_item_outcomes": {},
+  "last_item_outcomes": {
+    "4dae7bf883007cfeff54947ff2608361": {
+      "status": "historical_gap_review"
+    },
+    "8ed4cecc0a7b7069bfe20fce8ea548e1": {
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.nongaek.com/news/articleView.html?idxno=97998",
+      "message_sha256": "90203c3b78017a5598678107c7b49d88cbfbb978cbfe259ef19eac23616c1e4b",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    }
+  },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
   "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
@@ -2233,9 +2263,20 @@
         "key": "efdcd5185b0761cfddf5ebe27bd4064f"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "4dae7bf883007cfeff54947ff2608361": {
+      "item": {
+        "title": "\"테슬라는 기본, 수입차 한 대 더\"… 동탄百 명품매출은 35% 껑충 - 매일경제 마켓",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MOWpBQ2tQM0Y0RGU3MUwtZi1jeE9VeWluLVl2YnZ1cnRGQm9hNVhiNG1ZWF82X3hTQ0V1aVFDX1FZTFJkbVc2QVdSS2RmaUduTEE?oc=5",
+        "source": "매일경제 마켓",
+        "pub_kst": "2026-12-18T17:35+09:00",
+        "kind": "news",
+        "key": "4dae7bf883007cfeff54947ff2608361"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-23T11:52:50+09:00",
+  "last_successful_collection_kst": "2026-12-23T18:35:45+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
