@@ -29,42 +29,6 @@
       "attempts": 1,
       "invalid_items": [],
       "held_items": []
-    },
-    "refinery:news:refinery_article_1cbaae1654a4e68aad5fd793": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_1cbaae1654a4e68aad5fd793",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "1cbaae1654a4e68aad5fd793",
-          "title": "Trump is turning to Putin for fuel — and missing the diesel boom in Nigeria - Washington Examiner",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWZlVGtRUFltN2Z0OHY5aUdFVXJFZlRlajF5aWNnTWhHMDYydHFlNTlvdFNVWVFlYjRiN1VEeC0xLUlzNXlORjhSRmRLRGp1bUIyUXIwSWthcFRjVFE4QUdjWlVWbndJNlhNa1RUOTd6Y0FXQkhJcUVUbExqWXo0SHoyZGY4cnU2Q0FJ?oc=5",
-          "source": "Washington Examiner",
-          "source_url": "https://www.washingtonexaminer.com",
-          "pub_kst": "2026-10-16T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-24T05:45:23+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_eddbc6d3c5c3f58bdaa44cd0": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_eddbc6d3c5c3f58bdaa44cd0",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "eddbc6d3c5c3f58bdaa44cd0",
-          "title": "ASA Sounds Alarm on EPA Refinery Exemptions That Could Cost Soybean Farmers $1 Billion - American Ag Network",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWlV6MGpITzE0VmY2blN1VlA4b3JtQnI4S25lbkRlRTNmbHhhSTJUa25xYkZIdVg2LUNBZDZ3bXJNMVJzS2l5YVhhSFNYOU5kWDYybG5PU2ZJX2UzNEhtNHBaMy1Dam1RcFhDWnVxOXBPclVId09Dakk3bDJPd2dsTGdSVFh6TFJvM09acnozR0ViVzlEaEJ1bFhpeEdmZlctX2QtOHlQNFQ3YVliNG1tcmoxZDExNTB3b09hYlhhOC0xdjZIX3pIdE5XUQ?oc=5",
-          "source": "American Ag Network",
-          "source_url": "https://www.americanagnetwork.com",
-          "pub_kst": "2026-08-28T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-24T05:45:23+09:00",
-      "attempts": 0
     }
   },
   "receipts": [
@@ -3953,6 +3917,22 @@
       "at": "2026-12-24T00:15:03+09:00",
       "ids": [
         "5161e5c060b8b81c5f36a286"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_1cbaae1654a4e68aad5fd793",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-24T05:45:25+09:00",
+      "ids": [
+        "1cbaae1654a4e68aad5fd793"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_eddbc6d3c5c3f58bdaa44cd0",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-24T05:45:25+09:00",
+      "ids": [
+        "eddbc6d3c5c3f58bdaa44cd0"
       ]
     }
   ],
