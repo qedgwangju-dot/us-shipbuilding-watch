@@ -29,6 +29,24 @@
       "attempts": 1,
       "invalid_items": [],
       "held_items": []
+    },
+    "spr:news:spr_article_c7c185478d99f6b2b49c8172": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "spr_article_c7c185478d99f6b2b49c8172",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "c7c185478d99f6b2b49c8172",
+          "title": "US nears deal to secure long-term access to Venezuela’s oil reserves, sources say - BOE Report",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREJXWUFzSVR5eHhXZGhpZWRjZUhIUmVZR3RqdDg0RHNIOTVhdi1zSXlkZEhXS3RVM2xJb1k0Qm5FWG9pREhQbFlWYlV0NmxfSXdxcE9zUXJqcDJhVGVuYTcxalo0Rmh2SHMxakFZQ09mNmROVFlNQVVQSVZDRWVSTzV1SDRONXB1aWd3UGZhazJIZ2xBWlVrVEJYMnJQLXhFVF9kVlRtV2FRSGJUOTJIMUF6a9IBuAFBVV95cUxQX3ptT0VFaTlmUzh1ZWlkQndfMXNWTF8yQUVyMmNCcWtXaFBvUG1Jbk5PWEN2SExvQTFpblU1LVZCcUZOYnRpVUZBT2ZLTC1KV19lekxoVmsycGI3Z0dnaW9OS2JwVjZraW1TZEZQTUZGLTlPNEktelh1VjJUd2JWSkRfa2t4eEVtV2RYU003TGxKZnlCMHcxS09ySmllRzE3b2dFdlptaW1MeGtjei1SUzJPaWJXdUxP?oc=5",
+          "source": "BOE Report",
+          "source_url": "https://boereport.com",
+          "pub_kst": "2026-08-27T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-23T10:34:54+09:00",
+      "attempts": 0
     }
   },
   "receipts": [
