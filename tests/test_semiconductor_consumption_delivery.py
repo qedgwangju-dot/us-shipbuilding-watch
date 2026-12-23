@@ -611,6 +611,64 @@ class ImageReportTests(unittest.TestCase):
         self.assertFalse(any(c["value"]=="3%" for c in model["cards"]))
 
 
+
+    def test_dec23_readability_no_false_income_card_and_all_facts_retained(self):
+        import semiconductor_consumption_image as im
+        facts=[
+            "인공지능 열풍으로 올해 3.8%, 내년 3.9%의 높은 경제성장률이 예상되지만 가계 실질소득은 감소했다.",
+            "특히 지난 11월에는 전체 수출에서 반도체가 차지하는 비중이 51.8%를 기록해 사상 처음으로 절반을 넘어섰다.",
+            "올해 3분기 물가를 반영한 가계 실질소득은 전년 동기 대비 2% 넘게 줄어 2년 반 만에 감소세로 돌아섰다.",
+            "특히 하위 20%(1분위) 등 저소득층 소득이 급감하고 자산 격차까지 벌어졌다.",
+            "명목 국내총생산(GDP)에서 반도체 등 정보기술(IT) 산업이 차지하는 비중 역시 지난해 9.0%에서 올해 1~3분기 23.1%로 급등했다.",
+            "자영업 폐업 건수는 2020년 89만5천건에서 2025년 97만5천건(폐업률 8.64%)으로 늘었다.",
+            "폐업 소상공인의 68.5%가 평균 8천531만원의 부채를 안고 문을 닫았다.",
+            "정부는 공공일자리 150만명, 민간 일자리·직업훈련 89만명 이상 등 총 239만명 이상을 지원한다.",
+            "기준중위소득을 역대 최대인 6.7% 인상한다.",
+            "월세 세액공제 대상 월세액 한도는 연 1천만원에서 1천400만원으로 늘린다.",
+            "정책금융 공급을 올해 633조7천억원에서 내년 678조3천억원으로 44조6천억원 확대한다.",
+            "내년 1분기 용인 반도체 일반산단 SK하이닉스 1호팹 가동을 지원하고 7대 SEED 분야에 4조원을 투입한다.",
+            "하반기에는 초기자본 20조원 규모의 전략형 국부펀드 투자도 본격화한다.",
+        ]
+        sections=im.report_sections({},facts)
+        model=im.dashboard_model(sections,2026)
+        self.assertTrue(any(c["label"]=="전체 수출 중 반도체 비중" and c["value"]=="51.8%" for c in model["cards"]))
+        self.assertTrue(any(c["label"].startswith("가계 실질소득") and "2%" in c["value"] and "초과" in c["value"] for c in model["cards"]))
+        self.assertFalse(any(c["value"]=="20%" for c in model["cards"]))
+        self.assertTrue(any("하위 20%" in x for x in model["details"]))
+        self.assertTrue(any(c["label"]=="정책금융 공급 계획" and [r["value"] for r in c["rows"]]==[633.7,678.3] for c in model["charts"]))
+        self.assertIn("자영업·골목상권",model["detail_groups"])
+        self.assertIn("주거·세제·생활비 지원",model["detail_groups"])
+        pages=im.dashboard_pages(sections,2026)
+        self.assertGreater(len(pages),1)
+        self.assertEqual(sorted(x for p in pages for x in p["details"]),sorted(model["details"]))
+        report=im.build_photo_report({"title":"반도체 호황에도 민생 회복 지연","source":"캡처 재현","pub_kst":"2026-12-23T15:42:00+09:00"},"https://example.com/article",facts)
+        from PIL import Image
+        self.assertEqual(len(report.images),len(pages))
+        self.assertTrue(all(Image.open(io.BytesIO(p)).width==1080 for p in report.images))
+        self.assertNotEqual(report.digest(),im.PhotoReport(report.image,report.caption).digest())
+
+    def test_album_receipt_verifies_every_page_without_retry(self):
+        import semiconductor_consumption_image as im
+        report=im.PhotoReport(b"page1","원문: https://example.com",(b"page2",))
+        valid=[{"message_id":8,"chat":{"id":123},"photo":[{"file_id":"p1"}]},
+               {"message_id":9,"chat":{"id":123},"photo":[{"file_id":"p2"}]}]
+        for results,ok in ((valid,True),(valid[:1],False),
+                          ([valid[0],dict(valid[1],chat={"id":456})],False)):
+            response=mock.Mock(status_code=200)
+            response.json.return_value={"ok":True,"result":results}
+            with mock.patch.object(requests,"post",return_value=response) as post:
+                if ok:
+                    receipt=w.send_telegram("fixture-token","123",report)
+                    self.assertEqual(receipt["message_ids"],[8,9])
+                    self.assertEqual(receipt["image_count"],2)
+                else:
+                    with self.assertRaises(w.TelegramDeliveryUnknown):
+                        w.send_telegram("fixture-token","123",report)
+                post.assert_called_once()
+                self.assertTrue(post.call_args.args[0].endswith("/sendMediaGroup"))
+                self.assertEqual(post.call_args.kwargs["files"]["page1"][1],b"page2")
+
+
     def test_photo_multipart_requires_photo_and_matching_chat_receipt(self):
         import semiconductor_consumption_image as im
         report=im.PhotoReport(b"fixture-png","원문: https://example.com/article")
