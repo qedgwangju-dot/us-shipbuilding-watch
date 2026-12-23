@@ -29,6 +29,60 @@
       "attempts": 1,
       "invalid_items": [],
       "held_items": []
+    },
+    "refinery:news:refinery_article_4fec940f8bc75ee92fdc9340": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_4fec940f8bc75ee92fdc9340",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "4fec940f8bc75ee92fdc9340",
+          "title": "EPA Administrator Zeldin Announces American Farmer First Policy During Three-Day Swing in Iowa and Wisconsin - U.S. Environmental Protection Agency (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWtQMEZWYXo5cXVWZFJPVVZ4dkc0RERKZ3FfZWxMVGdwUGlFdFExMVE4SmpGRnF0Wjl0RGFFdHBtQjRVak1oLW5TVkhSVldZQUJSOFVHVndNcDMzb01GdUp2RTlGbG5paVNRelV6VzRuUWpxSnlhSEp3Vl9hTmpFNUFyd0FsU1k3Z1VhYWhDTkViYWJyNEU2WmxJaWtOUjBUN3FQNU1HUEQ3RkFyYnc2c3p1aGRTVnJKZTU0?oc=5",
+          "source": "U.S. Environmental Protection Agency (.gov)",
+          "source_url": "https://www.epa.gov",
+          "pub_kst": "2026-10-14T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-23T10:34:46+09:00",
+      "attempts": 0
+    },
+    "refinery:news:refinery_article_be1e2985d05a1f946c196cb3": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_be1e2985d05a1f946c196cb3",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "be1e2985d05a1f946c196cb3",
+          "title": "Re: Notice of Intent to Sue Pursuant to 42 U.S.C. § 7604(b)(2) for Failure to Issue Decisions on 2025 Small Refinery Hardship P - U.S. Environmental Protection Agency (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1lfZzdKOXVsNlBKVk1haUNFbFptQ1ppc3MxdzNtMnJISUd1YUdsdEc0aVQ4TnFLblBIWWtzUEhEQlQwbERDb2NBOGFtVVJmZmdHQXdjc3ZyYkZ4S19IV2xyWXROZDhMY0JCZDZMaFV5WTdFNWNzUlZwSU1tWlFjTjBUdUg3WWNDQmVLWDYwZ050R3ByOGN3SF8tenU?oc=5",
+          "source": "U.S. Environmental Protection Agency (.gov)",
+          "source_url": "https://www.epa.gov",
+          "pub_kst": "2026-01-23T17:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-23T10:34:46+09:00",
+      "attempts": 0
+    },
+    "refinery:news:rfs_sre_2025_package_20260831": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "rfs_sre_2025_package_20260831",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "efab2ab09700b09414d52e65",
+          "title": "Small Refinery Exemption Studies from the Department of Energy - U.S. Environmental Protection Agency (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjJ4b2tydlhaM3BPT3VrU3ZxUnpoaWNIcTRpTkRQNTBUdllFa1RjZjVwM2w4X0dNYzJBMDc5blNXY2RxZXZSNDFxVmw1ZXhYY1V4dVhGUDNlYW9sSjVVTDlhanZ4RzZENU5MX1o1eVZZOE5YOWhpSlZDbkkyMzJZZ2NHbjFKcTVwdGFXRDNqZ2VzdUpMSmtmS2dtcm9BeUdQQVB5TEl0X2JmdDZxdzNfczhxcEN4dkc2WUJucA?oc=5",
+          "source": "U.S. Environmental Protection Agency (.gov)",
+          "source_url": "https://19january2017snapshot.epa.gov",
+          "pub_kst": "2017-05-27T09:38+09:00"
+        }
+      ],
+      "queued_at": "2026-12-23T10:34:46+09:00",
+      "attempts": 0
     }
   },
   "receipts": [
