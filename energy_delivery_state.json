@@ -46,259 +46,8 @@
         }
       ],
       "queued_at": "2026-12-24T09:55:49+09:00",
-      "attempts": 3
-    },
-    "refinery:news:refinery_article_ae7737a7a32f338cf1048773": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_ae7737a7a32f338cf1048773",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "ae7737a7a32f338cf1048773",
-          "title": "Ukraine strikes Russian refineries again after a pause Trump had pushed for - Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmtkY0cyV3FwZzFGSENnVGdQdzhmRk5ieHBRWTRzdHJ6aTBPSU80U1lOVjJ6V1BOTXVmRXNjelF3ZzllUTg3QkU1WHU2aWRZV0hwV3ZpQmJaMTBmSUpWZjZ1TVVabkotSDdvLTgzVnMyWlVndExDUml0NTVENUQxOE5oTWliQVBwUlBsN195VUtaOE1hekQxZXA4Vk9ORGM?oc=5",
-          "source": "Nacionale",
-          "source_url": "https://www.nacionale.com",
-          "pub_kst": "2026-10-30T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_b4ba0d9489c008392f44b3c7": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_b4ba0d9489c008392f44b3c7",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "b4ba0d9489c008392f44b3c7",
-          "title": "Trump Administration May Restart Closed Refineries - The Institute for Energy Research",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlBCNzBSamUzMFc0N2JpUzZ0WVRoZDBiZ21wcXcyYS0yZjFfcDVMc0QxRldzRV82QmFYSndubkdObVNmNzRqMlhaVGhPd0RhUGNRblYtZUJJeHB1OTRsTFMzWWh4TlZUWTNLejd1NDI0SWxPTFUwU0JyY0NBeHZUajlNTXRfX3EtOV90OHBTN2QwNDctdU1zd1VGa185SzZyS2IwSS1wTHZRZUNzNGtYa3BSSTdJOFJScjBV?oc=5",
-          "source": "The Institute for Energy Research",
-          "source_url": "https://www.instituteforenergyresearch.org",
-          "pub_kst": "2026-10-29T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_58d1b80b5e08ecedf0aea718": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_58d1b80b5e08ecedf0aea718",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "58d1b80b5e08ecedf0aea718",
-          "title": "Oil refineries in russia increasing diesel production following agreement between Trump and putin — Reuters - ukranews",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUhPTG42cXRKYlkxYVdldk1zMkhQUzhhNnkxdTFpOHppYlYwOVdYVW1vdG5sWmN4dlZ6TXlKeVpuME94RFJJTHRVeWdjOEJ0WGYxMEFVTUhxS0RJYjZhekxJcjd5U0RZc0p6Q3d2Wi1nWDNMcjEtQVp3VnpVR0UwaEtJT3BqSUVwMkdRa3Vzam9tRVExcGZpTXBGaHdZWEU0bW5pREJiN3Zld0wtcXNUcFlLVE5sNFg2V2JtV01TTElzX1F1WVUtX1pTcEhOUTY10gHWAUFVX3lxTE9hOHYxbXB5MWt2a2EyQmNCc1ZUQkEwaXdNajFjaUpWX0hEMzVEdWgya0Y4ZTJWaUZna3BNRkZVd3dCZzFRLVhwV0ROVHNVNWtnZXJ0Nzd1NmN6ZDJIVkphMVJkTVk4cW1ySEhaTjgtbk8tVHREU3JDbll3TEtaMGRCVWJPWEQyY2RfcFV0cVp5SjRXc3o0azJWaV90NWM4TUkyOEoxRzdsZkxtOWp1bV9sMlNVNV93X05rWlZuX1FaUFZhS01PM01vckxxWmZCRlJvdnViWXc?oc=5",
-          "source": "ukranews",
-          "source_url": "https://ukranews.com",
-          "pub_kst": "2026-10-27T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_ee536c1db6ff622378cf70eb": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_ee536c1db6ff622378cf70eb",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "ee536c1db6ff622378cf70eb",
-          "title": "Brent Crude Jumped 4% to $113. Trump Is Throwing $150 Million at Refiners - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmJwbjM4MU55ZGVuRndxd0NEdUFKRVljN0RVT1ZrbVJkLTBRUU5LcFhiSzVvdTNseEs1ZUVWaEwzRGhZdXlQU1FpYmFpSXRoNGZhbVV2dEtTdFpzSGI2VnNmdkx1clB0cnhCQnpHV1ZPVzV2bkk0QmZUNnVuV3h4cEJjX203dmNseFYxa1U5d2tvXzNpUTdEYnZhRVpUWEJ2bzBQVmsxQlRCRF8tT3c2aW9pUQ?oc=5",
-          "source": "24/7 Wall St.",
-          "source_url": "https://247wallst.com",
-          "pub_kst": "2026-10-23T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_814b6a235cfac1209fc5454c": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_814b6a235cfac1209fc5454c",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "814b6a235cfac1209fc5454c",
-          "title": "Vance announces plan to use wartime authority to boost fuel production at Texas refinery - The Hill",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcnFIOUtjeWFFX2hSdzhfc2xiaEJ3OUhKeEV5Z05UZlFDMFdGODFMLXRERWx1cUxEaHp6TDNPa0dRNWNha1Z6eHRQcnNMOFNjT0FmQ3RQZ0JuX2xVa3ZFOFJPQmJzQWwxcGhlR1BQY2lFa0pjSkg1YXBuYXJnZWxBQkZ6ZkRuQk1mNmtKV1VpUXfSAZYBQVVfeXFMTXg5bGhnS00xbVdONWdnVGNyM2h3bjdtZ3hWeVR1b3hqaU41LXF5MGxad1E0bE9teklNZWFEcFFONUtYRldkOHRPZUEzd044OFNmS3REUGp0QlBoNDZuNkZlSV9ieEZxbFZKVFVJVUtyRzBmdHJJYlRtcHhreHllOTJDekJKenhOdXlqLWRtMllJdmRtZVZB?oc=5",
-          "source": "The Hill",
-          "source_url": "https://thehill.com",
-          "pub_kst": "2026-10-13T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_667c82af3d40020ed3081697": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_667c82af3d40020ed3081697",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "667c82af3d40020ed3081697",
-          "title": "'He better damn well stop' — Trump slams Zelensky for attacking Russian refineries, says Ukraine should get 'new president' - The Kyiv Independent",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUTh4c1J5WFRwWEZDWHFZRzRhWXR1cXp1VzlDOHUyNHRSNVY3Qkh0TnAxVFlMM0hzMV8xSnk2NnM5TUNsY0haNks3ckE0ZXZKYVY2WHhOME9tSU1ZTWdod1kyRGMwUG9JVW51V20wcHBncHlkUGtaMzNDRUNPOV9LTDRXZUg3M2FtUHFQekxvSnI3QUZjYnk1TmU5b1ZzYkI4alJFQ1hJRktjaE5TOUkxTW9JUnFLQ2ZZZ2lSY09NSUpmRlZCMWZKMFVRUTN2WjJWUW0tZXMxMnJ2Mzh6SHc?oc=5",
-          "source": "The Kyiv Independent",
-          "source_url": "https://kyivindependent.com",
-          "pub_kst": "2026-10-10T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_gasoline_policy_202609": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_gasoline_policy_202609",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "49b19a5b0c8a8eb916c5af35",
-          "title": "What Can Trump Do to Tame Diesel and Gasoline Prices as Midterms Loom? - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb08zeEplRlJweHlXR1VQNjQzMW0xdGZDaU5ZVko4VWZFaXU3dkFTX3BvYW55M1ltSnh1MEMxU3FOUmo2ZGt4Q1lqR2FOLUxELUlwWXZRSUljOUY0QXhiLXVmOWQ2d3JsWjdSZEk4SDBQdGxIczRodW1uSm15bk5LNlZ2R2JUQzRfMHVPZEw3ZkEzNHpwUkhDVzBsZUN3SG9iS3Vzakg0aHFXT1FT?oc=5",
-          "source": "Bloomberg.com",
-          "source_url": "https://www.bloomberg.com",
-          "pub_kst": "2026-10-07T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_9ea3eeb2c85ee87864a66497": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_9ea3eeb2c85ee87864a66497",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "9ea3eeb2c85ee87864a66497",
-          "title": "Banning Diesel Exports Won’t Solve Trump’s Biggest Problem - The New Republic",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1QkpiNzFIOHA1cmJhTjJqRmNkWUFJTm9fR3hsZWJLc0dnWjhtMFh0ZDgxdWFnVjNpLUlOMktqT2ZWVG5zZFVvMXhGZ3p1aHFNS3Qtd29WRVVhN2cwS1lNcHZxYjcxSkFheHAteXJROEZmYjZKeUZONDVuMWRPUU0?oc=5",
-          "source": "The New Republic",
-          "source_url": "https://newrepublic.com",
-          "pub_kst": "2026-09-30T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_5bfff0894ec8cd03491473ed": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_5bfff0894ec8cd03491473ed",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "5bfff0894ec8cd03491473ed",
-          "title": "Trump’s hidden tax on every American: how diesel touches everything that hits your wallet - Fortune",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsLTZYVGh6SWVtcmJ3blRqb19Ibmd5cVZWdjRJREpfLUFvanpZOENhQUJiOWNkV0NuVjNyRmZ2YjlMOXBVcDkwUVY2TlZIY1hkQ21IS3ZvNW0tSzU0SXo4dXIySG82dldDWnhWM1RYMnJhdEU?oc=5",
-          "source": "Fortune",
-          "source_url": "https://fortune.com",
-          "pub_kst": "2026-09-28T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_9f10a95e92ad4d12e42f7f4d": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_9f10a95e92ad4d12e42f7f4d",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "9f10a95e92ad4d12e42f7f4d",
-          "title": "Trump speculates on diesel fuel export ban as high prices ripple across US economy - The Conversation",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEJFTV9lcDF5NVB1MjVKNV9VQmdFT0Z1SlpqX2txYTI2YVh5NU5HdUppOGMxbzRTaXpEa3B3S0RzRFRmcURieHZWb082QXJraDZpeDVRMlpsMUNBRnJNRGFZczJvdEtTMGcxbzE5VWdWS1p4T1ljajg0amQ1UHV3UFRGNWlWSjVjdDVZNm5OdDdTTXViV3NDTnlicE1HQTZGTnVMUkItNlNpemlMY1RmS3k4VXdzOEE1?oc=5",
-          "source": "The Conversation",
-          "source_url": "https://theconversation.com",
-          "pub_kst": "2026-09-23T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_6ef4ff817c037ae1a7b46470": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_6ef4ff817c037ae1a7b46470",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "6ef4ff817c037ae1a7b46470",
-          "title": "Trump backs Louisiana Governor Jeff Landry's call for diesel export ban - Shreveport Times",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbWJheTNkdWw3dEowUWxITTMtUFhCWGp1c05FUG4xQzFkdGR4TW9jSmJ2bVo4UmpXTGJzNHZoZTVNc0VLX2UyYkRickJpQTJtUzNLSFZlU3E4U3BZTHZuMDFHaW1rRlB3end1R1l1UGtBV2NYdEJPNmMxckplMERCdFZDV2c5bW5MSUhkUktoMzRlaVo4UEd0R1JaazdSRkVvcmRGZHBBV2tlN2FZV3I0eVY4Z0hFNDAxbno1dmlYbWstbzNWZ3hnclgzVU1IVWduaVNBQ0VJN0duenpXWENNT05Cc04ycWxTZ0F4MlpMYjNBUHNP?oc=5",
-          "source": "Shreveport Times",
-          "source_url": "https://www.shreveporttimes.com",
-          "pub_kst": "2026-09-23T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_a94f603094ef327de7102b57": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_a94f603094ef327de7102b57",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "a94f603094ef327de7102b57",
-          "title": "Trump’s Diesel Export Dilemma: Can a Ban Lower Prices Without Deepening the Fuel Crunch? - Modern Diplomacy",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1hOb1h1eC14RmVXNkFORDkwempYZExLRFc0aXA5cXNBZzZjQWVlbmxBMVdyZDRRd2VRTTlpTTFNay1sREs1XzRmWWZydUtoblY5bEEtZXltV0pkcHhidHFOTUdxYVZnNDF0eXhVRVZmemhWb0ZydUFOVVJXMW1uOE9QRUVBY3ZCRnFMdFduYmN6dnhvQkplV2JjWWlDX3RJUXQ2aUxXdnIxREhiS2lTVnJ6b3JGa3UzdjlWeVpJUW9qUQ?oc=5",
-          "source": "Modern Diplomacy",
-          "source_url": "https://moderndiplomacy.eu",
-          "pub_kst": "2026-09-23T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_8036dbc26d412bb988c773b7": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_8036dbc26d412bb988c773b7",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "8036dbc26d412bb988c773b7",
-          "title": "Trump says Ukrainian strikes have put numerous Russian refineries out of commission - The New Voice of Ukraine",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOUdIMDRCRC1qUkphU3FzR1RpLWJUSElfdUdvZk03OF93SjJxNHg1V1BoRzlERDZnRUFoNU9rMnhVa05pYnQ0YzZvbTh3dTF3Mk9DRVc5eVE5d25Cc3RVWnhYbjY3aEZ0TkcwRUpIOWxFS01FbjJtbjdZOTg0RVJad1B4VmlIbFhPcTlKWW45WWlXNHk5NG43THN1Qk44Q2VBVVZvVzU4OTI2bjFBcGI5aHVyWFNCRUdjQmRnUWh5ONIBuAFBVV95cUxOSkhWWG95Y2VWVXdyTXRhdWp3Sm5mZlBNZGpmc2Y2OUNzR1hGYUJ5bV9NQkJadmh5cS1BZlNNWnFySUhkS1d6WGhNdzk0SGdMV2FNRWc5WVBRRkRpWFRtTWMxaHRZbEplWGxpa1EzMENOU3MzU0gyS1V2SnBZaHdlVE1SLXFNdVN4ek9hVzRZWmhBVkw3SWhESFloT21yM0pVUVVOc1hHWGp4UEdzdmtFUV90b0kxU1VF?oc=5",
-          "source": "The New Voice of Ukraine",
-          "source_url": "https://english.nv.ua",
-          "pub_kst": "2026-09-21T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
-    },
-    "refinery:news:refinery_article_c025181f3c2eb1b84ebc2106": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_c025181f3c2eb1b84ebc2106",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "c025181f3c2eb1b84ebc2106",
-          "title": "Trump tells Zelenskyy to stop ‘knocking out diesel fuel in Russia’ - TVP World",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQXhHMUJRWFY0SkZQTDJobk5JZXZvQ25NYlZFRUFHelpuSnBnNTF0ZUNwQnBUcjJvRWRVMDVJZDhUSDVxemxSdEhKZEdsemVDYW9YaU1FMWxqaWw2TWdDQWV5V3FWWTg0SXY2aWppVGd5YVB4Z1NZTFhVaWdwaU8yc2pJSnFBMDViREpHMzBXRS1fOV9YT3F3?oc=5",
-          "source": "TVP World",
-          "source_url": "https://tvpworld.com",
-          "pub_kst": "2026-09-13T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T05:13:14+09:00",
-      "attempts": 0
+      "attempts": 4,
+      "invalid_items": []
     }
   },
   "receipts": [
@@ -4219,6 +3968,118 @@
       "at": "2026-12-24T23:36:04+09:00",
       "ids": [
         "1d7bfc7d577c24fd3c87899f"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_ae7737a7a32f338cf1048773",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "ae7737a7a32f338cf1048773"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_b4ba0d9489c008392f44b3c7",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "b4ba0d9489c008392f44b3c7"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_58d1b80b5e08ecedf0aea718",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "58d1b80b5e08ecedf0aea718"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_ee536c1db6ff622378cf70eb",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "ee536c1db6ff622378cf70eb"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_814b6a235cfac1209fc5454c",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "814b6a235cfac1209fc5454c"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_667c82af3d40020ed3081697",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "667c82af3d40020ed3081697"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_gasoline_policy_202609",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "49b19a5b0c8a8eb916c5af35"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_9ea3eeb2c85ee87864a66497",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "9ea3eeb2c85ee87864a66497"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_5bfff0894ec8cd03491473ed",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "5bfff0894ec8cd03491473ed"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_9f10a95e92ad4d12e42f7f4d",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "9f10a95e92ad4d12e42f7f4d"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_6ef4ff817c037ae1a7b46470",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "6ef4ff817c037ae1a7b46470"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_a94f603094ef327de7102b57",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "a94f603094ef327de7102b57"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_8036dbc26d412bb988c773b7",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "8036dbc26d412bb988c773b7"
+      ]
+    },
+    {
+      "key": "refinery:news:refinery_article_c025181f3c2eb1b84ebc2106",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T05:13:16+09:00",
+      "ids": [
+        "c025181f3c2eb1b84ebc2106"
       ]
     }
   ],

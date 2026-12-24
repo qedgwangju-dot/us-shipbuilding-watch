@@ -1,6 +1,20 @@
 {
   "initialized": true,
   "seen": [
+    "c025181f3c2eb1b84ebc2106",
+    "8036dbc26d412bb988c773b7",
+    "a94f603094ef327de7102b57",
+    "6ef4ff817c037ae1a7b46470",
+    "9f10a95e92ad4d12e42f7f4d",
+    "5bfff0894ec8cd03491473ed",
+    "9ea3eeb2c85ee87864a66497",
+    "49b19a5b0c8a8eb916c5af35",
+    "667c82af3d40020ed3081697",
+    "814b6a235cfac1209fc5454c",
+    "ee536c1db6ff622378cf70eb",
+    "58d1b80b5e08ecedf0aea718",
+    "b4ba0d9489c008392f44b3c7",
+    "ae7737a7a32f338cf1048773",
     "1d7bfc7d577c24fd3c87899f",
     "0c1893fe6f23bc35cf813ded",
     "eddbc6d3c5c3f58bdaa44cd0",
@@ -493,7 +507,7 @@
     "c99a2657478daa3c4a8a896e",
     "a8e7de25f5234e183c67fd9e"
   ],
-  "last_run_kst": "2026-12-24T23:36:04+09:00",
+  "last_run_kst": "2026-12-25T05:13:16+09:00",
   "last_source_error_count": 0,
   "last_translation_error_count": 1,
   "events": {
