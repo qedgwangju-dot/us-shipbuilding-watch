@@ -46,25 +46,8 @@
         }
       ],
       "queued_at": "2026-12-24T09:55:49+09:00",
-      "attempts": 2
-    },
-    "refinery:news:rfs_sre_2025_package_20260831": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "rfs_sre_2025_package_20260831",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "1d7bfc7d577c24fd3c87899f",
-          "title": "RFA challenges EPA’s August SRE approvals - Biodiesel Magazine",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQklUYXJfQUNuRmtiYmV2bElVbDdqZDhFdDRFbFJ3UVJ5MlB4SUpmX1d5OC1vU21jUkRPakMwZ19nQTJUbGZYb096RFFic3I0cmFFdGpWaWNkUEF2cTJmYkRpenBsaGxDRHFnTGFaY1JjUndYR28xaWtpcWZ0aDhYb3FsSEJBQQ?oc=5",
-          "source": "Biodiesel Magazine",
-          "source_url": "https://biodieselmagazine.com",
-          "pub_kst": "2026-09-21T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-24T23:36:01+09:00",
-      "attempts": 0
+      "attempts": 3,
+      "invalid_items": []
     }
   },
   "receipts": [
@@ -3977,6 +3960,14 @@
       "at": "2026-12-24T15:58:37+09:00",
       "ids": [
         "0c1893fe6f23bc35cf813ded"
+      ]
+    },
+    {
+      "key": "refinery:news:rfs_sre_2025_package_20260831",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-24T23:36:04+09:00",
+      "ids": [
+        "1d7bfc7d577c24fd3c87899f"
       ]
     }
   ],
