@@ -151,7 +151,7 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-24T11:05:16+09:00",
+  "last_run_kst": "2026-12-24T17:57:03+09:00",
   "last_new_count": 0,
   "last_sent_count": 0,
   "last_errors": [],
@@ -2263,7 +2263,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-24T11:05:16+09:00",
+  "last_successful_collection_kst": "2026-12-24T17:57:03+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
