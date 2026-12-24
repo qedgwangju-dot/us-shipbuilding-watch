@@ -46,8 +46,25 @@
         }
       ],
       "queued_at": "2026-12-24T09:55:49+09:00",
-      "attempts": 1,
-      "invalid_items": []
+      "attempts": 1
+    },
+    "refinery:news:refinery_article_0c1893fe6f23bc35cf813ded": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_0c1893fe6f23bc35cf813ded",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "0c1893fe6f23bc35cf813ded",
+          "title": "Senate passes Farm Bill, sending legislation to Trump’s desk - Biodiesel Magazine",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUVRrMk1HOTZGT0FYZWdfTHBpb09nOVhlZWUwcXo1YjZJSGtrbTFhLXVaYkZJOUpfdVk1RmM0SG9UN29XLVZOVHBrOE15ZERQQ01wN0x2Zm9UWGZZSDdibDNlYmpMckQ4aFdQQWVfeVlPRW5KUnBnR25oV1liWHo2dzJsTkJINjgydTVCcmdZRGtFdmJpbHUyazZhYWpYUQ?oc=5",
+          "source": "Biodiesel Magazine",
+          "source_url": "https://biodieselmagazine.com",
+          "pub_kst": "2026-12-19T05:11+09:00"
+        }
+      ],
+      "queued_at": "2026-12-24T15:58:34+09:00",
+      "attempts": 0
     }
   },
   "receipts": [
