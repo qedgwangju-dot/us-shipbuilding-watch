@@ -29,6 +29,24 @@
       "attempts": 1,
       "invalid_items": [],
       "held_items": []
+    },
+    "refinery:news:refinery_article_fe5fd1de9f2b20428be2c86e": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_fe5fd1de9f2b20428be2c86e",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "fe5fd1de9f2b20428be2c86e",
+          "title": "Trump signs 2026 Farm Bill into law - Biodiesel Magazine",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pY3JVSXRGdElYandpY1QwOVR4b1RyanFoZTZWOER4TzdjYTZsMG5wWnFxMGRTM3FHbXhLbjVacFZtUGJGY1hxOFJZcmhFZUxDT19Zc1N2SE5mdXlMcEpnVDNaWDIxakg4SUhKS284MmVfdzJIUE5iNWxDZ3N4LVU?oc=5",
+          "source": "Biodiesel Magazine",
+          "source_url": "https://biodieselmagazine.com",
+          "pub_kst": "2026-12-24T08:03+09:00"
+        }
+      ],
+      "queued_at": "2026-12-24T09:55:49+09:00",
+      "attempts": 0
     }
   },
   "receipts": [
