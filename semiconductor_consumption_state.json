@@ -151,10 +151,13 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-25T10:29:14+09:00",
-  "last_new_count": 0,
+  "last_run_kst": "2026-12-25T17:01:45+09:00",
+  "last_new_count": 1,
   "last_sent_count": 0,
-  "last_errors": [],
+  "last_errors": [
+    "삼성전자 SK하이닉스 성과급 소비 지역: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4+%EC%84%B1%EA%B3%BC%EA%B8%89+%EC%86%8C%EB%B9%84+%EC%A7%80%EC%97%AD&hl=ko&gl=KR&ceid=KR%3Ako",
+    "하닉 월세 가게 텅텅 상가: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%ED%95%98%EB%8B%89+%EC%9B%94%EC%84%B8+%EA%B0%80%EA%B2%8C+%ED%85%85%ED%85%85+%EC%83%81%EA%B0%80&hl=ko&gl=KR&ceid=KR%3Ako"
+  ],
   "schema_version": 2,
   "seen_keys": [
     "8969b95cf43257a249807159bc4cd0fa",
@@ -606,7 +609,8 @@
     "a381a3dc89e8a6e5e5972eec114591a7",
     "4dae7bf883007cfeff54947ff2608361",
     "8ed4cecc0a7b7069bfe20fce8ea548e1",
-    "e94124d2c0a74d905700700aec0d3046"
+    "e94124d2c0a74d905700700aec0d3046",
+    "b0333e943f1c5f28d5bdb1be87758d17"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1543,7 +1547,7 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "complete",
+  "last_outcome": "degraded",
   "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
@@ -1647,13 +1651,17 @@
       "checkpoint_commit": "c76430e9a3a0d075fe9c3f5691fded0c2e51a0f0"
     }
   },
-  "last_candidate_count": 0,
+  "last_candidate_count": 1,
   "last_send_attempt_count": 0,
   "last_pending_count": 0,
-  "last_error_count": 0,
-  "last_item_outcomes": {},
+  "last_error_count": 2,
+  "last_item_outcomes": {
+    "b0333e943f1c5f28d5bdb1be87758d17": {
+      "status": "suppressed_stale"
+    }
+  },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
-  "last_source_outcome": "queried",
+  "last_source_outcome": "incomplete",
   "last_delivery_preflight": "verified",
   "last_delivery_preflight_error": null,
   "recovery_review": {
