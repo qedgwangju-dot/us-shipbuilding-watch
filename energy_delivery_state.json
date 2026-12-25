@@ -17,8 +17,25 @@
         }
       ],
       "queued_at": "2026-12-24T09:55:49+09:00",
-      "attempts": 8,
-      "invalid_items": []
+      "attempts": 8
+    },
+    "refinery:news:rfs_sre_2025_package_20260831": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "rfs_sre_2025_package_20260831",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "42f5c62d6eed0f8705600eec",
+          "title": "Lawmakers urge EPA to reduce proposed RFS RVOs, block reallocation of SRE volumes - Biomass Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQVdKSWxxajlBSl83OE5HLWpVZzR0aVJERzFDUVdPT2Z2c0FPUGp4aGNvY01fS1MzYU9rS1FpOUFyV1dtQTNoSk5fblVkRGJLbTRpVEpXTWQ0SHg5TWlFTF84STFuWENYdlU1djkxSHJ3M2JLN1Z5QTdsNDZmM3A0NjBfai1ZanRscVhzaktsSzBYNGZhb1VrY01JVE80Wl9qdkpJckNJZVUwdFVTTHFWVTB5anN5QTJB?oc=5",
+          "source": "Biomass Magazine",
+          "source_url": "https://biomassmagazine.com",
+          "pub_kst": "2025-09-10T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-26T08:17:00+09:00",
+      "attempts": 0
     }
   },
   "receipts": [
