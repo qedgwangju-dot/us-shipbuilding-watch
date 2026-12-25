@@ -1,6 +1,6 @@
 {
   "bootstrap_sent": true,
-  "energy_checked_kst": "2026-12-25T06:56:36+09:00",
+  "energy_checked_kst": "2026-12-25T11:24:16+09:00",
   "energy_source_health": {
     "Jij": {
       "coverage": "candidates_found",
@@ -43,7 +43,7 @@
     "IonQ|정부 기술검증·계약|darpa|qbi-stage-c-2026-10-07"
   ],
   "initialized": true,
-  "last_checked_kst": "2026-12-25T06:56:23+09:00",
+  "last_checked_kst": "2026-12-25T11:24:06+09:00",
   "retry_candidates": [
     {
       "origin": "official",
