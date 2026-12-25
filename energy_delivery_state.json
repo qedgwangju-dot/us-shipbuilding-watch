@@ -17,25 +17,8 @@
         }
       ],
       "queued_at": "2026-12-24T09:55:49+09:00",
-      "attempts": 6
-    },
-    "refinery:news:refinery_article_a2c8cb4d5a300559b45b4218": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_a2c8cb4d5a300559b45b4218",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "a2c8cb4d5a300559b45b4218",
-          "title": "Trump’s claims on Russian diesel, refinery strikes are ‘absolute nonsense’ – Kudrytskyi - The New Voice of Ukraine",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDczMFA5bUtPak02X2pEUkNOZ3QyU21kTWpGX01UZTJITnpIT3RJYTliWFZkNHdJOUhwOUVHM0FmXzh6ODJRbmdpNUZ1SEpaSTR0eXZKdHNMOHpIRzdvU281dUdiQloySlVQdnpDTkdQenl4U2s0MmRsOVJWSGtxb3FZa3gxby1QYnBVTGthdUQ2ZXgyMi1PSWJWdEVCdUJ1bXZLdGxfdDh4MFRVSXhoZjlHd25pOHUt0gG0AUFVX3lxTE0tQUlQYVEtMjBQQTNNYWFWQ1lDY28xR0lZY0tNV1ktUDlRZFpnWEJwTDBUQUJKd2NhdzdKOU5PWW9wZXR2SDUzTkdRYUk0RWxqYVpzbk1xRWs2U1Ridks0YWtOcUY3RTBfbEF6bDNmRXNkVlJnRmRTQVdlcnB1anVQNFc4ZXNxR3BDWGdIWWhuU2FXem1hdzIzSHlCaTdJRXRTUnV3dE9pSXE2SHMxOTdURThaTw?oc=5",
-          "source": "The New Voice of Ukraine",
-          "source_url": "https://english.nv.ua",
-          "pub_kst": "2026-10-16T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-25T21:41:28+09:00",
-      "attempts": 0
+      "attempts": 7,
+      "invalid_items": []
     }
   },
   "receipts": [
@@ -4079,6 +4062,14 @@
       ],
       "delivered": false,
       "archived": true
+    },
+    {
+      "key": "refinery:news:refinery_article_a2c8cb4d5a300559b45b4218",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-25T21:41:31+09:00",
+      "ids": [
+        "a2c8cb4d5a300559b45b4218"
+      ]
     }
   ],
   "observed_data": {
