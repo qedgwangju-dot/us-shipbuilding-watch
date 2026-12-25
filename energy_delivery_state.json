@@ -19,24 +19,6 @@
       "queued_at": "2026-12-24T09:55:49+09:00",
       "attempts": 8,
       "invalid_items": []
-    },
-    "spr:news:spr_article_268a4c610684d415e24abff2": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_268a4c610684d415e24abff2",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "268a4c610684d415e24abff2",
-          "title": "Chevron's Venezuela JV Expansion: Time to Buy, Sell or Hold the Stock? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZi1mM05WQzlLVEV6SU9ITV83eTZQTk91emR6NS1PMUFWemZ4RW8yTnFoMU93c21tcWtjTkl4Y1FrOWdMUENLTW5GX2dnZWhXLWtpbW5heGJUdHo4SXpuX0E3eThTWkhYS3lKWEpSUFR0ZGNCaVdtbmtmaDQ4UC1VeTNncy15ekJFanQwazRVUG5icEh2SExMbjVoWGIxVzlKN0J6d3IyWXFYUXZ0czlwdTlaRnBSOFVNRmFBMzBRNmRJeW1tNVc1cF9BeENFQzFVUWZUdF9lM3JJM0xHZlpzbWo5alE?oc=5",
-          "source": "The Globe and Mail",
-          "source_url": "https://www.theglobeandmail.com",
-          "pub_kst": "2026-09-08T16:00+09:00"
-        }
-      ],
-      "queued_at": "2026-12-26T03:59:45+09:00",
-      "attempts": 0
     }
   },
   "receipts": [
@@ -4087,6 +4069,14 @@
       "at": "2026-12-25T21:41:31+09:00",
       "ids": [
         "a2c8cb4d5a300559b45b4218"
+      ]
+    },
+    {
+      "key": "spr:news:spr_article_268a4c610684d415e24abff2",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-26T03:59:47+09:00",
+      "ids": [
+        "268a4c610684d415e24abff2"
       ]
     }
   ],
