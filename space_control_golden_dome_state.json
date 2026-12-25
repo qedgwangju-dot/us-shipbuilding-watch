@@ -52,7 +52,7 @@
     }
   },
   "initialized": true,
-  "last_checked_kst": "2026-12-25T06:14:35+09:00",
+  "last_checked_kst": "2026-12-25T10:29:39+09:00",
   "semantic_keys": [
     "2024-06-28|space_control||is there a path to counter russia s space weapons aerospace security",
     "2025-07-25|sbi||pentagon eyes industry collaboration to accelerate golden dome s space based interceptor development executivegov",
@@ -90,7 +90,7 @@
         "title": "China Tests Space Weapon for Missile Defense: ‘A Challenge We Must Answer’",
         "url": "https://www.airandspaceforces.com/china-space-weapons-test-missile-defense-dual-purpose"
       },
-      "reason": "article_unverified:ValueError"
+      "reason": "article_unverified:HTTPError"
     }
   },
   "source_health": {
@@ -99,7 +99,7 @@
       "status": "retrieved"
     },
     "Golden Dome·SBI 감시::31625a0c": {
-      "candidates": 72,
+      "candidates": 73,
       "status": "retrieved"
     },
     "Space-Based AMTI 감시::30b03428": {
@@ -123,7 +123,7 @@
       "status": "zero_extraction_unverified"
     },
     "우주통제·대우주 감시::d6a8a393": {
-      "candidates": 46,
+      "candidates": 47,
       "status": "retrieved"
     }
   },
