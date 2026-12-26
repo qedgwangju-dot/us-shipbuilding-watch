@@ -1,6 +1,6 @@
 {
   "bootstrap_sent": true,
-  "energy_checked_kst": "2026-12-27T04:06:57+09:00",
+  "energy_checked_kst": "2026-12-27T07:47:44+09:00",
   "energy_source_health": {
     "Jij": {
       "coverage": "candidates_found",
@@ -21,10 +21,8 @@
       "unverified_articles": 1
     },
     "QuEra": {
-      "coverage": "zero_candidate_coverage_unverified",
-      "index": "ok",
-      "links": 0,
-      "unverified_articles": 0
+      "error": "HTTPError",
+      "index": "failed"
     },
     "Quantinuum": {
       "coverage": "zero_candidate_coverage_unverified",
@@ -43,7 +41,7 @@
     "IonQ|정부 기술검증·계약|darpa|qbi-stage-c-2026-10-07"
   ],
   "initialized": true,
-  "last_checked_kst": "2026-12-27T04:06:45+09:00",
+  "last_checked_kst": "2026-12-27T07:47:40+09:00",
   "retry_candidates": [
     {
       "origin": "official",
@@ -118,6 +116,7 @@
     "PsiQuantum 공식 뉴스": [],
     "Quantinuum 공식 IR": [
       "https://ir.quantinuum.com/news-releases/news-release-details/quantinuum-and-riken-expand-partnership-accelerate",
+      "https://ir.quantinuum.com/news-releases/news-release-details/quantinuum-announces-strategic-investment-monarch-quantum",
       "https://ir.quantinuum.com/news-releases/news-release-details/quantinuum-breaks-error-correction-world-record-10x-validating",
       "https://ir.quantinuum.com/news-releases/news-release-details/quantinuum-unveils-nexus-roadmap-deliver-first-developer"
     ],
