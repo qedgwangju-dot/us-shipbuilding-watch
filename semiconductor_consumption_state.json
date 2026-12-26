@@ -151,7 +151,7 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-26T10:03:36+09:00",
+  "last_run_kst": "2026-12-26T16:12:30+09:00",
   "last_new_count": 1,
   "last_sent_count": 0,
   "last_errors": [],
@@ -608,7 +608,8 @@
     "8ed4cecc0a7b7069bfe20fce8ea548e1",
     "e94124d2c0a74d905700700aec0d3046",
     "b0333e943f1c5f28d5bdb1be87758d17",
-    "af94cfacea4ec973a48897ad52cae37c"
+    "af94cfacea4ec973a48897ad52cae37c",
+    "4dc33dc7b8caf33695a26c46db19a7b3"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1654,8 +1655,8 @@
   "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
-    "af94cfacea4ec973a48897ad52cae37c": {
-      "status": "suppressed_stale"
+    "4dc33dc7b8caf33695a26c46db19a7b3": {
+      "status": "historical_gap_review"
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
@@ -2267,9 +2268,20 @@
         "key": "4dae7bf883007cfeff54947ff2608361"
       },
       "reason": "historical_gap_delivery_unverified"
+    },
+    "4dc33dc7b8caf33695a26c46db19a7b3": {
+      "item": {
+        "title": "성장률 3.9%의 역설, 반도체와 내수의 간극 - 브런치",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKWkpZZnZZVENuZVBncy1nd3hKd1M0YU5yRWhFS1RwWEs1UUJHLXQwb21Qa1RzM1J1Sy1DX1Y3U3JGQ1hVUE51bjBvQWQ5N1ExdUE?oc=5",
+        "source": "브런치",
+        "pub_kst": "2026-12-22T17:00+09:00",
+        "kind": "news",
+        "key": "4dc33dc7b8caf33695a26c46db19a7b3"
+      },
+      "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-26T10:03:36+09:00",
+  "last_successful_collection_kst": "2026-12-26T16:12:30+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
