@@ -1,26 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "refinery:news:refinery_article_fe5fd1de9f2b20428be2c86e": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_fe5fd1de9f2b20428be2c86e",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "fe5fd1de9f2b20428be2c86e",
-          "title": "Trump signs 2026 Farm Bill into law - Biodiesel Magazine",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pY3JVSXRGdElYandpY1QwOVR4b1RyanFoZTZWOER4TzdjYTZsMG5wWnFxMGRTM3FHbXhLbjVacFZtUGJGY1hxOFJZcmhFZUxDT19Zc1N2SE5mdXlMcEpnVDNaWDIxakg4SUhKS284MmVfdzJIUE5iNWxDZ3N4LVU?oc=5",
-          "source": "Biodiesel Magazine",
-          "source_url": "https://biodieselmagazine.com",
-          "pub_kst": "2026-12-24T08:03+09:00"
-        }
-      ],
-      "queued_at": "2026-12-24T09:55:49+09:00",
-      "attempts": 13,
-      "invalid_items": []
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -4086,6 +4066,16 @@
       "ids": [
         "42f5c62d6eed0f8705600eec"
       ]
+    },
+    {
+      "key": "refinery:news:refinery_article_fe5fd1de9f2b20428be2c86e",
+      "reason": "expired_unverified_no_telegram_delivery",
+      "at": "2026-12-27T08:08:34+09:00",
+      "ids": [
+        "fe5fd1de9f2b20428be2c86e"
+      ],
+      "delivered": false,
+      "archived": true
     }
   ],
   "observed_data": {
@@ -7045,6 +7035,29 @@
         "attempts": 1,
         "invalid_items": [],
         "held_items": []
+      }
+    },
+    "refinery:news:refinery_article_fe5fd1de9f2b20428be2c86e": {
+      "archived_at": "2026-12-27T08:08:34+09:00",
+      "reason": "expired_unverified_no_telegram_delivery",
+      "entry": {
+        "topic": "refinery",
+        "kind": "news",
+        "event_key": "refinery_article_fe5fd1de9f2b20428be2c86e",
+        "status": "enrichment_pending",
+        "items": [
+          {
+            "id": "fe5fd1de9f2b20428be2c86e",
+            "title": "Trump signs 2026 Farm Bill into law - Biodiesel Magazine",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pY3JVSXRGdElYandpY1QwOVR4b1RyanFoZTZWOER4TzdjYTZsMG5wWnFxMGRTM3FHbXhLbjVacFZtUGJGY1hxOFJZcmhFZUxDT19Zc1N2SE5mdXlMcEpnVDNaWDIxakg4SUhKS284MmVfdzJIUE5iNWxDZ3N4LVU?oc=5",
+            "source": "Biodiesel Magazine",
+            "source_url": "https://biodieselmagazine.com",
+            "pub_kst": "2026-12-24T08:03+09:00"
+          }
+        ],
+        "queued_at": "2026-12-24T09:55:49+09:00",
+        "attempts": 13,
+        "invalid_items": []
       }
     }
   }
