@@ -17,8 +17,7 @@
         }
       ],
       "queued_at": "2026-12-24T09:55:49+09:00",
-      "attempts": 9,
-      "invalid_items": []
+      "attempts": 9
     }
   },
   "receipts": [
