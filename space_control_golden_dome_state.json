@@ -52,7 +52,7 @@
     }
   },
   "initialized": true,
-  "last_checked_kst": "2026-12-26T05:53:54+09:00",
+  "last_checked_kst": "2026-12-26T10:02:55+09:00",
   "semantic_keys": [
     "2024-06-28|space_control||is there a path to counter russia s space weapons aerospace security",
     "2025-07-25|sbi||pentagon eyes industry collaboration to accelerate golden dome s space based interceptor development executivegov",
@@ -103,24 +103,24 @@
       "status": "retrieved"
     },
     "Space-Based AMTI 감시::30b03428": {
-      "candidates": 8,
+      "candidates": 7,
       "status": "retrieved"
     },
     "미 공군 공식 뉴스": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 0,
+      "status": "zero_extraction_unverified"
     },
     "미 우주개발청": {
       "candidates": 1,
       "status": "retrieved"
     },
     "미 우주군 공식 뉴스": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 0,
+      "status": "zero_extraction_unverified"
     },
     "미 우주시스템사령부": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 0,
+      "status": "zero_extraction_unverified"
     },
     "우주통제·대우주 감시::d6a8a393": {
       "candidates": 46,
