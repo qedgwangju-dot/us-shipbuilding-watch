@@ -1,28 +1,6 @@
 {
   "bootstrap_sent": true,
-  "delivery_inflight": {
-    "direct_url": "https://sockopower.com/shiyan-33-space-based-interceptor-test-golden-dome/",
-    "key": "reported:4adb5bbc1acab904d1d87849",
-    "message": "<b>미국 우주통제·골든돔 중요 변화</b>\n\n<b>Shiyan-33 우주 기반 요격체: 중국의 궤도 테스트</b>\n• 단계: 언론 보도 · 정부 공식 확인 별도\n• 원문 게시일(한국시간): 2026-12-25 09:26 KST\n• 확인시각: 2026-12-28 05:07 KST\n• 계약·예산: 보도에 언급된 총사업비·계약 상한·확정 발주를 구분하며 미공개 금액을 추정하지 않음\n• 원문 금액(성격 미확인): $ 185 billion (약 246조9,288억원)\n• 원문 금액(성격 미확인): $ 720 billion (약 961조200억원)\n• 원문 금액(성격 미확인): $ 1 billion (약 1조3,348억원)\n• 원문 금액(성격 미확인): $ 22 million (약 294억원)\n• 환산 기준: 1달러=1,334.75원 · ECB 2026-12-24\n• <a href=\"https://sockopower.com/shiyan-33-space-based-interceptor-test-golden-dome/\">원문 · Howl.link</a>",
-    "prepared_kst": "2026-12-28T05:07:33+09:00",
-    "published_date": "2026-12-25 09:26 KST",
-    "run_id": "52164385220",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBObktFOFk3eGxDdjdHRFdFVEkwSVREeVQ5Rm9jWlJ0WkFjMGdRcU1aNEhNS0o2SDBMM2xN",
-    "stage": "보도",
-    "status": "outcome_unconfirmed",
-    "title": "Shiyan-33 space-based interceptor: China's orbital test"
-  },
-  "delivery_queue": [
-    {
-      "direct_url": "https://sockopower.com/shiyan-33-space-based-interceptor-test-golden-dome/",
-      "key": "reported:4adb5bbc1acab904d1d87849",
-      "message": "<b>미국 우주통제·골든돔 중요 변화</b>\n\n<b>Shiyan-33 우주 기반 요격체: 중국의 궤도 테스트</b>\n• 단계: 언론 보도 · 정부 공식 확인 별도\n• 원문 게시일(한국시간): 2026-12-25 09:26 KST\n• 확인시각: 2026-12-28 05:07 KST\n• 계약·예산: 보도에 언급된 총사업비·계약 상한·확정 발주를 구분하며 미공개 금액을 추정하지 않음\n• 원문 금액(성격 미확인): $ 185 billion (약 246조9,288억원)\n• 원문 금액(성격 미확인): $ 720 billion (약 961조200억원)\n• 원문 금액(성격 미확인): $ 1 billion (약 1조3,348억원)\n• 원문 금액(성격 미확인): $ 22 million (약 294억원)\n• 환산 기준: 1달러=1,334.75원 · ECB 2026-12-24\n• <a href=\"https://sockopower.com/shiyan-33-space-based-interceptor-test-golden-dome/\">원문 · Howl.link</a>",
-      "published_date": "2026-12-25 09:26 KST",
-      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBObktFOFk3eGxDdjdHRFdFVEkwSVREeVQ5Rm9jWlJ0WkFjMGdRcU1aNEhNS0o2SDBMM2xN",
-      "stage": "보도",
-      "title": "Shiyan-33 space-based interceptor: China's orbital test"
-    }
-  ],
+  "delivery_queue": [],
   "delivery_receipts": {
     "reported:0834dfc63cc293eb4f28ceab": {
       "bot_username": "khs88798879_bot",
@@ -53,6 +31,16 @@
       "run_id": "48764114241",
       "status": "confirmed",
       "title": "US Air Force confirms space weapons testing amid China’s own acceleration"
+    },
+    "reported:4adb5bbc1acab904d1d87849": {
+      "bot_username": "khs88798879_bot",
+      "chat_id_match": true,
+      "confirmed_at_kst": "2026-12-28T05:07:35+09:00",
+      "direct_url": "https://sockopower.com/shiyan-33-space-based-interceptor-test-golden-dome/",
+      "message_id": 811,
+      "run_id": "52164385220",
+      "status": "confirmed",
+      "title": "Shiyan-33 space-based interceptor: China's orbital test"
     },
     "reported:b39aad12f152f7e0c4fc075f": {
       "bot_username": "khs88798879_bot",
@@ -94,6 +82,7 @@
     "reported:0834dfc63cc293eb4f28ceab",
     "reported:101a0309be76d0fa8f6df8b7",
     "reported:33e403a9650b21c88a99327d",
+    "reported:4adb5bbc1acab904d1d87849",
     "reported:b39aad12f152f7e0c4fc075f",
     "sbi|budget|sector|unknown|na",
     "sbi|status|SpaceX|2026-12|185000000000",
