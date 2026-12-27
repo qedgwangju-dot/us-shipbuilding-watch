@@ -1,43 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "spr:news:spr_article_42cbd1884d74a05e1784a86f": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_42cbd1884d74a05e1784a86f",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "42cbd1884d74a05e1784a86f",
-          "title": "Nearly One Year After Maduro’s Capture, Trump Administration Allies Are Cashing in on Venezuelan Oil - Center for American Progress",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcUxIQ0JVT1ZrbTFMa0YyTWl6Z0VzVzQ4cGRlWlpSUXdwbmh1eUdxWEVZdFZLQmZNeGN0V2xmMVRhQnZsQlJiMGNSU2JoVW1TOGJxTzFoOTNhRElqZzhHOUU1YUFYa0VLTllOZ1p5UDdORjdULTBMR3ZHY2hXYXJTMEpkcVI4OFhJaENHdzZqZHRwTDFESGM2UE1uY2h2T2lJSHVaNm9JRmJ0WFZQSTl0bnNrWFBHelBaVjlFai16dnVJU20xM0FUMmdXb2FyNnRiRERmNDM5WQ?oc=5",
-          "source": "Center for American Progress",
-          "source_url": "https://www.americanprogress.org",
-          "pub_kst": "2026-12-21T23:30+09:00"
-        }
-      ],
-      "queued_at": "2026-12-28T01:04:03+09:00",
-      "attempts": 0
-    },
-    "spr:news:spr_article_8f9c2c9760bd4e93d5f18904": {
-      "topic": "spr",
-      "kind": "news",
-      "event_key": "spr_article_8f9c2c9760bd4e93d5f18904",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "8f9c2c9760bd4e93d5f18904",
-          "title": "Stephen Miller Claims Trump Doubled America’s Oil Reserves Overnight Following U.S. Operation in Venezuela — “Never Been Done Before” - NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPeElNYzNwLS1zVkpvTm4yZjFTYldnTHBmSlN2cHpiVVNTV3BZS045V0p6d2QzV0hheTNWU3ZTdzdaS1BXYlVtVEhlMUxuQ1lyUTZfZlFzMFJUMVVhai1mMWt2VWNqRWVvZmRZODdWMFFzc0I1a0o0WXlCZ2dMaXJRaWlwSHA3TWhMM2xycnluYnhIcjFjVU9yUHJQeXNDT2pHZVFrb18yUHRMbEI0UHpRUFVHdkRuQklvMGpQTjhMdXI5b0FvYWNRM0d3bU1DOFZVeXJhQ04ySGNleDh6VXdvc0dhMXZVWjdtSlpHeUN2T0djVnViOWZDVldsT3ktclptR1RmT3ItbkRfM0JNbEZLZHhlSG9SRHRyZUlZ?oc=5",
-          "source": "NewsBreak: Local News & Alerts",
-          "source_url": "https://www.newsbreak.com",
-          "pub_kst": "2026-11-21T13:40+09:00"
-        }
-      ],
-      "queued_at": "2026-12-28T01:04:03+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -4120,6 +4083,22 @@
       "at": "2026-12-27T18:10:35+09:00",
       "ids": [
         "fbf0f21786eaa0bf4ce22f82"
+      ]
+    },
+    {
+      "key": "spr:news:spr_article_42cbd1884d74a05e1784a86f",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-28T01:04:04+09:00",
+      "ids": [
+        "42cbd1884d74a05e1784a86f"
+      ]
+    },
+    {
+      "key": "spr:news:spr_article_8f9c2c9760bd4e93d5f18904",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-28T01:04:04+09:00",
+      "ids": [
+        "8f9c2c9760bd4e93d5f18904"
       ]
     }
   ],
