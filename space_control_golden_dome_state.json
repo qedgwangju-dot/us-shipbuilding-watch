@@ -1,6 +1,16 @@
 {
   "bootstrap_sent": true,
-  "delivery_queue": [],
+  "delivery_queue": [
+    {
+      "direct_url": "https://sockopower.com/shiyan-33-space-based-interceptor-test-golden-dome/",
+      "key": "reported:4adb5bbc1acab904d1d87849",
+      "message": "<b>미국 우주통제·골든돔 중요 변화</b>\n\n<b>Shiyan-33 우주 기반 요격체: 중국의 궤도 테스트</b>\n• 단계: 언론 보도 · 정부 공식 확인 별도\n• 원문 게시일(한국시간): 2026-12-25 09:26 KST\n• 확인시각: 2026-12-28 05:07 KST\n• 계약·예산: 보도에 언급된 총사업비·계약 상한·확정 발주를 구분하며 미공개 금액을 추정하지 않음\n• 원문 금액(성격 미확인): $ 185 billion (약 246조9,288억원)\n• 원문 금액(성격 미확인): $ 720 billion (약 961조200억원)\n• 원문 금액(성격 미확인): $ 1 billion (약 1조3,348억원)\n• 원문 금액(성격 미확인): $ 22 million (약 294억원)\n• 환산 기준: 1달러=1,334.75원 · ECB 2026-12-24\n• <a href=\"https://sockopower.com/shiyan-33-space-based-interceptor-test-golden-dome/\">원문 · Howl.link</a>",
+      "published_date": "2026-12-25 09:26 KST",
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBObktFOFk3eGxDdjdHRFdFVEkwSVREeVQ5Rm9jWlJ0WkFjMGdRcU1aNEhNS0o2SDBMM2xN",
+      "stage": "보도",
+      "title": "Shiyan-33 space-based interceptor: China's orbital test"
+    }
+  ],
   "delivery_receipts": {
     "reported:0834dfc63cc293eb4f28ceab": {
       "bot_username": "khs88798879_bot",
@@ -52,7 +62,7 @@
     }
   },
   "initialized": true,
-  "last_checked_kst": "2026-12-28T00:41:25+09:00",
+  "last_checked_kst": "2026-12-28T05:07:31+09:00",
   "semantic_keys": [
     "2024-06-28|space_control||is there a path to counter russia s space weapons aerospace security",
     "2025-07-25|sbi||pentagon eyes industry collaboration to accelerate golden dome s space based interceptor development executivegov",
@@ -90,7 +100,7 @@
         "title": "China Tests Space Weapon for Missile Defense: ‘A Challenge We Must Answer’",
         "url": "https://www.airandspaceforces.com/china-space-weapons-test-missile-defense-dual-purpose"
       },
-      "reason": "article_unverified:HTTPError"
+      "reason": "article_unverified:ValueError"
     }
   },
   "source_health": {
@@ -99,32 +109,32 @@
       "status": "retrieved"
     },
     "Golden Dome·SBI 감시::31625a0c": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 72,
+      "status": "retrieved"
     },
     "Space-Based AMTI 감시::30b03428": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 8,
+      "status": "retrieved"
     },
     "미 공군 공식 뉴스": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 0,
+      "status": "zero_extraction_unverified"
     },
     "미 우주개발청": {
       "candidates": 1,
       "status": "retrieved"
     },
     "미 우주군 공식 뉴스": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 0,
+      "status": "zero_extraction_unverified"
     },
     "미 우주시스템사령부": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 0,
+      "status": "zero_extraction_unverified"
     },
     "우주통제·대우주 감시::d6a8a393": {
-      "error_type": "HTTPError",
-      "status": "fetch_failed"
+      "candidates": 47,
+      "status": "retrieved"
     }
   },
   "sources": {
@@ -157,6 +167,7 @@
       "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdURtNjZ0VS1DOUZJODEyOEZIU3YyVFFBYUVVY3lpcTRtbWRkV08xU1hHdUt0MGplTWR0WnlBbWIxYmpzQWo1ZE1yR2hmX2dyTjBkMURSSGFKUUJMS2xESlZ6a01RMFRpRDdJbnVOR0F6THh2cHF1a29wdjRlWUpNQTdISXo2cWhWZnpLdmJQbk0yR1NES2YxcDVPQTFmZDg2ZmVYX2U0THF0Y2U4UENCeExGZHZSNmRSeVBBWldxbjBGNW5adlI0V2dwSmVBU2NhM3MtczRVOUlyaFZSMl9UanRBQk1sNmpGTXhuQU9R",
       "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWFRqczZfV29vNEtnNnBodnpzeEhTckJQWVZqa0lqNTBIVjdkdGFXVUpsZDMzZlUwdVFXSlpiOFFoR2M2c2RTRUZ4LVZwdFJqWDVxQWtCM1paN1hqWFRPaUw4THB5ZHNzSTVCNUFqRlVMcTFSU1h3S1hPcmdvakVPeVc0QVZqeDlyQ05yYmNtMldIc2t3bTR6Zlc5OHBsR2k0dGZZQzNENVNEQzEycncwLXc0U1pFWFg1TWhHOFZac2ppdVMteUhBTWxaRkQ5NHRHV3lQckFRQzZBTzhVNXpsZXhpb05aTnoyNXRFQjU5SQ",
       "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMy1Zc3l0c1VHSVdMaGZFVGU0XzItMURzZWdQLTVkRG1zNmpmSzNLS2lUaG5GWHFPTjlUdWZSLUtrd1lONXZodkFZbDhBTmhlWXpTcW1UVThhM0c4WTBzLThNVTQ1OTl2Ri1oeHhFY3l6S1RZZXVLZWNmWDN4dHBEeTFSOFR5VjZVYmhQSDN4cERkNkRFR2lhTjBzdEZ6bV9aMDI1anQwUnBhc2tYMWZNN293cERVYmdQcUEyVVdWYUdEOGIxMVFUSXhmT29neTl2a0lnNUNFVFZLTzUxcnZiV3hCOVc2ekxMT2pFQ05aWUppZw",
+      "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBObktFOFk3eGxDdjdHRFdFVEkwSVREeVQ5Rm9jWlJ0WkFjMGdRcU1aNEhNS0o2SDBMM2xN",
       "https://news.google.com/rss/articles/CBMickFVX3lxTE5mOExNSk1heUY0bDBBa2tvanNVbmNDRkM2Y2ZYSDBCcV9mVlhjUnFTbjNfamRIUWRGV0Z2Nm9xVVJpc1BfdlB5TWJobWNEb0pUMnJHbDRRUXZjcTI5dWJBUml6NVl4cXlCYW95ZEY4YzZ6UQ",
       "https://news.google.com/rss/articles/CBMickFVX3lxTE5uazkxNmhIOUFXSkdQVXc4bmgtdGRROC10czdXUDBnZi1tSldSM1h3TlVHbi1uTksxLXRwU2x2b0ZNX1c0ZXVhODJkYTFsZTN6TzJMQUY2XzZDaXMxUGZORVg0bFpocTNHbEJRbUltdTJ3d9IBd0FVX3lxTE5aSUw4MUphOGlSRnZqM2xDTk9UdkJiUF8zQnlyUkJpaDItN0wxTlVlTnZZR01rcndnOTVVZmFMOWY5Tk52cnRPbjJBVTdGQVg5enlVUmotUjQtVlh6TWJiZnRiSThuaG1fQjRERC1pV014T2U3SkVr",
       "https://news.google.com/rss/articles/CBMickFVX3lxTE9SVXJ4N1g4T3pLZHowa1pkTTZ0a2p1cmo5NjFnZ0tvT0RXSldMZllRdWhYQXJ0eHVSdFoyZmFONGRZWGRSUExoN3NhbUtXS2hFRG9fbWtzVV8xRlI0dHVTOG10Si1WdkdLdUZoeC1rRG5hUQ",
