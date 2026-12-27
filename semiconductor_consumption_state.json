@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-28T05:08:16+09:00",
+  "last_run_kst": "2026-12-28T05:08:21+09:00",
   "last_new_count": 1,
-  "last_sent_count": 0,
+  "last_sent_count": 1,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -609,7 +609,8 @@
     "e94124d2c0a74d905700700aec0d3046",
     "b0333e943f1c5f28d5bdb1be87758d17",
     "af94cfacea4ec973a48897ad52cae37c",
-    "4dc33dc7b8caf33695a26c46db19a7b3"
+    "4dc33dc7b8caf33695a26c46db19a7b3",
+    "29428494062d777642307e657724d8d8"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -629,7 +630,8 @@
     "https://www.mk.co.kr/news/business/12237653",
     "https://www.mk.co.kr/news/economy/12238007",
     "https://www.newspim.com/news/view/20261221000704",
-    "https://www.nongaek.com/news/articleView.html?idxno=97998"
+    "https://www.nongaek.com/news/articleView.html?idxno=97998",
+    "http://knpp.co.kr/news/636586"
   ],
   "recent_titles": [
     {
@@ -1543,29 +1545,16 @@
       "title_norm": "반도체 거대 이익에도 민생은 되레 팍팍 해법은 양극화 극복",
       "numbers": [],
       "seen_at": "2026-12-23T18:35:55+09:00"
+    },
+    {
+      "title_norm": "반도체 수출 호황에도 줄어든 소비 성장의 온기는 왜 더디게 퍼지나",
+      "numbers": [],
+      "seen_at": "2026-12-28T05:08:21+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
-  "pending_items": {
-    "29428494062d777642307e657724d8d8": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "반도체 수출 호황에도 줄어든 소비, 성장의 온기는 왜 더디게 퍼지나 - 한국공공정책신문",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1LVWtfRHRpbXhNbFlKUEdlX2M3R1hCNzVPTXM4N01DRUVwMWJSZVliRHBfQ2tGWUx5dlpjNGEyNFlXVGc?oc=5",
-        "source": "한국공공정책신문",
-        "pub_kst": "2026-12-26T22:17+09:00",
-        "kind": "news",
-        "key": "29428494062d777642307e657724d8d8"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-28T05:08:16+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "http://knpp.co.kr/news/636586",
-      "message_sha256": "79e013d0e4f19c4d96f68927c62f157c636f5349a9aa8a48b5e97f820c0c524a",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    }
-  },
+  "last_outcome": "complete",
+  "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1666,19 +1655,32 @@
       "delivery_format": "image",
       "payload_sha256": "90203c3b78017a5598678107c7b49d88cbfbb978cbfe259ef19eac23616c1e4b",
       "checkpoint_commit": "c76430e9a3a0d075fe9c3f5691fded0c2e51a0f0"
+    },
+    "29428494062d777642307e657724d8d8": {
+      "message_id": 338,
+      "message_ids": [
+        338,
+        339,
+        340,
+        341,
+        342
+      ],
+      "image_count": 5,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-28T05:08:21+09:00",
+      "delivery_format": "image",
+      "payload_sha256": "79e013d0e4f19c4d96f68927c62f157c636f5349a9aa8a48b5e97f820c0c524a",
+      "checkpoint_commit": "b84142ccb8764dbcd6195ff5a4855b9cde529850"
     }
   },
   "last_candidate_count": 1,
-  "last_send_attempt_count": 0,
-  "last_pending_count": 1,
+  "last_send_attempt_count": 1,
+  "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
     "29428494062d777642307e657724d8d8": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "http://knpp.co.kr/news/636586",
-      "message_sha256": "79e013d0e4f19c4d96f68927c62f157c636f5349a9aa8a48b5e97f820c0c524a",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 338
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
