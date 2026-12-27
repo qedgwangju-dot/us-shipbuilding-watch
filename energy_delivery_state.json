@@ -1,25 +1,6 @@
 {
   "schema_version": 1,
-  "outbox": {
-    "refinery:news:refinery_article_fbf0f21786eaa0bf4ce22f82": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_fbf0f21786eaa0bf4ce22f82",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "fbf0f21786eaa0bf4ce22f82",
-          "title": "Renewable Fuel Standard (RFS) Program: RFS Annual Rules - Regulatory Impact Analysis - U.S. Environmental Protection Agency (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDaXZld015NGxMU1E3aWh4bVFEeTBzbFZWSWVCejRrQjY3SWs5a0VIQU8tbFdfNVFGbnR5S0ZEdjkzNXllMTFEeHR2bGVuTnRiMWdUUHZicVZUb3VMUkllQXJucl91R28?oc=5",
-          "source": "U.S. Environmental Protection Agency (.gov)",
-          "source_url": "https://nepis.epa.gov",
-          "pub_kst": "2023-06-01T22:32+09:00"
-        }
-      ],
-      "queued_at": "2026-12-27T18:10:33+09:00",
-      "attempts": 0
-    }
-  },
+  "outbox": {},
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
@@ -4095,6 +4076,14 @@
       ],
       "delivered": false,
       "archived": true
+    },
+    {
+      "key": "refinery:news:refinery_article_fbf0f21786eaa0bf4ce22f82",
+      "reason": "news_outside_three_day_window",
+      "at": "2026-12-27T18:10:35+09:00",
+      "ids": [
+        "fbf0f21786eaa0bf4ce22f82"
+      ]
     }
   ],
   "observed_data": {
