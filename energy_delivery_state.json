@@ -1,6 +1,43 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:refinery_article_04662701ce6300431ea115e5": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_04662701ce6300431ea115e5",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "04662701ce6300431ea115e5",
+          "title": "Senator Marshall Urges USDA to Provide Diesel Relief for Farmers During Harvest - Western Ag Network",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXdNWjlGZGNhc0ZHeEVIck1XY3hCZzZOcXlyWUhQeGxFLUdYSjZfMldDUTc3eDZQV0dDTG9VNk9CTFRkSTZVaVRTOWlPWG1FYnQ0YTVCSF9qcy1oN05ud25XTDJ4NmpIeHRuZzJJcWtRREJNWnRnd0xkX0h1elNuRlNsZjdtNXlKUVQ3T1VRMllUYlJNQTR1cEZBbDNJRXNYWHBVWjU4QU1nX1Zf?oc=5",
+          "source": "Western Ag Network",
+          "source_url": "https://westernagnetwork.com",
+          "pub_kst": "2026-09-12T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-28T05:35:51+09:00",
+      "attempts": 0
+    },
+    "refinery:news:refinery_article_3ed939572f9709cdf8054813": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_3ed939572f9709cdf8054813",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "3ed939572f9709cdf8054813",
+          "title": "Biofuel plant managers ask Trump to defend RFS - Farm Progress",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFZiYTJ1UUNfd1FqZjMyWTBlS2RFMmVvbk9zcWVyd1J4RUR4WDktc0oxeXlsTC04cFpRUEdfdmJkNXVhNFB0WVN5RkRydVRRNW1XMzZZa3hLS2dpTGl6U2wtcnNhQk1IaGpMd1B3ZVJNbzNoLVhzOEQyWTNJVG9GcEcyQjVFT2RwMlh6Z1RZdU1RQjIweVE?oc=5",
+          "source": "Farm Progress",
+          "source_url": "https://www.farmprogress.com",
+          "pub_kst": "2018-03-09T17:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-28T05:35:51+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
