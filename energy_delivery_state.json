@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:refinery_article_11ba2fec0ad117129f6aea28": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "refinery_article_11ba2fec0ad117129f6aea28",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "11ba2fec0ad117129f6aea28",
+          "title": "Trump is considering a ban on diesel exports – could backfire on American businesses - EnergyWatch",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Rcm9ZakdNZVJkTTZwSkVKNnYxUm0tNlRxWndJeXVoNXFOX1NvMTF5c2Q0Wm94cFB1aWVOLWxNU2FseDUxaUI2ZVh1dVRlWlFSNzBzRmZRQVE2WnJTV09xMU1kazdPRDZEQ3JaTmt1MG9PMkhWcVlBUm4yNA?oc=5",
+          "source": "EnergyWatch",
+          "source_url": "https://energywatch.com",
+          "pub_kst": "2026-09-23T16:00+09:00"
+        }
+      ],
+      "queued_at": "2026-12-28T09:12:55+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
