@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-28T14:59:29+09:00",
+  "last_run_kst": "2026-12-28T14:59:33+09:00",
   "last_new_count": 1,
-  "last_sent_count": 0,
+  "last_sent_count": 1,
   "last_errors": [],
   "schema_version": 2,
   "seen_keys": [
@@ -610,7 +610,8 @@
     "b0333e943f1c5f28d5bdb1be87758d17",
     "af94cfacea4ec973a48897ad52cae37c",
     "4dc33dc7b8caf33695a26c46db19a7b3",
-    "29428494062d777642307e657724d8d8"
+    "29428494062d777642307e657724d8d8",
+    "4dcc82a220d4ce80adeb17f802f79184"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -631,7 +632,8 @@
     "https://www.mk.co.kr/news/economy/12238007",
     "https://www.newspim.com/news/view/20261221000704",
     "https://www.nongaek.com/news/articleView.html?idxno=97998",
-    "http://knpp.co.kr/news/636586"
+    "http://knpp.co.kr/news/636586",
+    "https://www.kgnews.co.kr/news/article.html?no=925305"
   ],
   "recent_titles": [
     {
@@ -1550,29 +1552,16 @@
       "title_norm": "반도체 수출 호황에도 줄어든 소비 성장의 온기는 왜 더디게 퍼지나",
       "numbers": [],
       "seen_at": "2026-12-28T05:08:21+09:00"
+    },
+    {
+      "title_norm": "반도체는 호황인데 청년은 왜 일자리를 잃는가",
+      "numbers": [],
+      "seen_at": "2026-12-28T14:59:33+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
-  "pending_items": {
-    "4dcc82a220d4ce80adeb17f802f79184": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "[윤준영의 시대를 읽는 시선] 반도체는 호황인데, 청년은 왜 일자리를 잃는가! - 경기신문",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUZ09jcFllczl6cC1JNmNjS0JmZnc5RmRSRGJiZlpHdHNPVU9NdUNwMjBnWm1tWlZzOEJZcWU4bXgtX1JtYlM3TUd3N3lVdlVKZWpDdS0xSWpDQXFjcDV1YnB3?oc=5",
-        "source": "경기신문",
-        "pub_kst": "2026-12-28T09:23+09:00",
-        "kind": "news",
-        "key": "4dcc82a220d4ce80adeb17f802f79184"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-28T14:59:29+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.kgnews.co.kr/news/article.html?no=925305",
-      "message_sha256": "35b8531af073b4a810b13b52a75f15401aa3d5bd865243d3bcddec11742dd509",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
-    }
-  },
+  "last_outcome": "complete",
+  "pending_items": {},
   "delivery_receipts": {
     "358a3347a6c70db4f37da0a7c7c278cf": {
       "message_id": 304,
@@ -1689,19 +1678,29 @@
       "delivery_format": "image",
       "payload_sha256": "79e013d0e4f19c4d96f68927c62f157c636f5349a9aa8a48b5e97f820c0c524a",
       "checkpoint_commit": "b84142ccb8764dbcd6195ff5a4855b9cde529850"
+    },
+    "4dcc82a220d4ce80adeb17f802f79184": {
+      "message_id": 343,
+      "message_ids": [
+        343,
+        344
+      ],
+      "image_count": 2,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-28T14:59:33+09:00",
+      "delivery_format": "image",
+      "payload_sha256": "35b8531af073b4a810b13b52a75f15401aa3d5bd865243d3bcddec11742dd509",
+      "checkpoint_commit": "faef9eb072f969c9c89cfd273e624e4c25e4e395"
     }
   },
   "last_candidate_count": 1,
-  "last_send_attempt_count": 0,
-  "last_pending_count": 1,
+  "last_send_attempt_count": 1,
+  "last_pending_count": 0,
   "last_error_count": 0,
   "last_item_outcomes": {
     "4dcc82a220d4ce80adeb17f802f79184": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.kgnews.co.kr/news/article.html?no=925305",
-      "message_sha256": "35b8531af073b4a810b13b52a75f15401aa3d5bd865243d3bcddec11742dd509",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 343
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
