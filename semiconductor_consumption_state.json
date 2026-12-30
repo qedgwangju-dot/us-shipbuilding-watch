@@ -151,12 +151,10 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-30T11:43:59+09:00",
-  "last_new_count": 2,
-  "last_sent_count": 1,
+  "last_run_kst": "2026-12-30T18:57:29+09:00",
+  "last_new_count": 3,
+  "last_sent_count": 0,
   "last_errors": [
-    "한국은행: HTTPSConnectionPool(host='www.bok.or.kr', port=443): Read timed out. (read timeout=25)",
-    "한국은행 지역경제보고서: ReadTimeout",
     "d21a0cacf88c0e011e4ca78b75b3da8f: article_extraction:HTTPError"
   ],
   "schema_version": 2,
@@ -1574,7 +1572,7 @@
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "degraded",
+  "last_outcome": "in_progress",
   "pending_items": {
     "d21a0cacf88c0e011e4ca78b75b3da8f": {
       "eligible_at_discovery": true,
@@ -1587,10 +1585,41 @@
         "key": "d21a0cacf88c0e011e4ca78b75b3da8f"
       },
       "status": "pending_pre_send",
-      "updated_at_kst": "2026-12-30T11:43:53+09:00",
+      "updated_at_kst": "2026-12-30T18:57:27+09:00",
       "stage": "article_extraction",
       "error_type": "HTTPError",
       "http_status": 403
+    },
+    "de7c0e5ad7f888a9494bdcc2f3faaeda": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "반도체만 웃는 ‘평균의 함정’…韓 경제 낙수효과, 어디로 갔나 - 더퍼블릭",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14VlVtWDU3X2FKQjZESlJqWVZrZU9NR1BKU1pVdkNRcUVyQ2ZSRFIxbXZReGQtX19JQkhvZEV3bjEycXJJYlJFZEFTaFNXZ0ZuRU9raDdDakFxdTk0LUtkZmZhMWFydF85ckRN0gFvQVVfeXFMTzN4eXpBNGxGTUplUkpVeDRVRnd2VWJ4YVZGTVVTbi1ydmxDNGVQbVV3TnYzOFBqNC1PWEx5WW1tcEx5STgzTzczZ0NSWnNfWlROWVdpYmp6aXFYN1JGRDZ0TG9OMGZ5OEtibjk1SmVR?oc=5",
+        "source": "더퍼블릭",
+        "pub_kst": "2026-12-30T13:26+09:00",
+        "kind": "news",
+        "key": "de7c0e5ad7f888a9494bdcc2f3faaeda"
+      },
+      "status": "delivery_unknown",
+      "updated_at_kst": "2026-12-30T18:57:29+09:00",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.thepublic.kr/news/articleView.html?idxno=333788",
+      "message_sha256": "50c793e2104c717de066d84b7d52a9c2dc6b35b1d7fc424e13fe9c957fecc40d",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    },
+    "bbcf3516bab5053ef77ba949c083a369": {
+      "eligible_at_discovery": true,
+      "item": {
+        "title": "반도체가 이끈 수출 1조달러…중소기업·내수는 역주행 - 엠에스투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qSDJWT3M1WGlFYlVlekJGVTlWbnZRdGQxakNLckhoT00xTENERTlaaHl2X0ZpSjlWcFpOc0FGUllWX2daNV9SNVEtVVdRU2FpdEd2X1NyTWZXdGZVUkhRYmcyalVJZ2plWDRqONIBcEFVX3lxTE5DWm9OU3JoUDFMVThWaks2T1hIaG1GTW12RWoxWTJMeVVILUNrVWtuODQ0N09MVWNQQ1RTaXdGNFczVlB2cU00dnBpWk5NY0JNQmtSRmd4elJsR3RiX25ZVVB6WFZJS2t6TmFKY1ZQWTM?oc=5",
+        "source": "엠에스투데이",
+        "pub_kst": "2026-12-30T15:36+09:00",
+        "kind": "news",
+        "key": "bbcf3516bab5053ef77ba949c083a369"
+      },
+      "status": "pending_pre_send",
+      "updated_at_kst": "2026-12-30T18:57:26+09:00",
+      "stage": "queued"
     }
   },
   "delivery_receipts": {
@@ -1737,14 +1766,21 @@
       "checkpoint_commit": "47e086fc26f6443348fbc0784d5ca5b4f572e8b2"
     }
   },
-  "last_candidate_count": 2,
-  "last_send_attempt_count": 1,
-  "last_pending_count": 1,
-  "last_error_count": 3,
+  "last_candidate_count": 3,
+  "last_send_attempt_count": 0,
+  "last_pending_count": 3,
+  "last_error_count": 1,
   "last_item_outcomes": {
-    "5a51253160f39aa99410faed77dedd14": {
-      "status": "delivery_confirmed",
-      "message_id": 345
+    "de7c0e5ad7f888a9494bdcc2f3faaeda": {
+      "status": "delivery_unknown",
+      "stage": "send_prepared",
+      "canonical_url": "https://www.thepublic.kr/news/articleView.html?idxno=333788",
+      "message_sha256": "50c793e2104c717de066d84b7d52a9c2dc6b35b1d7fc424e13fe9c957fecc40d",
+      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+    },
+    "bbcf3516bab5053ef77ba949c083a369": {
+      "status": "pending_pre_send",
+      "stage": "queued"
     },
     "d21a0cacf88c0e011e4ca78b75b3da8f": {
       "status": "pending_pre_send",
@@ -1754,7 +1790,7 @@
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
-  "last_source_outcome": "incomplete",
+  "last_source_outcome": "queried",
   "last_delivery_preflight": "verified",
   "last_delivery_preflight_error": null,
   "recovery_review": {
@@ -2386,7 +2422,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2026-12-30T07:09:22+09:00",
+  "last_successful_collection_kst": "2026-12-30T18:57:26+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
