@@ -14,7 +14,9 @@
     "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
     "https://www.energy.gov/oe/articles/insights-secure-distribution-transformer-supply-chains"
   ],
-  "미 연방관보 DOE": [],
+  "미 연방관보 DOE": [
+    "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system"
+  ],
   "미 연방관보 FAR 검색": [
     "https://www.federalregister.gov/documents/2000/05/10/00-11595/federal-acquisition-regulation-energy-efficiency-of-supplies-and-services",
     "https://www.federalregister.gov/documents/2009/07/15/E9-16676/defense-federal-acquisition-regulation-supplement-lead-system-integrators-dfars-case-2006-d051",
@@ -38,7 +40,8 @@
     "https://www.federalregister.gov/documents/2020/07/08/2020-14668/securing-the-united-states-bulk-power-system",
     "https://www.federalregister.gov/documents/2020/07/21/2020-15848/securing-the-united-states-bulk-power-system",
     "https://www.federalregister.gov/documents/2026/08/31/2026-17843/declaring-a-national-emergency-to-secure-the-united-states-bulk-power-system",
-    "https://www.federalregister.gov/documents/2026/09/09/2026-18370/securing-the-united-states-bulk-power-system"
+    "https://www.federalregister.gov/documents/2026/09/09/2026-18370/securing-the-united-states-bulk-power-system",
+    "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system"
   ],
   "백악관 대통령 조치": [
     "https://www.whitehouse.gov/presidential-actions/2026/08/declaring-a-national-emergency-to-secure-the-united-states-bulk-power-system",
