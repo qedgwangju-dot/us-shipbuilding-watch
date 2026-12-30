@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-30T11:43:54+09:00",
+  "last_run_kst": "2026-12-30T11:43:59+09:00",
   "last_new_count": 2,
-  "last_sent_count": 0,
+  "last_sent_count": 1,
   "last_errors": [
     "한국은행: HTTPSConnectionPool(host='www.bok.or.kr', port=443): Read timed out. (read timeout=25)",
     "한국은행 지역경제보고서: ReadTimeout",
@@ -616,7 +616,8 @@
     "4dc33dc7b8caf33695a26c46db19a7b3",
     "29428494062d777642307e657724d8d8",
     "4dcc82a220d4ce80adeb17f802f79184",
-    "a76359cf6676d790e12314df251a9b19"
+    "a76359cf6676d790e12314df251a9b19",
+    "5a51253160f39aa99410faed77dedd14"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -638,7 +639,8 @@
     "https://www.newspim.com/news/view/20261221000704",
     "https://www.nongaek.com/news/articleView.html?idxno=97998",
     "http://knpp.co.kr/news/636586",
-    "https://www.kgnews.co.kr/news/article.html?no=925305"
+    "https://www.kgnews.co.kr/news/article.html?no=925305",
+    "https://www.moneytoring.ai/mv/2051717/document/VG9waWNEb2N1bWVudENhcmRUeXBlOjI5OTM5Mzg="
   ],
   "recent_titles": [
     {
@@ -1562,10 +1564,17 @@
       "title_norm": "반도체는 호황인데 청년은 왜 일자리를 잃는가",
       "numbers": [],
       "seen_at": "2026-12-28T14:59:33+09:00"
+    },
+    {
+      "title_norm": "반도체 수혜지역 성과급 후 고가 소비 4 증가",
+      "numbers": [
+        "4%"
+      ],
+      "seen_at": "2026-12-30T11:43:59+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
+  "last_outcome": "degraded",
   "pending_items": {
     "d21a0cacf88c0e011e4ca78b75b3da8f": {
       "eligible_at_discovery": true,
@@ -1582,23 +1591,6 @@
       "stage": "article_extraction",
       "error_type": "HTTPError",
       "http_status": 403
-    },
-    "5a51253160f39aa99410faed77dedd14": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "반도체 수혜지역 성과급 후 고가 소비 4% 증가 - 머니터링",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNmw5N2ZnYjdBLW1fUnBuNU5pbUhVblYzTDAxajQzbkJpNTJ6NkpMZ1dKbEFBMGIxUUJRWVdYU2NkQTAwRVJtTlczM0owTEZRb1ZvT3k5TmpIY3RQTVg2WTk0NEJfNHJlVGRwTXNFakMwNzNveGQ3WFRxZ0VfTnJ4X000ZHJUM1RKVGhXRk9zREE?oc=5",
-        "source": "머니터링",
-        "pub_kst": "2026-12-30T04:30+09:00",
-        "kind": "news",
-        "key": "5a51253160f39aa99410faed77dedd14"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2026-12-30T11:43:54+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.moneytoring.ai/mv/2051717/document/VG9waWNEb2N1bWVudENhcmRUeXBlOjI5OTM5Mzg=",
-      "message_sha256": "a220467fe7d97b38dacf65455212383e4ff198cbbcbb50960d252f249160b45d",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     }
   },
   "delivery_receipts": {
@@ -1730,19 +1722,29 @@
       "delivery_format": "image",
       "payload_sha256": "35b8531af073b4a810b13b52a75f15401aa3d5bd865243d3bcddec11742dd509",
       "checkpoint_commit": "faef9eb072f969c9c89cfd273e624e4c25e4e395"
+    },
+    "5a51253160f39aa99410faed77dedd14": {
+      "message_id": 345,
+      "message_ids": [
+        345,
+        346
+      ],
+      "image_count": 2,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2026-12-30T11:43:59+09:00",
+      "delivery_format": "image",
+      "payload_sha256": "a220467fe7d97b38dacf65455212383e4ff198cbbcbb50960d252f249160b45d",
+      "checkpoint_commit": "47e086fc26f6443348fbc0784d5ca5b4f572e8b2"
     }
   },
   "last_candidate_count": 2,
-  "last_send_attempt_count": 0,
-  "last_pending_count": 2,
+  "last_send_attempt_count": 1,
+  "last_pending_count": 1,
   "last_error_count": 3,
   "last_item_outcomes": {
     "5a51253160f39aa99410faed77dedd14": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.moneytoring.ai/mv/2051717/document/VG9waWNEb2N1bWVudENhcmRUeXBlOjI5OTM5Mzg=",
-      "message_sha256": "a220467fe7d97b38dacf65455212383e4ff198cbbcbb50960d252f249160b45d",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 345
     },
     "d21a0cacf88c0e011e4ca78b75b3da8f": {
       "status": "pending_pre_send",
