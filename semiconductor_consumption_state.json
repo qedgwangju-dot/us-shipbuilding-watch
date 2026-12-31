@@ -151,10 +151,13 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2026-12-31T20:36:57+09:00",
+  "last_run_kst": "2027-01-01T04:02:01+09:00",
   "last_new_count": 0,
   "last_sent_count": 0,
   "last_errors": [
+    "이천 화성 청주 테슬라 인도량 반도체: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%B2%9C+%ED%99%94%EC%84%B1+%EC%B2%AD%EC%A3%BC+%ED%85%8C%EC%8A%AC%EB%9D%BC+%EC%9D%B8%EB%8F%84%EB%9F%89+%EB%B0%98%EB%8F%84%EC%B2%B4&hl=ko&gl=KR&ceid=KR%3Ako",
+    "반도체 호황 소득 분배 지출 파급경로: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%ED%98%B8%ED%99%A9+%EC%86%8C%EB%93%9D+%EB%B6%84%EB%B0%B0+%EC%A7%80%EC%B6%9C+%ED%8C%8C%EA%B8%89%EA%B2%BD%EB%A1%9C&hl=ko&gl=KR&ceid=KR%3Ako",
+    "하닉 월세 가게 텅텅 상가: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%ED%95%98%EB%8B%89+%EC%9B%94%EC%84%B8+%EA%B0%80%EA%B2%8C+%ED%85%85%ED%85%85+%EC%83%81%EA%B0%80&hl=ko&gl=KR&ceid=KR%3Ako",
     "d21a0cacf88c0e011e4ca78b75b3da8f: article_extraction:HTTPError"
   ],
   "schema_version": 2,
@@ -1603,7 +1606,7 @@
         "key": "d21a0cacf88c0e011e4ca78b75b3da8f"
       },
       "status": "pending_pre_send",
-      "updated_at_kst": "2026-12-31T20:36:57+09:00",
+      "updated_at_kst": "2027-01-01T04:02:01+09:00",
       "stage": "article_extraction",
       "error_type": "HTTPError",
       "http_status": 403
@@ -1789,7 +1792,7 @@
   "last_candidate_count": 1,
   "last_send_attempt_count": 0,
   "last_pending_count": 1,
-  "last_error_count": 1,
+  "last_error_count": 4,
   "last_item_outcomes": {
     "d21a0cacf88c0e011e4ca78b75b3da8f": {
       "status": "pending_pre_send",
@@ -1799,7 +1802,7 @@
     }
   },
   "recovery_gap_start_kst": "2026-10-13T12:53:40+09:00",
-  "last_source_outcome": "queried",
+  "last_source_outcome": "incomplete",
   "last_delivery_preflight": "verified",
   "last_delivery_preflight_error": null,
   "recovery_review": {
