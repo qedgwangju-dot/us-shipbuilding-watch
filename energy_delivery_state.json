@@ -4196,11 +4196,11 @@
   "last_result": {
     "ok": false,
     "errors": 2,
-    "pending": 1,
+    "pending": 0,
     "refinery_sent": 0,
     "spr_sent": 0,
-    "unverified_archived": 94,
-    "at": "2027-01-01T21:04:47+09:00"
+    "unverified_archived": 95,
+    "at": "2027-01-02T04:45:36+09:00"
   },
   "archived_unverified": {
     "refinery:news:refinery_article_3732d92a79dc14aedccf4fe8": {
