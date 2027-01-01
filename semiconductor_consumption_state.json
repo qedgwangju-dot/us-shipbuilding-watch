@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2027-01-01T16:27:02+09:00",
+  "last_run_kst": "2027-01-02T00:59:27+09:00",
   "last_new_count": 1,
-  "last_sent_count": 1,
+  "last_sent_count": 0,
   "last_errors": [
     "d21a0cacf88c0e011e4ca78b75b3da8f: article_extraction:HTTPError"
   ],
@@ -620,7 +620,8 @@
     "bbcf3516bab5053ef77ba949c083a369",
     "051b711319e5e23c3a08300292d051be",
     "1cc8dac543ddca3fc75b296513d921e7",
-    "e97caf6fbb06c77e9003f4bf3d6b7c41"
+    "e97caf6fbb06c77e9003f4bf3d6b7c41",
+    "796a140355a4d99d78b22c1794463321"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -1612,7 +1613,7 @@
         "key": "d21a0cacf88c0e011e4ca78b75b3da8f"
       },
       "status": "pending_pre_send",
-      "updated_at_kst": "2027-01-01T16:26:54+09:00",
+      "updated_at_kst": "2027-01-02T00:59:27+09:00",
       "stage": "article_extraction",
       "error_type": "HTTPError",
       "http_status": 403
@@ -1814,13 +1815,12 @@
     }
   },
   "last_candidate_count": 2,
-  "last_send_attempt_count": 1,
+  "last_send_attempt_count": 0,
   "last_pending_count": 1,
   "last_error_count": 1,
   "last_item_outcomes": {
-    "e97caf6fbb06c77e9003f4bf3d6b7c41": {
-      "status": "delivery_confirmed",
-      "message_id": 358
+    "796a140355a4d99d78b22c1794463321": {
+      "status": "suppressed_stale"
     },
     "d21a0cacf88c0e011e4ca78b75b3da8f": {
       "status": "pending_pre_send",
@@ -2473,7 +2473,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2027-01-01T16:26:53+09:00",
+  "last_successful_collection_kst": "2027-01-02T00:59:26+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
