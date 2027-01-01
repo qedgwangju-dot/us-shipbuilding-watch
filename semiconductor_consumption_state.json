@@ -151,9 +151,9 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2027-01-01T16:26:57+09:00",
+  "last_run_kst": "2027-01-01T16:27:02+09:00",
   "last_new_count": 1,
-  "last_sent_count": 0,
+  "last_sent_count": 1,
   "last_errors": [
     "d21a0cacf88c0e011e4ca78b75b3da8f: article_extraction:HTTPError"
   ],
@@ -619,7 +619,8 @@
     "de7c0e5ad7f888a9494bdcc2f3faaeda",
     "bbcf3516bab5053ef77ba949c083a369",
     "051b711319e5e23c3a08300292d051be",
-    "1cc8dac543ddca3fc75b296513d921e7"
+    "1cc8dac543ddca3fc75b296513d921e7",
+    "e97caf6fbb06c77e9003f4bf3d6b7c41"
   ],
   "sent_urls": [
     "https://www.polinews.co.kr/news/articleView.html",
@@ -644,7 +645,8 @@
     "https://www.kgnews.co.kr/news/article.html?no=925305",
     "https://www.moneytoring.ai/mv/2051717/document/VG9waWNEb2N1bWVudENhcmRUeXBlOjI5OTM5Mzg=",
     "https://www.thepublic.kr/news/articleView.html?idxno=333788",
-    "https://www.mstoday.co.kr/news/articleView.html?idxno=200935"
+    "https://www.mstoday.co.kr/news/articleView.html?idxno=200935",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=10275"
   ],
   "recent_titles": [
     {
@@ -1587,10 +1589,17 @@
         "1"
       ],
       "seen_at": "2026-12-30T18:57:44+09:00"
+    },
+    {
+      "title_norm": "이재명 정부 집권 3년차 승부수는 양극화 해소 반도체 호황을 민생 성장으로 잇는다",
+      "numbers": [
+        "3"
+      ],
+      "seen_at": "2027-01-01T16:27:02+09:00"
     }
   ],
   "last_duplicate_suppressed": 0,
-  "last_outcome": "in_progress",
+  "last_outcome": "degraded",
   "pending_items": {
     "d21a0cacf88c0e011e4ca78b75b3da8f": {
       "eligible_at_discovery": true,
@@ -1607,23 +1616,6 @@
       "stage": "article_extraction",
       "error_type": "HTTPError",
       "http_status": 403
-    },
-    "e97caf6fbb06c77e9003f4bf3d6b7c41": {
-      "eligible_at_discovery": true,
-      "item": {
-        "title": "[인사이트 뉴스] 이재명 정부 집권 3년차 승부수는 '양극화 해소'…반도체 호황을 민생 성장으로 잇는다 - https://www.moneystorm.kr/",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IRUNORVNTNzczZVRkQ092ZjU0QjNQR2hGRTN2RjR3eFQ1TmRhamY3Vnc1b0xtYm41TFRaMjBVOE5ybno4YUJWMFUyVzVZSy14YUR0dVVyQThQUDBNZTE5VXRHR1RBUU1Wb2dv?oc=5",
-        "source": "https://www.moneystorm.kr/",
-        "pub_kst": "2027-01-01T08:47+09:00",
-        "kind": "news",
-        "key": "e97caf6fbb06c77e9003f4bf3d6b7c41"
-      },
-      "status": "delivery_unknown",
-      "updated_at_kst": "2027-01-01T16:26:57+09:00",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.moneystorm.kr/news/articleView.html?idxno=10275",
-      "message_sha256": "d9edfb699f060601a3bf20828b86c3748c944435f0789f42823d6b411bbf530f",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
     }
   },
   "delivery_receipts": {
@@ -1801,19 +1793,34 @@
       "delivery_format": "image",
       "payload_sha256": "a52fedc80ba4ffbb4e210ba989c22a81958c9bcd0732b43639fc9f5a43833a9c",
       "checkpoint_commit": "c73b4458fb005cd98df3046f56d657b3a50566b1"
+    },
+    "e97caf6fbb06c77e9003f4bf3d6b7c41": {
+      "message_id": 358,
+      "message_ids": [
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364
+      ],
+      "image_count": 7,
+      "bot_username": "khs887900_bot",
+      "confirmed_at_kst": "2027-01-01T16:27:02+09:00",
+      "delivery_format": "image",
+      "payload_sha256": "d9edfb699f060601a3bf20828b86c3748c944435f0789f42823d6b411bbf530f",
+      "checkpoint_commit": "b9b6ea83d4cbf25cbd75bf4f8b3dd324e7443896"
     }
   },
   "last_candidate_count": 2,
-  "last_send_attempt_count": 0,
-  "last_pending_count": 2,
+  "last_send_attempt_count": 1,
+  "last_pending_count": 1,
   "last_error_count": 1,
   "last_item_outcomes": {
     "e97caf6fbb06c77e9003f4bf3d6b7c41": {
-      "status": "delivery_unknown",
-      "stage": "send_prepared",
-      "canonical_url": "https://www.moneystorm.kr/news/articleView.html?idxno=10275",
-      "message_sha256": "d9edfb699f060601a3bf20828b86c3748c944435f0789f42823d6b411bbf530f",
-      "destination_sha256": "1804f0705c8d732771478f4aa485fce398b5c5f809e559db9f5e730b28770bd5"
+      "status": "delivery_confirmed",
+      "message_id": 358
     },
     "d21a0cacf88c0e011e4ca78b75b3da8f": {
       "status": "pending_pre_send",
