@@ -28,42 +28,6 @@
       "queued_at": "2026-12-31T19:38:15+09:00",
       "attempts": 1,
       "invalid_items": []
-    },
-    "refinery:news:refinery_article_eb8143be6628fd3a8f185567": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "refinery_article_eb8143be6628fd3a8f185567",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "eb8143be6628fd3a8f185567",
-          "title": "EPA's RFS Proposal on Biodiesel Sparks Jump in Soybean Futures Prices - DTN Progressive Farmer",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOajM1SzAxVDZrSDF2LWxFU3BCakZRYVg3ZGVSUkItczgycXFIalNFNk1RR1hGZTVBcGktVWhsVzlGcVJEeTc0VFAtcnpRX1ZrQ2llZHFQSlRKMFNWSmdsTXhRRTNNQU1HUTlhMnhJZFFBUFhxbWNPVWExRS1XTEZYYzlvcTRjVzhPNlRoSmhpZUtOelRKTUZqN2czdWV5UmJqY1BEcGVCQ3RGeDhDOUxDVF9YVUpnb2Nt?oc=5",
-          "source": "DTN Progressive Farmer",
-          "source_url": "https://www.dtnpf.com",
-          "pub_kst": "2025-06-13T16:00+09:00"
-        }
-      ],
-      "queued_at": "2027-01-02T04:45:22+09:00",
-      "attempts": 0
-    },
-    "refinery:news:rfs_sre_2025_package_20260831": {
-      "topic": "refinery",
-      "kind": "news",
-      "event_key": "rfs_sre_2025_package_20260831",
-      "status": "enrichment_pending",
-      "items": [
-        {
-          "id": "e1a28be08e5e9f1d1d0f9ab5",
-          "title": "Report: Trump White House Considers Plan to Address Pending Small-Refinery Exemptions to RFS - DTN Progressive Farmer",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdThQUFJlNkNEX0RGemU3TmY2dlZTZWJQWS1iejhneTlfVVl4SXlKNlRNYkt2ZXAxbzlWbDRhcUdoSUNjZFl1bjAwVUJITzhhVEswdnhiRmR1SS1HcEZBN2IxX0R2SmZISHB6bjZoVTJ6SHpFelh5d0VabFpzQ29mNDlGcUQzYUgxOUpPTEpKRDVaeUV6TFB4R2xtN2ZNcXBZN3BHZlpkX0JQTmEwb2RHQVR1ZE1qUQ?oc=5",
-          "source": "DTN Progressive Farmer",
-          "source_url": "https://www.dtnpf.com",
-          "pub_kst": "2025-05-29T16:00+09:00"
-        }
-      ],
-      "queued_at": "2027-01-02T04:45:22+09:00",
-      "attempts": 0
     }
   },
   "receipts": [
@@ -4216,6 +4180,22 @@
       ],
       "delivered": false,
       "archived": true
+    },
+    {
+      "key": "refinery:news:refinery_article_eb8143be6628fd3a8f185567",
+      "reason": "news_outside_three_day_window",
+      "at": "2027-01-02T04:45:25+09:00",
+      "ids": [
+        "eb8143be6628fd3a8f185567"
+      ]
+    },
+    {
+      "key": "refinery:news:rfs_sre_2025_package_20260831",
+      "reason": "news_outside_three_day_window",
+      "at": "2027-01-02T04:45:25+09:00",
+      "ids": [
+        "e1a28be08e5e9f1d1d0f9ab5"
+      ]
     }
   ],
   "observed_data": {
