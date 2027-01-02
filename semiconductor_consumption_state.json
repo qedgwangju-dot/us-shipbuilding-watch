@@ -151,7 +151,7 @@
     "00bfb6e5e915c14fa83cb568"
   ],
   "connected_notified": true,
-  "last_run_kst": "2027-01-02T07:09:03+09:00",
+  "last_run_kst": "2027-01-02T11:42:06+09:00",
   "last_new_count": 0,
   "last_sent_count": 0,
   "last_errors": [
@@ -1613,7 +1613,7 @@
         "key": "d21a0cacf88c0e011e4ca78b75b3da8f"
       },
       "status": "pending_pre_send",
-      "updated_at_kst": "2027-01-02T07:09:03+09:00",
+      "updated_at_kst": "2027-01-02T11:42:06+09:00",
       "stage": "article_extraction",
       "error_type": "HTTPError",
       "http_status": 403
@@ -2470,7 +2470,7 @@
       "reason": "historical_gap_delivery_unverified"
     }
   },
-  "last_successful_collection_kst": "2027-01-02T07:09:02+09:00",
+  "last_successful_collection_kst": "2027-01-02T11:42:05+09:00",
   "recovery_delivered": {
     "bok-2026-31": {
       "key": "358a3347a6c70db4f37da0a7c7c278cf",
