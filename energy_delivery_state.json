@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "refinery:news:rfs_sre_2025_package_20260831": {
+      "topic": "refinery",
+      "kind": "news",
+      "event_key": "rfs_sre_2025_package_20260831",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "20c524de30a0bb08fef3b83a",
+          "title": "In Pulling Small-Refinery Exemptions From RFS, EPA Offers Refiners a Compliance Reprieve - DTN Progressive Farmer",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPenptMTJaTXc3ZEpOb2NWRXRUWUprb0lQVFA0WEVxcnpQZ2RweUg3emNxSGZIcFBKMXotQy0yb215bTdEOHo1WmswMGJJcjFneVNUYTlKZzJ3aVNSQUdtQ0ozQXQzdkFFWUxUaTR1ZmRHb3Fkcm5sMlh4ZUF6NUpPTkJFSy1udVk0ZTVPcmp0TFp0Nm4zYWJoc05qTzZiTm1QSGtjUnVsX0VwNHZyOWlzaDNNTzc?oc=5",
+          "source": "DTN Progressive Farmer",
+          "source_url": "https://www.dtnpf.com",
+          "pub_kst": "2022-04-07T16:00+09:00"
+        }
+      ],
+      "queued_at": "2027-01-02T09:57:12+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
