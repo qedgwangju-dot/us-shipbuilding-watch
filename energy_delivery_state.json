@@ -1,6 +1,25 @@
 {
   "schema_version": 1,
-  "outbox": {},
+  "outbox": {
+    "spr:news:venezuela_output_double_deals_20260902": {
+      "topic": "spr",
+      "kind": "news",
+      "event_key": "venezuela_output_double_deals_20260902",
+      "status": "enrichment_pending",
+      "items": [
+        {
+          "id": "ece8aba8383a7dd96c92ac28",
+          "title": "Venezuela Oil Output Set To More Than Double, Says US Energy Chief - www.dailyindependent.com.pk",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDN2UmUtMnAtZE83SklaeldVYW04QUdGRTJHNExNc2I1QjN4TUYwM2RBY3F6S200d2FHdFZwazd4amNEZ24xTnVBQTUzdnhwZTVPYlF3MUZJR0Z0a0NBcnZSTEtIemI1aVhXX3JSSDZGOHJPa09DYXhZUG1idWVYSUNPZ3BXdzhqLWxYLVZNTkxiZWtTSHNoUlA1Z05QeWxobXZyYg?oc=5",
+          "source": "www.dailyindependent.com.pk",
+          "source_url": "https://www.dailyindependent.com.pk",
+          "pub_kst": "2026-09-02T16:00+09:00"
+        }
+      ],
+      "queued_at": "2027-01-02T16:26:39+09:00",
+      "attempts": 0
+    }
+  },
   "receipts": [
     {
       "key": "spr:data:spr:2026-10-09",
